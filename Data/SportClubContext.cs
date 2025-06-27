@@ -33,6 +33,20 @@ namespace SportClub.Data
             modelBuilder.Entity<Presence>().ToTable("Presence");
             modelBuilder.Entity<User>().ToTable("User");
             modelBuilder.Entity<TrainingGroup>().ToTable("TrainingGroup");
+
+            // Relacja Presence → Athlete (wiele Presence do jednego Athlete)
+            modelBuilder.Entity<Presence>()
+                .HasOne(p => p.Athlete)
+                .WithMany(a => a.Presences)
+                .HasForeignKey(p => p.AthleteID)
+                .OnDelete(DeleteBehavior.NoAction); 
+
+            // Relacja Presence → Practice (wiele Presence do jednego Practice)
+            modelBuilder.Entity<Presence>()
+                .HasOne(p => p.Practice)
+                .WithMany(pr => pr.Presences)
+                .HasForeignKey(p => p.PracticeID)
+                .OnDelete(DeleteBehavior.NoAction); 
         }
 
 

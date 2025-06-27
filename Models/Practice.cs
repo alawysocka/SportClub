@@ -9,5 +9,6 @@
 
 
         public Coach Coach { get; set; }
+        public ICollection<Presence> Presences { get; set; }
     }
 }

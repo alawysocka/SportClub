@@ -332,10 +332,10 @@ C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\staticw
 C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.SportClub.props
 C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.SportClub.props
 C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\staticwebassets.pack.json
-C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
 C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\SportClub.csproj.Up2Date
 C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\SportClub.dll
 C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\refint\SportClub.dll
 C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\SportClub.pdb
 C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\SportClub.genruntimeconfig.cache
 C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\ref\SportClub.dll
+C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\SportClub.sourcelink.json
