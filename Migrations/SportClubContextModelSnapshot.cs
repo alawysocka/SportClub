@@ -39,7 +39,8 @@ namespace SportClub.Migrations
 
                     b.Property<string>("FirstName")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
 
                     b.Property<string>("Gender")
                         .IsRequired()
@@ -47,7 +48,8 @@ namespace SportClub.Migrations
 
                     b.Property<string>("LastName")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
 
                     b.Property<string>("LicenseNumber")
                         .IsRequired()
@@ -73,23 +75,19 @@ namespace SportClub.Migrations
 
                     b.Property<string>("FirstName")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
 
                     b.Property<string>("LastName")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
 
                     b.Property<string>("PhoneNumber")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<int>("UserID")
-                        .HasColumnType("int");
-
                     b.HasKey("ID");
-
-                    b.HasIndex("UserID")
-                        .IsUnique();
 
                     b.ToTable("Coach", (string)null);
                 });
@@ -168,7 +166,8 @@ namespace SportClub.Migrations
 
                     b.Property<string>("Title")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
 
                     b.HasKey("ID");
 
@@ -216,46 +215,14 @@ namespace SportClub.Migrations
 
                     b.Property<string>("Name")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
 
                     b.HasKey("ID");
 
                     b.HasIndex("CoachID");
 
                     b.ToTable("TrainingGroup", (string)null);
-                });
-
-            modelBuilder.Entity("SportClub.Models.User", b =>
-                {
-                    b.Property<int>("ID")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("ID"));
-
-                    b.Property<string>("Eligibility")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Email")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("FirstName")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("LastName")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Password")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.HasKey("ID");
-
-                    b.ToTable("User", (string)null);
                 });
 
             modelBuilder.Entity("SportClub.Models.Athlete", b =>
@@ -267,17 +234,6 @@ namespace SportClub.Migrations
                         .IsRequired();
 
                     b.Navigation("TrainingGroup");
-                });
-
-            modelBuilder.Entity("SportClub.Models.Coach", b =>
-                {
-                    b.HasOne("SportClub.Models.User", "User")
-                        .WithOne("Coach")
-                        .HasForeignKey("SportClub.Models.Coach", "UserID")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.Navigation("User");
                 });
 
             modelBuilder.Entity("SportClub.Models.Fee", b =>
@@ -367,11 +323,6 @@ namespace SportClub.Migrations
             modelBuilder.Entity("SportClub.Models.TrainingGroup", b =>
                 {
                     b.Navigation("Athletes");
-                });
-
-            modelBuilder.Entity("SportClub.Models.User", b =>
-                {
-                    b.Navigation("Coach");
                 });
 #pragma warning restore 612, 618
         }

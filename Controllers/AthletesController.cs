@@ -7,7 +7,7 @@ using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 using SportClub.Data;
 using SportClub.Models;
-/*
+
 namespace SportClub.Controllers
 {
     public class AthletesController : Controller
@@ -22,7 +22,7 @@ namespace SportClub.Controllers
         // GET: Athletes
         public async Task<IActionResult> Index()
         {
-            return View(await _context.Athlete.ToListAsync());
+            return View(await _context.Athletes.ToListAsync());
         }
 
         // GET: Athletes/Details/5
@@ -33,7 +33,7 @@ namespace SportClub.Controllers
                 return NotFound();
             }
 
-            var athlete = await _context.Athlete
+            var athlete = await _context.Athletes
                 .FirstOrDefaultAsync(m => m.ID == id);
             if (athlete == null)
             {
@@ -73,7 +73,7 @@ namespace SportClub.Controllers
                 return NotFound();
             }
 
-            var athlete = await _context.Athlete.FindAsync(id);
+            var athlete = await _context.Athletes.FindAsync(id);
             if (athlete == null)
             {
                 return NotFound();
@@ -124,7 +124,7 @@ namespace SportClub.Controllers
                 return NotFound();
             }
 
-            var athlete = await _context.Athlete
+            var athlete = await _context.Athletes
                 .FirstOrDefaultAsync(m => m.ID == id);
             if (athlete == null)
             {
@@ -139,10 +139,10 @@ namespace SportClub.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> DeleteConfirmed(int id)
         {
-            var athlete = await _context.Athlete.FindAsync(id);
+            var athlete = await _context.Athletes.FindAsync(id);
             if (athlete != null)
             {
-                _context.Athlete.Remove(athlete);
+                _context.Athletes.Remove(athlete);
             }
 
             await _context.SaveChangesAsync();
@@ -151,8 +151,7 @@ namespace SportClub.Controllers
 
         private bool AthleteExists(int id)
         {
-            return _context.Athlete.Any(e => e.ID == id);
+            return _context.Athletes.Any(e => e.ID == id);
         }
     }
 }
-*/

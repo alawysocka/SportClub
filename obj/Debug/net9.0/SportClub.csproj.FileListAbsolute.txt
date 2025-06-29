@@ -339,3 +339,4 @@ C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\SportCl
 C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\SportClub.genruntimeconfig.cache
 C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\ref\SportClub.dll
 C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\SportClub.sourcelink.json
+C:\Users\alawy\Documents\Inzynierka\SportClub\SportClub\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt

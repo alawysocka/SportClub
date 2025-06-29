@@ -1,18 +1,29 @@
-﻿using System.ComponentModel.DataAnnotations.Schema;
+﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace SportClub.Models
 {
     public class Coach
     {
         public int ID { get; set; }
+
+        [Display(Name = "Imię")]
+        [Required]
+        [StringLength(50, MinimumLength = 2)]
+        [RegularExpression(@"^[A-Z]+[a-zA-Z]*$")]
         public string FirstName { get; set; }
+
+        [Display(Name = "Nazwisko")]
+        [Required]
+        [StringLength(50, MinimumLength = 2)]
+        [RegularExpression(@"^[A-Z]+[a-zA-Z]*$")]
         public string LastName { get; set; }
+
+        [Display(Name = "Numer telefonu")]
+        [Phone]
+        [Required]
         public string PhoneNumber { get; set; }
-        [ForeignKey("User")]
-        public int UserID { get; set; }
 
-
-        public User User { get; set; }
         public ICollection<TrainingGroup> TrainingGroups { get; set; }
         public ICollection<Practice> Practices { get; set; }
     }

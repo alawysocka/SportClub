@@ -20,7 +20,6 @@ namespace SportClub.Data
         public DbSet<SportClub.Models.Fee> Fees { get; set; } = default!;
         public DbSet<SportClub.Models.MedicalConsent> MedicalConsents { get; set; } = default!;
         public DbSet<SportClub.Models.Presence> Presences { get; set; } = default!;
-        public DbSet<SportClub.Models.User> Users { get; set; } = default!;
         public DbSet<SportClub.Models.TrainingGroup> TrainingGroups { get; set; } = default!;
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
@@ -31,7 +30,6 @@ namespace SportClub.Data
             modelBuilder.Entity<Fee>().ToTable("Fee");
             modelBuilder.Entity<MedicalConsent>().ToTable("MedicalConsent");
             modelBuilder.Entity<Presence>().ToTable("Presence");
-            modelBuilder.Entity<User>().ToTable("User");
             modelBuilder.Entity<TrainingGroup>().ToTable("TrainingGroup");
 
             // Relacja Presence → Athlete (wiele Presence do jednego Athlete)

@@ -1,12 +1,28 @@
-﻿namespace SportClub.Models
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace SportClub.Models
 {
     public class Fee
     {
         public int ID { get; set; }
+
+        [Display(Name = "Miesiąc")]
+        [DataType(DataType.Date)]
+        [DisplayFormat(DataFormatString = "{0:dd-MM-yyyy}", ApplyFormatInEditMode = true)]
         public DateTime Month { get; set; }
+
+        [Display(Name = "Status")]
         public bool Status { get; set; }
+
+        [Display(Name = "Data wpłaty")]
+        [DisplayFormat(DataFormatString = "{0:dd-MM-yyyy}", ApplyFormatInEditMode = true)]
+        [DataType(DataType.Date)]
         public DateTime DateOfPayment { get; set; }
+
+        [Display(Name = "Kwota")]
         public int Amount { get; set; }
+
+        [Display(Name = "Zawodnik")]
         public int AthleteID { get; set; }
 
         public Athlete Athlete { get; set; }
