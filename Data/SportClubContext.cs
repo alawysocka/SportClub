@@ -37,14 +37,14 @@ namespace SportClub.Data
                 .HasOne(p => p.Athlete)
                 .WithMany(a => a.Presences)
                 .HasForeignKey(p => p.AthleteID)
-                .OnDelete(DeleteBehavior.NoAction); 
+                .OnDelete(DeleteBehavior.Cascade); 
 
             // Relacja Presence → Practice (wiele Presence do jednego Practice)
             modelBuilder.Entity<Presence>()
                 .HasOne(p => p.Practice)
                 .WithMany(pr => pr.Presences)
                 .HasForeignKey(p => p.PracticeID)
-                .OnDelete(DeleteBehavior.NoAction); 
+                .OnDelete(DeleteBehavior.Restrict); 
         }
 
 

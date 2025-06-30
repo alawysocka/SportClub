@@ -274,13 +274,13 @@ namespace SportClub.Migrations
                     b.HasOne("SportClub.Models.Athlete", "Athlete")
                         .WithMany("Presences")
                         .HasForeignKey("AthleteID")
-                        .OnDelete(DeleteBehavior.NoAction)
+                        .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
                     b.HasOne("SportClub.Models.Practice", "Practice")
                         .WithMany("Presences")
                         .HasForeignKey("PracticeID")
-                        .OnDelete(DeleteBehavior.NoAction)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.Navigation("Athlete");
