@@ -2,12 +2,14 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using SportClub.Models;
+using SportClub.Models.Identity;
 
 namespace SportClub.Data
 {
-    public class SportClubContext : DbContext
+    public class SportClubContext : IdentityDbContext<AppUser>
     {
         public SportClubContext (DbContextOptions<SportClubContext> options)
             : base(options)
@@ -24,6 +26,7 @@ namespace SportClub.Data
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
+            base.OnModelCreating(modelBuilder);
             modelBuilder.Entity<Athlete>().ToTable("Athlete");
             modelBuilder.Entity<Coach>().ToTable("Coach");
             modelBuilder.Entity<Practice>().ToTable("Practice");

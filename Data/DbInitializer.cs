@@ -3,18 +3,48 @@ using Microsoft.EntityFrameworkCore;
 using SportClub.Models;
 using System;
 using System.Linq;
+using Microsoft.AspNetCore.Identity;
+using SportClub.Models.Identity;
+
 
 namespace SportClub.Data
 {
     public static class DbInitializer
     {
-        public static void Initialize(IServiceProvider serviceProvider)
+        public static async Task InitializeAsync(IServiceProvider serviceProvider)
         {
+            var roleManager = serviceProvider.GetRequiredService<RoleManager<IdentityRole>>();
+
+            string[] roles = { "Coach", "Manager" };
+
+            foreach (var role in roles)
+            {
+                if (!await roleManager.RoleExistsAsync(role))
+                {
+                    await roleManager.CreateAsync(new IdentityRole(role));
+                }
+            }
+
+            // Opcjonalnie: dodanie domyślnego managera
+            var userManager = serviceProvider.GetRequiredService<UserManager<AppUser>>();
+            string managerEmail = "admin@sportclub.com";
+            string managerPassword = "Test123!";
+
+            var existingUser = await userManager.FindByEmailAsync(managerEmail);
+            if (existingUser == null)
+            {
+                var newUser = new AppUser { UserName = managerEmail, Email = managerEmail, EmailConfirmed = true };
+                var result = await userManager.CreateAsync(newUser, managerPassword);
+                if (result.Succeeded)
+                {
+                    await userManager.AddToRoleAsync(newUser, "Manager");
+                }
+            }
+
             using (var context = new SportClubContext(
             serviceProvider.GetRequiredService<
                 DbContextOptions<SportClubContext>>()))
             {
-
                 if (context.Athletes.Any())
                 {
                     return;
