@@ -26,14 +26,14 @@ namespace SportClub.Data
             }
 
             // Opcjonalnie: dodanie domyślnego managera
-            var userManager = serviceProvider.GetRequiredService<UserManager<AppUser>>();
+            var userManager = serviceProvider.GetRequiredService<UserManager<User>>();
             string managerEmail = "admin@sportclub.com";
             string managerPassword = "Test123!";
 
             var existingUser = await userManager.FindByEmailAsync(managerEmail);
             if (existingUser == null)
             {
-                var newUser = new AppUser { UserName = managerEmail, Email = managerEmail, EmailConfirmed = true };
+                var newUser = new User { UserName = managerEmail, Email = managerEmail, EmailConfirmed = true };
                 var result = await userManager.CreateAsync(newUser, managerPassword);
                 if (result.Succeeded)
                 {

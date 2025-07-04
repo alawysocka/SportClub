@@ -9,7 +9,7 @@ using SportClub.Models.Identity;
 
 namespace SportClub.Data
 {
-    public class SportClubContext : IdentityDbContext<AppUser>
+    public class SportClubContext : IdentityDbContext<User>
     {
         public SportClubContext (DbContextOptions<SportClubContext> options)
             : base(options)

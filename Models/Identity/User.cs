@@ -4,7 +4,7 @@ using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 namespace SportClub.Models.Identity
 
 {
-    public class AppUser : IdentityUser
+    public class User : IdentityUser
     {
         
     }

@@ -8,10 +8,10 @@ namespace SportClub.Controllers
     public class AccountController : Controller
     {
 
-        private SignInManager<AppUser> _signInManager;
-        private UserManager<AppUser> _userManager;
+        private SignInManager<User> _signInManager;
+        private UserManager<User> _userManager;
 
-        public AccountController(SignInManager<AppUser> signInManager, UserManager<AppUser> userManager)
+        public AccountController(SignInManager<User> signInManager, UserManager<User> userManager)
         {
             _signInManager = signInManager;
             _userManager = userManager;
@@ -28,7 +28,7 @@ namespace SportClub.Controllers
         {
             if (ModelState.IsValid)
             {
-                AppUser user = new Models.Identity.AppUser
+                User user = new Models.Identity.User
                 {
                     UserName = registermodel.Email,
                     Email = registermodel.Email

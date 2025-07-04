@@ -10,7 +10,7 @@ builder.Services.AddDbContext<SportClubContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("SportClubContext") ?? throw new InvalidOperationException("Connection string 'SportClubContext' not found.")));
 
 // Add services to the container.
-builder.Services.AddIdentity<AppUser, IdentityRole>()
+builder.Services.AddIdentity<User, IdentityRole>()
     .AddEntityFrameworkStores<SportClubContext>()
     .AddDefaultTokenProviders();
 builder.Services.AddControllersWithViews();
