@@ -52,9 +52,9 @@ namespace SportClub.Data
 
                 var coaches = new Coach[]
                 {
-                new Coach{FirstName = "Michał", LastName = "Nowak", PhoneNumber = "+48 375 268 157" },
-                new Coach{FirstName = "Dominik", LastName = "Mazur", PhoneNumber = "+48 735 123 275" },
-                new Coach{FirstName = "Renata", LastName = "Kuchczyńska", PhoneNumber = "+48 234 643 452" }
+                new Coach{FirstName = "Michał", LastName = "Nowak", PhoneNumber = "+48 375 268 157", Email = "michal.nowak@sportclub.com"},
+                new Coach{FirstName = "Dominik", LastName = "Mazur", PhoneNumber = "+48 735 123 275", Email = "dominik.mazur@sportclub.com" },
+                new Coach{FirstName = "Renata", LastName = "Kuchczyńska", PhoneNumber = "+48 234 643 452", Email = "renata.kuchczynska@sportclub.com" }
                 };
 
                 foreach (Coach c in coaches)

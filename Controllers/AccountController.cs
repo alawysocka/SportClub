@@ -2,19 +2,22 @@
 using Microsoft.AspNetCore.Identity;
 using SportClub.Models.Identity;
 using Microsoft.AspNetCore.Authorization;
+using Microsoft.EntityFrameworkCore;
+using SportClub.Data;
 
 namespace SportClub.Controllers
 {
     public class AccountController : Controller
     {
-
+        private readonly SportClubContext _context;
         private SignInManager<User> _signInManager;
         private UserManager<User> _userManager;
 
-        public AccountController(SignInManager<User> signInManager, UserManager<User> userManager)
+        public AccountController(SignInManager<User> signInManager, UserManager<User> userManager, SportClubContext context)
         {
             _signInManager = signInManager;
             _userManager = userManager;
+            _context = context;
         }
 
         [HttpGet]
@@ -36,9 +39,21 @@ namespace SportClub.Controllers
 
                 IdentityResult result = await _userManager.CreateAsync(user, registermodel.Password);
 
+
+
                 if (result.Succeeded)
                 {
                     await _userManager.AddToRoleAsync(user, "Coach");
+
+                    // Przypisanie użytkownika do istniejącego trenera
+                    var coach = await _context.Coaches.FirstOrDefaultAsync(c => c.Email == registermodel.Email);
+                    if (coach != null)
+                    {
+                        coach.UserId = user.Id;
+                        _context.Coaches.Update(coach);
+                        await _context.SaveChangesAsync();
+                    }
+
                     await _signInManager.SignInAsync(user, isPersistent: false);
                     return RedirectToAction("Index", "Home");
                 }
@@ -76,6 +91,23 @@ namespace SportClub.Controllers
 
                 if (result.Succeeded)
                 {
+                    // Pobierz zalogowanego użytkownika
+                    var user = await _userManager.FindByEmailAsync(loginmodel.Email);
+
+                    // Znajdź trenera powiązanego z tym e-mailem
+                    var coach = await _context.Coaches
+                        .FirstOrDefaultAsync(c => c.Email == loginmodel.Email);
+
+                    if (coach != null)
+                    {
+                        // Przekazanie imienia i nazwiska trenera do widoku przez TempData
+                        TempData["LoginMessage"] = $"Zostałeś zalogowany jako trener: {coach.FirstName} {coach.LastName}";
+                    }
+                    else
+                    {
+                        TempData["LoginMessage"] = $"Zostałeś zalogowany jako użytkownik: {user.Email}";
+                    }
+
                     return RedirectToAction("Index", "Home");
                 }
 
@@ -94,7 +126,7 @@ namespace SportClub.Controllers
         [Authorize(Roles = "Manager")]
         public string CheckLoginManager()
         {
-            return "Zostałeś zalogowany jako m=koordynator.";
+            return "Zostałeś zalogowany jako koordynator.";
         }
 
     }

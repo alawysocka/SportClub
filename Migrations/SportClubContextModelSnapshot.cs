@@ -206,6 +206,10 @@ namespace SportClub.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("ID"));
 
+                    b.Property<string>("Email")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("FirstName")
                         .IsRequired()
                         .HasMaxLength(50)
@@ -220,7 +224,12 @@ namespace SportClub.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("UserId")
+                        .HasColumnType("nvarchar(450)");
+
                     b.HasKey("ID");
+
+                    b.HasIndex("UserId");
 
                     b.ToTable("Coach", (string)null);
                 });
@@ -255,7 +264,7 @@ namespace SportClub.Migrations
                     b.ToTable("Fee", (string)null);
                 });
 
-            modelBuilder.Entity("SportClub.Models.Identity.AppUser", b =>
+            modelBuilder.Entity("SportClub.Models.Identity.User", b =>
                 {
                     b.Property<string>("Id")
                         .HasColumnType("nvarchar(450)");
@@ -434,7 +443,7 @@ namespace SportClub.Migrations
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserClaim<string>", b =>
                 {
-                    b.HasOne("SportClub.Models.Identity.AppUser", null)
+                    b.HasOne("SportClub.Models.Identity.User", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -443,7 +452,7 @@ namespace SportClub.Migrations
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserLogin<string>", b =>
                 {
-                    b.HasOne("SportClub.Models.Identity.AppUser", null)
+                    b.HasOne("SportClub.Models.Identity.User", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -458,7 +467,7 @@ namespace SportClub.Migrations
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("SportClub.Models.Identity.AppUser", null)
+                    b.HasOne("SportClub.Models.Identity.User", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -467,7 +476,7 @@ namespace SportClub.Migrations
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityUserToken<string>", b =>
                 {
-                    b.HasOne("SportClub.Models.Identity.AppUser", null)
+                    b.HasOne("SportClub.Models.Identity.User", null)
                         .WithMany()
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -483,6 +492,15 @@ namespace SportClub.Migrations
                         .IsRequired();
 
                     b.Navigation("TrainingGroup");
+                });
+
+            modelBuilder.Entity("SportClub.Models.Coach", b =>
+                {
+                    b.HasOne("SportClub.Models.Identity.User", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId");
+
+                    b.Navigation("User");
                 });
 
             modelBuilder.Entity("SportClub.Models.Fee", b =>

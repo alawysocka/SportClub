@@ -1,4 +1,5 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using SportClub.Models.Identity;
+using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
 namespace SportClub.Models
@@ -24,7 +25,19 @@ namespace SportClub.Models
         [Required]
         public string PhoneNumber { get; set; }
 
+        [Display(Name = "E-mail")]
+        [Required]
+        [EmailAddress]
+        public string Email { get; set; }
+
+
+        public string? UserId { get; set; }
+
+
+
+
         public ICollection<TrainingGroup> TrainingGroups { get; set; }
         public ICollection<Practice> Practices { get; set; }
+        public User? User { get; set; }
     }
 }

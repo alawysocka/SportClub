@@ -28,7 +28,7 @@ namespace SportClub.Models
         [Display(Name = "Licencja")]
         public string LicenseNumber { get; set; }
 
-        [Display(Name = "e-mail")]
+        [Display(Name = "E-mail")]
         [Required]
         [EmailAddress]
         public string Email { get; set; }

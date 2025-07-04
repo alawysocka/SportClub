@@ -47,7 +47,7 @@ namespace SportClub.Data
                 .HasOne(p => p.Practice)
                 .WithMany(pr => pr.Presences)
                 .HasForeignKey(p => p.PracticeID)
-                .OnDelete(DeleteBehavior.Restrict); 
+                .OnDelete(DeleteBehavior.Restrict);
         }
 
 
