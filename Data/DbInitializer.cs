@@ -25,7 +25,7 @@ namespace SportClub.Data
                 }
             }
 
-            // Opcjonalnie: dodanie domyślnego managera
+            // dodanie domyślnego managera
             var userManager = serviceProvider.GetRequiredService<UserManager<User>>();
             string managerEmail = "admin@sportclub.com";
             string managerPassword = "Test123!";
