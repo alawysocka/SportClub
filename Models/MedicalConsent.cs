@@ -23,6 +23,6 @@ namespace SportClub.Models
         public int AthleteID { get; set; }
 
 
-        public Athlete Athelete { get; set; }
+        public Athlete Athlete { get; set; }
     }
 }

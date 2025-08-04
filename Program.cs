@@ -34,6 +34,8 @@ using (var scope = app.Services.CreateScope())
     catch (Exception ex)
     {
         // initialization errors
+        Console.WriteLine("Błąd podczas seedowania: " + ex);
+        throw;
     }
 }
 

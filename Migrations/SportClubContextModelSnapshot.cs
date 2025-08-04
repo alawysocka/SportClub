@@ -242,13 +242,13 @@ namespace SportClub.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("ID"));
 
-                    b.Property<int>("Amount")
-                        .HasColumnType("int");
+                    b.Property<decimal?>("Amount")
+                        .HasColumnType("decimal(18,2)");
 
                     b.Property<int>("AthleteID")
                         .HasColumnType("int");
 
-                    b.Property<DateTime>("DateOfPayment")
+                    b.Property<DateTime?>("DateOfPayment")
                         .HasColumnType("datetime2");
 
                     b.Property<DateTime>("Month")
@@ -516,13 +516,13 @@ namespace SportClub.Migrations
 
             modelBuilder.Entity("SportClub.Models.MedicalConsent", b =>
                 {
-                    b.HasOne("SportClub.Models.Athlete", "Athelete")
+                    b.HasOne("SportClub.Models.Athlete", "Athlete")
                         .WithMany("MedicalConsents")
                         .HasForeignKey("AthleteID")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.Navigation("Athelete");
+                    b.Navigation("Athlete");
                 });
 
             modelBuilder.Entity("SportClub.Models.Practice", b =>

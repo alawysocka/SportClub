@@ -36,6 +36,11 @@ namespace SportClub.Controllers
             var athlete = await _context.Athletes
                 .Include(t => t.TrainingGroup)
                     .ThenInclude(c => c.Coach)
+                .Include(p => p.Presences)
+                    .ThenInclude(s => s.Practice)
+                        .ThenInclude(c => c.Coach)
+                .Include(f => f.Fees)
+                .Include(m => m.MedicalConsents)
                 .AsNoTracking()
                 .FirstOrDefaultAsync(m => m.ID == id);
 

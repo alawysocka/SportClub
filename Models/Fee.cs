@@ -8,7 +8,7 @@ namespace SportClub.Models
 
         [Display(Name = "Miesiąc")]
         [DataType(DataType.Date)]
-        [DisplayFormat(DataFormatString = "{0:dd-MM-yyyy}", ApplyFormatInEditMode = true)]
+        [DisplayFormat(DataFormatString = "{0:MMMM yyyy}", ApplyFormatInEditMode = true)]
         public DateTime Month { get; set; }
 
         [Display(Name = "Status")]
@@ -17,10 +17,11 @@ namespace SportClub.Models
         [Display(Name = "Data wpłaty")]
         [DisplayFormat(DataFormatString = "{0:dd-MM-yyyy}", ApplyFormatInEditMode = true)]
         [DataType(DataType.Date)]
-        public DateTime DateOfPayment { get; set; }
+        public DateTime? DateOfPayment { get; set; }
 
         [Display(Name = "Kwota")]
-        public int Amount { get; set; }
+        [DisplayFormat(DataFormatString = "{0:C0}", ApplyFormatInEditMode = false)]
+        public decimal? Amount { get; set; }
 
         [Display(Name = "Zawodnik")]
         public int AthleteID { get; set; }

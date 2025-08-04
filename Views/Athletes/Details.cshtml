@@ -46,6 +46,48 @@
         <dd class="col-sm-10">
             @Html.DisplayFor(Model => Model.TrainingGroup.Coach.FullName)
         </dd>
+        <dt class="col-sm-2">
+            Badania lekarskie
+        </dt>
+        <dd class="col-sm-10">
+            <table class="table">
+                <tr>
+                    <th>Koniec ważności badań</th>
+                    <th>Data wpisu</th>
+                    <th>Skan</th>
+                </tr>
+            </table>
+        </dd>
+        <dt class="col-sm-2">
+            Składki członkowskie
+        </dt>
+        <dd class="col-sm-10">
+            <table class="table">
+                <tr>
+                    <th>Okres</th>
+                    <th>Status płatności</th>
+                    <th>Data wpłaty</th>
+                    <th>Kwota</th>
+                </tr>
+                @foreach (var item in Model.Fees)
+                {
+                    <tr>
+                        <td>
+                            @Html.DisplayFor(modelItem => item.Month)
+                        </td>
+                        <td>
+                            @Html.DisplayFor(modelItem => item.Status)
+                        </td>
+                        <td>
+                            @Html.DisplayFor(modelItem => item.DateOfPayment)
+                        </td>
+                        <td>
+                            @Html.DisplayFor(modelItem => item.Amount)
+                        </td>
+                    </tr>
+                }
+            </table>
+        </dd>
     </dl>
 </div>
 <div>

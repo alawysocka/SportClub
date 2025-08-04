@@ -45,10 +45,12 @@ namespace SportClub.Data
             serviceProvider.GetRequiredService<
                 DbContextOptions<SportClubContext>>()))
             {
+
                 if (context.Athletes.Any())
                 {
                     return;
                 }
+                
 
                 var coaches = new Coach[]
                 {
@@ -59,7 +61,8 @@ namespace SportClub.Data
 
                 foreach (Coach c in coaches)
                 {
-                    context.Coaches.Add(c);
+                    
+                        context.Coaches.Add(c);
                 }
                 context.SaveChanges();
 
@@ -72,7 +75,8 @@ namespace SportClub.Data
                 };
                 foreach (TrainingGroup t in trainingGroups)
                 {
-                    context.TrainingGroups.Add(t);
+                    
+                        context.TrainingGroups.Add(t);
                 }
                 context.SaveChanges();
 
@@ -107,7 +111,8 @@ namespace SportClub.Data
 
                 foreach (Athlete a in athletes)
                 {
-                    context.Athletes.Add(a);
+                    
+                        context.Athletes.Add(a);
                 }
                 context.SaveChanges();
 
@@ -157,7 +162,8 @@ namespace SportClub.Data
                 };
                 foreach (Practice p in practices)
                 {
-                    context.Practices.Add(p);
+                    
+                        context.Practices.Add(p);
                 }
                 context.SaveChanges();
 
@@ -178,6 +184,63 @@ namespace SportClub.Data
                     {
                         context.Presences.Add(p);
                     }
+                }
+                context.SaveChanges();
+
+                var fees = new Fee[]
+{
+                    new Fee{AthleteID = 1, Month = new DateTime(2025, 4, 1), Status = true, DateOfPayment = new DateTime(2025, 4, 12), Amount = 50},
+                    new Fee{AthleteID = 1, Month = new DateTime(2025, 5, 1), Status = true, DateOfPayment = new DateTime(2025, 5, 12), Amount = 50},
+                    new Fee{AthleteID = 1, Month = new DateTime(2025, 6, 1), Status = false},
+                    new Fee{AthleteID = 1, Month = new DateTime(2025, 7, 1), Status = true, DateOfPayment = new DateTime(2025, 7, 12), Amount = 50},
+                    new Fee{AthleteID = 2, Month = new DateTime(2025, 4, 1), Status = true, DateOfPayment = new DateTime(2025, 4, 12), Amount = 50},
+                    new Fee{AthleteID = 2, Month = new DateTime(2025, 5, 1), Status = true, DateOfPayment = new DateTime(2025, 5, 12), Amount = 50},
+                    new Fee{AthleteID = 2, Month = new DateTime(2025, 6, 1), Status = true, DateOfPayment = new DateTime(2025, 6, 12), Amount = 50},
+                    new Fee{AthleteID = 2, Month = new DateTime(2025, 7, 1), Status = true, DateOfPayment = new DateTime(2025, 7, 12), Amount = 50},
+                    new Fee{AthleteID = 3, Month = new DateTime(2025, 4, 1), Status = true, DateOfPayment = new DateTime(2025, 4, 12), Amount = 50},
+                    new Fee{AthleteID = 3, Month = new DateTime(2025, 5, 1), Status = false },
+                    new Fee{AthleteID = 3, Month = new DateTime(2025, 6, 1), Status = true, DateOfPayment = new DateTime(2025, 6, 12), Amount = 50},
+                    new Fee{AthleteID = 3, Month = new DateTime(2025, 7, 1), Status = true, DateOfPayment = new DateTime(2025, 7, 12), Amount = 50},
+                    new Fee{AthleteID = 4, Month = new DateTime(2025, 4, 1), Status = true, DateOfPayment = new DateTime(2025, 4, 12), Amount = 50},
+                    new Fee{AthleteID = 4, Month = new DateTime(2025, 5, 1), Status = true, DateOfPayment = new DateTime(2025, 5, 12), Amount = 50},
+                    new Fee{AthleteID = 4, Month = new DateTime(2025, 6, 1), Status = true, DateOfPayment = new DateTime(2025, 6, 12), Amount = 50},
+                    new Fee{AthleteID = 4, Month = new DateTime(2025, 7, 1), Status = true, DateOfPayment = new DateTime(2025, 7, 12), Amount = 50},
+                    new Fee{AthleteID = 5, Month = new DateTime(2025, 4, 1), Status = true, DateOfPayment = new DateTime(2025, 4, 12), Amount = 50},
+                    new Fee{AthleteID = 5, Month = new DateTime(2025, 5, 1), Status = true, DateOfPayment = new DateTime(2025, 5, 12), Amount = 50},
+                    new Fee{AthleteID = 5, Month = new DateTime(2025, 6, 1), Status = true, DateOfPayment = new DateTime(2025, 6, 12), Amount = 50},
+                    new Fee{AthleteID = 5, Month = new DateTime(2025, 7, 1), Status = true, DateOfPayment = new DateTime(2025, 7, 12), Amount = 50},
+                    new Fee{AthleteID = 6, Month = new DateTime(2025, 4, 1), Status = false},
+                    new Fee{AthleteID = 6, Month = new DateTime(2025, 5, 1), Status = true, DateOfPayment = new DateTime(2025, 5, 12), Amount = 50},
+                    new Fee{AthleteID = 6, Month = new DateTime(2025, 6, 1), Status = true, DateOfPayment = new DateTime(2025, 6, 12), Amount = 50},
+                    new Fee{AthleteID = 6, Month = new DateTime(2025, 7, 1), Status = true, DateOfPayment = new DateTime(2025, 7, 12), Amount = 50},
+                    new Fee{AthleteID = 7, Month = new DateTime(2025, 4, 1), Status = true, DateOfPayment = new DateTime(2025, 4, 12), Amount = 50},
+                    new Fee{AthleteID = 7, Month = new DateTime(2025, 5, 1), Status = true, DateOfPayment = new DateTime(2025, 5, 12), Amount = 50},
+                    new Fee{AthleteID = 7, Month = new DateTime(2025, 6, 1), Status = true, DateOfPayment = new DateTime(2025, 6, 12), Amount = 50},
+                    new Fee{AthleteID = 7, Month = new DateTime(2025, 7, 1), Status = true, DateOfPayment = new DateTime(2025, 7, 12), Amount = 50},
+                    new Fee{AthleteID = 8, Month = new DateTime(2025, 4, 1), Status = false},
+                    new Fee{AthleteID = 8, Month = new DateTime(2025, 5, 1), Status = true, DateOfPayment = new DateTime(2025, 5, 12), Amount = 50},
+                    new Fee{AthleteID = 8, Month = new DateTime(2025, 6, 1), Status = true, DateOfPayment = new DateTime(2025, 6, 12), Amount = 50},
+                    new Fee{AthleteID = 8, Month = new DateTime(2025, 7, 1), Status = true, DateOfPayment = new DateTime(2025, 7, 12), Amount = 50},
+                    new Fee{AthleteID = 9, Month = new DateTime(2025, 4, 1), Status = true, DateOfPayment = new DateTime(2025, 4, 12), Amount = 50},
+                    new Fee{AthleteID = 9, Month = new DateTime(2025, 5, 1), Status = true, DateOfPayment = new DateTime(2025, 5, 12), Amount = 50},
+                    new Fee{AthleteID = 9, Month = new DateTime(2025, 6, 1), Status = true, DateOfPayment = new DateTime(2025, 6, 12), Amount = 50},
+                    new Fee{AthleteID = 9, Month = new DateTime(2025, 7, 1), Status = false},
+                    new Fee{AthleteID = 10, Month = new DateTime(2025, 4, 1), Status = true, DateOfPayment = new DateTime(2025, 4, 12), Amount = 50},
+                    new Fee{AthleteID = 10, Month = new DateTime(2025, 5, 1), Status = true, DateOfPayment = new DateTime(2025, 5, 12), Amount = 50},
+                    new Fee{AthleteID = 10, Month = new DateTime(2025, 6, 1), Status = true, DateOfPayment = new DateTime(2025, 6, 12), Amount = 50},
+                    new Fee{AthleteID = 10, Month = new DateTime(2025, 7, 1), Status = true, DateOfPayment = new DateTime(2025, 7, 12), Amount = 50},
+                    new Fee{AthleteID = 11, Month = new DateTime(2025, 4, 1), Status = true, DateOfPayment = new DateTime(2025, 4, 12), Amount = 50},
+                    new Fee{AthleteID = 11, Month = new DateTime(2025, 5, 1), Status = true, DateOfPayment = new DateTime(2025, 5, 12), Amount = 50},
+                    new Fee{AthleteID = 11, Month = new DateTime(2025, 6, 1), Status = true, DateOfPayment = new DateTime(2025, 6, 12), Amount = 50},
+                    new Fee{AthleteID = 11, Month = new DateTime(2025, 7, 1), Status = true, DateOfPayment = new DateTime(2025, 7, 12), Amount = 50},
+                    new Fee{AthleteID = 12, Month = new DateTime(2025, 4, 1), Status = false},
+                    new Fee{AthleteID = 12, Month = new DateTime(2025, 5, 1), Status = true, DateOfPayment = new DateTime(2025, 5, 12), Amount = 50},
+                    new Fee{AthleteID = 12, Month = new DateTime(2025, 6, 1), Status = true, DateOfPayment = new DateTime(2025, 6, 12), Amount = 50},
+                    new Fee{AthleteID = 12, Month = new DateTime(2025, 7, 1), Status = true, DateOfPayment = new DateTime(2025, 7, 12), Amount = 50},
+};
+                foreach (Fee f in fees)
+                {
+                    context.Fees.Add(f);
                 }
                 context.SaveChanges();
 
