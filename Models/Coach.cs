@@ -29,10 +29,15 @@ namespace SportClub.Models
         [Required]
         [EmailAddress]
         public string Email { get; set; }
-
-
         public string? UserId { get; set; }
-
+        [Display(Name =" Imię i nazwisko")]
+        public string FullName
+        {
+            get
+            {
+                return LastName + " " + FirstName;
+            }
+        }
 
 
 

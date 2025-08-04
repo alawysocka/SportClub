@@ -4,24 +4,12 @@
     ViewData["Title"] = "Details";
 }
 
-<h1>Details</h1>
+<h1>@Html.DisplayFor(model => model.FullName)</h1>
 
 <div>
-    <h4>Athlete</h4>
+    <h4>Zawodnik</h4>
     <hr />
     <dl class="row">
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.FirstName)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.FirstName)
-        </dd>
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.LastName)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.LastName)
-        </dd>
         <dt class = "col-sm-2">
             @Html.DisplayNameFor(model => model.DateOfBirth)
         </dt>
@@ -45,6 +33,18 @@
         </dt>
         <dd class = "col-sm-10">
             @Html.DisplayFor(model => model.Gender)
+        </dd>
+        <dt class="col-sm-2">
+            Grupa trenignowa
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(Model => Model.TrainingGroup.Name)
+        </dd>
+        <dt class="col-sm-2">
+            Trener
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(Model => Model.TrainingGroup.Coach.FullName)
         </dd>
     </dl>
 </div>

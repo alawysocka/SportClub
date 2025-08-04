@@ -39,6 +39,14 @@ namespace SportClub.Models
 
         [Display(Name = "Grupa treningowa")]
         public int TrainingGroupID { get; set; }
+        [Display(Name = " Imię i nazwisko")]
+        public string FullName
+        {
+            get
+            {
+                return LastName + " " + FirstName;
+            }
+        }
 
 
 
