@@ -55,6 +55,7 @@ namespace SportClub.Controllers
         // GET: Athletes/Create
         public IActionResult Create()
         {
+            ViewData["TrainingGroupID"] = new SelectList(_context.TrainingGroups, "ID", "Name");
             return View();
         }
 
@@ -63,14 +64,42 @@ namespace SportClub.Controllers
         // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Create([Bind("ID,FirstName,LastName,DateOfBirth,LicenseNumber,Email,Gender")] Athlete athlete)
+        public async Task<IActionResult> Create([Bind("FirstName,LastName,DateOfBirth,LicenseNumber,Email,Gender,TrainingGroupID")] Athlete athlete)
         {
-            if (ModelState.IsValid)
+
+            Console.WriteLine("CREATE POST METHOD CALLED");
+            try
             {
-                _context.Add(athlete);
-                await _context.SaveChangesAsync();
-                return RedirectToAction(nameof(Index));
+                if (ModelState.IsValid)
+                {
+                    _context.Add(athlete);
+                    await _context.SaveChangesAsync();
+                    return RedirectToAction(nameof(Index));
+                }
+                else
+                {
+                    Console.WriteLine("ModelState is NOT valid");
+                }
             }
+            catch (DbUpdateException /* ex */)
+            {
+                Console.WriteLine("ModelState exeption");
+                //Log the error (uncomment ex variable name and write a log.
+                ModelState.AddModelError("", "Unable to save changes. " +
+                    "Try again, and if the problem persists " +
+                    "see your system administrator.");
+
+            }
+
+            // to bylo do debugowania
+            foreach (var modelState in ModelState)
+            {
+                foreach (var error in modelState.Value.Errors)
+                {
+                    Console.WriteLine($"ModelState error in field '{modelState.Key}': {error.ErrorMessage}");
+                }
+            }
+            ViewData["TrainingGroupID"] = new SelectList(_context.TrainingGroups, "ID", "Name", athlete.TrainingGroupID);
             return View(athlete);
         }
 
@@ -87,42 +116,63 @@ namespace SportClub.Controllers
             {
                 return NotFound();
             }
+            ViewData["TrainingGroupID"] = new SelectList(_context.TrainingGroups, "ID", "Name", athlete.TrainingGroupID);
             return View(athlete);
         }
 
         // POST: Athletes/Edit/5
         // To protect from overposting attacks, enable the specific properties you want to bind to.
         // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
-        [HttpPost]
+        [HttpPost, ActionName("Edit")]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Edit(int id, [Bind("ID,FirstName,LastName,DateOfBirth,LicenseNumber,Email,Gender")] Athlete athlete)
+        public async Task<IActionResult> EditPost(int? id)
         {
-            if (id != athlete.ID)
+            if (id == null)
             {
                 return NotFound();
             }
 
-            if (ModelState.IsValid)
+            var athleteToUpdate = await _context.Athletes
+                .FirstOrDefaultAsync(a => a.ID == id);
+
+            if (athleteToUpdate == null)
+            {
+                return NotFound();
+            }
+
+            if (await TryUpdateModelAsync<Athlete>(
+                athleteToUpdate,
+                "",
+                a => a.FirstName,
+                a => a.LastName,
+                a => a.DateOfBirth,
+                a => a.LicenseNumber,
+                a => a.Email,
+                a => a.Gender,
+                a => a.TrainingGroupID))
             {
                 try
                 {
-                    _context.Update(athlete);
                     await _context.SaveChangesAsync();
+                    return RedirectToAction(nameof(Index));
                 }
-                catch (DbUpdateConcurrencyException)
+                catch (DbUpdateException)
                 {
-                    if (!AthleteExists(athlete.ID))
-                    {
-                        return NotFound();
-                    }
-                    else
-                    {
-                        throw;
-                    }
+                    ModelState.AddModelError("", "Nie udało się zapisać zmian. Spróbuj ponownie lub skontaktuj się z administratorem.");
                 }
-                return RedirectToAction(nameof(Index));
             }
-            return View(athlete);
+            // to bylo do debugowania
+            foreach (var modelState in ModelState)
+            {
+                foreach (var error in modelState.Value.Errors)
+                {
+                    Console.WriteLine($"ModelState error in field '{modelState.Key}': {error.ErrorMessage}");
+                }
+            }
+
+            // Jeśli się nie uda, ponownie ustaw listę rozwijaną
+            ViewData["TrainingGroupID"] = new SelectList(_context.TrainingGroups, "ID", "Name", athleteToUpdate.TrainingGroupID);
+            return View(athleteToUpdate);
         }
 
         // GET: Athletes/Delete/5

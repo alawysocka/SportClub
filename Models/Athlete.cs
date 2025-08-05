@@ -22,7 +22,7 @@ namespace SportClub.Models
 
         [Display(Name = "Data urodzenia")]
         [DataType(DataType.Date)]
-        [DisplayFormat(DataFormatString = "{0:dd-MM-yyyy}", ApplyFormatInEditMode = true)]
+        [DisplayFormat(DataFormatString = "{0:dd-MM-yyyy}", ApplyFormatInEditMode = false)]
         public DateTime DateOfBirth { get; set; }
 
         [Display(Name = "Licencja")]
@@ -38,6 +38,7 @@ namespace SportClub.Models
         public string Gender { get; set; }
 
         [Display(Name = "Grupa treningowa")]
+        [Required(ErrorMessage = "Wybierz grupę treningową.")]
         public int TrainingGroupID { get; set; }
         [Display(Name = " Imię i nazwisko")]
         public string FullName

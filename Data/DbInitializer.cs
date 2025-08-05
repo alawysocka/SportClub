@@ -61,8 +61,11 @@ namespace SportClub.Data
 
                 foreach (Coach c in coaches)
                 {
-                    
+
+                    if (!context.Coaches.Any(x => x.Email == c.Email))
+                    {
                         context.Coaches.Add(c);
+                    }
                 }
                 context.SaveChanges();
 
@@ -75,7 +78,8 @@ namespace SportClub.Data
                 };
                 foreach (TrainingGroup t in trainingGroups)
                 {
-                    
+
+                    if (!context.TrainingGroups.Any(x => x.Name == t.Name && x.CoachID == t.CoachID))
                         context.TrainingGroups.Add(t);
                 }
                 context.SaveChanges();
@@ -111,7 +115,7 @@ namespace SportClub.Data
 
                 foreach (Athlete a in athletes)
                 {
-                    
+                    if (!context.Athletes.Any(x => x.LicenseNumber == a.LicenseNumber))
                         context.Athletes.Add(a);
                 }
                 context.SaveChanges();
@@ -162,8 +166,14 @@ namespace SportClub.Data
                 };
                 foreach (Practice p in practices)
                 {
-                    
+
+                    if (!context.Practices.Any(x =>
+                    x.Title == p.Title &&
+                    x.PracticeDate == p.PracticeDate &&
+                    x.CoachID == p.CoachID))
+                    {
                         context.Practices.Add(p);
+                    }
                 }
                 context.SaveChanges();
 
@@ -240,7 +250,17 @@ namespace SportClub.Data
 };
                 foreach (Fee f in fees)
                 {
-                    context.Fees.Add(f);
+                    if (!context.Athletes.Any(a => a.ID == f.AthleteID))
+                        continue;
+
+                    bool exists = context.Fees.Any(x =>
+                        x.AthleteID == f.AthleteID &&
+                        x.Month.Year == f.Month.Year &&
+                        x.Month.Month == f.Month.Month);
+                    if (!exists)
+                    {
+                        context.Fees.Add(f);
+                    }
                 }
                 context.SaveChanges();
 
