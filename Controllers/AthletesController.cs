@@ -4,9 +4,11 @@ using System.Linq;
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
+using Microsoft.Data.SqlClient;
 using Microsoft.EntityFrameworkCore;
 using SportClub.Data;
 using SportClub.Models;
+
 
 namespace SportClub.Controllers
 {
@@ -20,9 +22,40 @@ namespace SportClub.Controllers
         }
 
         // GET: Athletes
-        public async Task<IActionResult> Index()
+        public async Task<IActionResult> Index(string sortOrder, string searchString)
         {
-            return View(await _context.Athletes.ToListAsync());
+            ViewData["NameSortParam"] = String.IsNullOrEmpty(sortOrder) ? "name_desc" : "";
+            ViewData["GroupSortParam"] = sortOrder == "Group" ? "group_desc" : "Group";
+            ViewData["CurrentFilter"] = searchString;
+            var athletes = from a in _context.Athletes
+                           select a;
+
+            if(!String.IsNullOrEmpty(searchString))
+            {
+                athletes = athletes.Where(a => a.LastName.Contains(searchString) || a.FirstName.Contains(searchString));
+            }
+
+            switch (sortOrder)
+            {
+                case "name_desc":
+                    athletes = athletes.OrderByDescending(a => a.LastName);
+                    break;
+
+                case "Group":
+                    athletes = athletes.OrderBy(a => a.TrainingGroupID);
+                    break;
+
+                case "group_desc":
+                    athletes = athletes.OrderByDescending(a => a.TrainingGroupID);
+                    break;
+
+                default:
+                    athletes = athletes.OrderBy(a => a.LastName);
+                    break;
+            }
+
+            return View(await athletes.AsNoTracking().ToListAsync());
+
         }
 
         // GET: Athletes/Details/5
