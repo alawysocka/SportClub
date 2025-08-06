@@ -26,11 +26,14 @@ namespace SportClub.Controllers
         {
             ViewData["NameSortParam"] = String.IsNullOrEmpty(sortOrder) ? "name_desc" : "";
             ViewData["GroupSortParam"] = sortOrder == "Group" ? "group_desc" : "Group";
+            ViewData["DateSortParam"] = sortOrder == "Date" ? "date_desc" : "Date";
             ViewData["CurrentFilter"] = searchString;
-            var athletes = from a in _context.Athletes
-                           select a;
+            var athletes = _context.Athletes
+                .Include(a => a.TrainingGroup)
+                    .ThenInclude(g => g.Coach)
+                .AsQueryable();
 
-            if(!String.IsNullOrEmpty(searchString))
+            if (!String.IsNullOrEmpty(searchString))
             {
                 athletes = athletes.Where(a => a.LastName.Contains(searchString) || a.FirstName.Contains(searchString));
             }
@@ -42,11 +45,19 @@ namespace SportClub.Controllers
                     break;
 
                 case "Group":
-                    athletes = athletes.OrderBy(a => a.TrainingGroupID);
+                    athletes = athletes.OrderBy(a => a.TrainingGroup.Name);
                     break;
 
                 case "group_desc":
-                    athletes = athletes.OrderByDescending(a => a.TrainingGroupID);
+                    athletes = athletes.OrderByDescending(a => a.TrainingGroup.Name);
+                    break;
+
+                case "Date":
+                    athletes = athletes.OrderBy(a => a.DateOfBirth);
+                    break;
+
+                case "date_desc":
+                    athletes = athletes.OrderByDescending(a => a.DateOfBirth);
                     break;
 
                 default:

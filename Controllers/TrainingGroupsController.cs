@@ -36,6 +36,7 @@ namespace SportClub.Controllers
 
             var trainingGroup = await _context.TrainingGroups
                 .Include(t => t.Coach)
+                .Include(a => a.Athletes)
                 .FirstOrDefaultAsync(m => m.ID == id);
             if (trainingGroup == null)
             {
