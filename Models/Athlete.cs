@@ -51,10 +51,10 @@ namespace SportClub.Models
 
 
 
-        public TrainingGroup TrainingGroup { get; set; }
-        public ICollection<Presence> Presences { get; set; }
-        public ICollection<Fee> Fees { get; set; }
-        public ICollection<MedicalConsent> MedicalConsents { get; set; }
+        public TrainingGroup? TrainingGroup { get; set; }
+        public ICollection<Presence>? Presences { get; set; }
+        public ICollection<Fee>? Fees { get; set; }
+        public ICollection<MedicalConsent>? MedicalConsents { get; set; }
 
 
     }

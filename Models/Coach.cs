@@ -21,7 +21,8 @@ namespace SportClub.Models
         public string LastName { get; set; }
 
         [Display(Name = "Numer telefonu")]
-        [Phone]
+        [RegularExpression(@"^\+\d{2}\s\d{3}\s\d{3}\s\d{3}$",
+            ErrorMessage = "Numer telefonu musi być w formacie +00 000 000 000.")]
         [Required]
         public string PhoneNumber { get; set; }
 
@@ -41,8 +42,8 @@ namespace SportClub.Models
 
 
 
-        public ICollection<TrainingGroup> TrainingGroups { get; set; }
-        public ICollection<Practice> Practices { get; set; }
+        public ICollection<TrainingGroup>? TrainingGroups { get; set; }
+        public ICollection<Practice>? Practices { get; set; }
         public User? User { get; set; }
     }
 }

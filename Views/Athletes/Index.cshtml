@@ -60,10 +60,10 @@
                     @Html.DisplayFor(modelItem => item.DateOfBirth)
                 </td>
                 <td>
-                    @item.TrainingGroup?.Name
+                    @Html.DisplayFor(modelItem => item.TrainingGroup.Name)
                 </td>
                 <td>
-                    @item.TrainingGroup?.Coach?.FullName
+                    @Html.DisplayFor(modelItem => item.TrainingGroup.Coach.FullName)
                 </td>
                 <td>
                     <a asp-action="Edit" asp-route-id="@item.ID">Edit</a> |

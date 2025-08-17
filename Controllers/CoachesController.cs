@@ -4,6 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
+using Microsoft.Data.SqlClient;
 using Microsoft.EntityFrameworkCore;
 using SportClub.Data;
 using SportClub.Models;
@@ -20,10 +21,32 @@ namespace SportClub.Controllers
         }
 
         // GET: Coaches
-        public async Task<IActionResult> Index()
+        public async Task<IActionResult> Index(string sortOrder, string searchString)
         {
-            var sportClubContext = _context.Coaches.Include(c => c.User);
-            return View(await sportClubContext.ToListAsync());
+            ViewData["NameSortParam"] = String.IsNullOrEmpty(sortOrder) ? "name_desc" : "";
+            ViewData["CurrentFilter"] = searchString;
+            var coaches = _context.Coaches
+                .Include(tg => tg.TrainingGroups)
+                .AsQueryable();
+
+            if (!String.IsNullOrEmpty(searchString))
+            {
+                coaches = coaches.Where(a => a.LastName.Contains(searchString) || a.FirstName.Contains(searchString));
+            }
+
+
+            switch (sortOrder)
+            {
+                case "name_desc":
+                    coaches = coaches.OrderByDescending(a => a.LastName);
+                    break;
+
+                default:
+                    coaches = coaches.OrderBy(a => a.LastName);
+                    break;
+            }
+
+            return View(await coaches.AsNoTracking().ToListAsync());
         }
 
         // GET: Coaches/Details/5
@@ -35,8 +58,11 @@ namespace SportClub.Controllers
             }
 
             var coach = await _context.Coaches
-                .Include(c => c.User)
+                .Include(tr => tr.TrainingGroups)
+                    .ThenInclude(a => a.Athletes)
+                .AsNoTracking()
                 .FirstOrDefaultAsync(m => m.ID == id);
+
             if (coach == null)
             {
                 return NotFound();

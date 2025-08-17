@@ -49,45 +49,86 @@
         <dt class="col-sm-2">
             Badania lekarskie
         </dt>
+        
         <dd class="col-sm-10">
-            <table class="table">
-                <tr>
-                    <th>Koniec ważności badań</th>
-                    <th>Data wpisu</th>
-                    <th>Skan</th>
-                </tr>
-            </table>
+            @if (Model.MedicalConsents != null && Model.MedicalConsents.Any())
+            {
+                <table class="table">
+                    <tr>
+                        <th>Koniec ważności badań</th>
+                        <th>Data wpisu</th>
+                        <th>Skan</th>
+                    </tr>
+                    @foreach (var item in Model.MedicalConsents)
+                    {
+                        <tr>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.ValidityDate)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.EntryDate)
+                            </td>
+                            
+                            <td>
+
+                                @if (item.Scan != null && item.Scan.Length > 0)
+                                {
+                                   
+                                }
+                                else
+                                {
+                                    <span>Brak skanu</span>
+                                }
+                            </td>
+                            
+                        </tr>
+                    }
+                </table>
+            }
+            else
+            {
+                <p><em>Brak badań lekarskich.</em></p>
+            }
         </dd>
+        
         <dt class="col-sm-2">
             Składki członkowskie
         </dt>
         <dd class="col-sm-10">
-            <table class="table">
-                <tr>
-                    <th>Okres</th>
-                    <th>Status płatności</th>
-                    <th>Data wpłaty</th>
-                    <th>Kwota</th>
-                </tr>
-                @foreach (var item in Model.Fees)
-                {
+            @if (Model.Fees != null && Model.Fees.Any())
+            {
+                <table class="table">
                     <tr>
-                        <td>
-                            @Html.DisplayFor(modelItem => item.Month)
-                        </td>
-                        <td>
-                            @Html.DisplayFor(modelItem => item.Status)
-                        </td>
-                        <td>
-                            @Html.DisplayFor(modelItem => item.DateOfPayment)
-                        </td>
-                        <td>
-                            @Html.DisplayFor(modelItem => item.Amount)
-                        </td>
+                        <th>Okres</th>
+                        <th>Status płatności</th>
+                        <th>Data wpłaty</th>
+                        <th>Kwota</th>
                     </tr>
-                }
-            </table>
+                    @foreach (var item in Model.Fees)
+                    {
+                        <tr>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.Month)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.Status)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.DateOfPayment)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(modelItem => item.Amount)
+                            </td>
+                        </tr>
+                    }
+                </table>
+            }
+            else
+            {
+                <p><em>Brak składek członkowskich.</em></p>
+            }
         </dd>
+
     </dl>
 </div>
 <div>

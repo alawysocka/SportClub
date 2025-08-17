@@ -4,24 +4,12 @@
     ViewData["Title"] = "Details";
 }
 
-<h1>Details</h1>
+<h1>@Html.DisplayFor(model => model.FullName)</h1>
 
 <div>
-    <h4>Coach</h4>
+    <h4>Trener</h4>
     <hr />
     <dl class="row">
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.FirstName)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.FirstName)
-        </dd>
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.LastName)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.LastName)
-        </dd>
         <dt class = "col-sm-2">
             @Html.DisplayNameFor(model => model.PhoneNumber)
         </dt>
@@ -34,14 +22,54 @@
         <dd class = "col-sm-10">
             @Html.DisplayFor(model => model.Email)
         </dd>
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.User)
+        <dt class="col-sm-2">
+            Grupy treningowe
         </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.User.Id)
+        <dd class="col-sm-10">
+            @if (Model.TrainingGroups != null && Model.TrainingGroups.Any())
+            {
+                @foreach (var item in Model.TrainingGroups)
+                {
+                    <h5>@Html.DisplayFor(modelItem => item.Name)</h5>
+
+                    @if (item.Athletes != null && item.Athletes.Any())
+                    {
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th>Zawodnik</th>
+                                    <th>Data urodzenia</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var athlete in item.Athletes)
+                                {
+                                    <tr>
+                                        <td>@Html.DisplayFor(modelItem => athlete.FullName)</td>
+                                        <td>@Html.DisplayFor(modelItem => athlete.DateOfBirth)</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    }
+                    else
+                    {
+                        <p><em>Brak zawodników w tej grupie.</em></p>
+                    }
+                }
+            }
+            else
+            {
+                <p><em>Ten trener nie prowadzi żadnych grup.</em></p>
+            }
         </dd>
+        
+
     </dl>
 </div>
+
+
+
 <div>
     <a asp-action="Edit" asp-route-id="@Model?.ID">Edit</a> |
     <a asp-action="Index">Back to List</a>
