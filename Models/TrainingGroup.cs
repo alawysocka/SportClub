@@ -15,7 +15,7 @@ namespace SportClub.Models
         public int CoachID { get; set; }
 
 
-        public Coach Coach { get; set; }
+        public Coach? Coach { get; set; }
         public ICollection<Athlete>? Athletes { get; set; }
     }
 }

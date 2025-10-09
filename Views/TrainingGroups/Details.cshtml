@@ -15,6 +15,12 @@
         <dd class = "col-sm-10">
             @Html.DisplayFor(model => model.Coach.FullName)
         </dd>
+
+        <a asp-action="EditAthletes" asp-route-id="@Model.ID" class="btn btn-warning mb-3">
+            Edytuj listę zawodników
+        </a>
+
+
         <dt class="col-sm-2">
             Zawodnicy
         </dt>

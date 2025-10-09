@@ -1,0 +1,67 @@
+﻿@model SportClub.Models.ViewModels.ConfirmGroupChangesViewModel
+
+@{
+    ViewData["Title"] = "Potwierdź zmiany";
+}
+
+<h2>Potwierdź zmiany w grupie: @Model.OriginalGroupName</h2>
+
+<div asp-validation-summary="All" class="text-danger"></div>
+
+<hr />
+
+<form asp-action="SaveChanges" method="post">
+    <input type="hidden" asp-for="OriginalGroupID" />
+
+    @if (Model.AddedAthletes.Any())
+    {
+        <h3>Zawodnicy dodani do tej grupy</h3>
+        <ul class="list-group mb-4">
+            @foreach (var athlete in Model.AddedAthletes)
+            {
+                <li class="list-group-item">@athlete.FullName</li>
+                <input type="hidden" name="addedAthleteIds" value="@athlete.ID" />
+            }
+        </ul>
+    }
+
+    @if (Model.ReassignedAthletes.Any())
+    {
+        <h3>Wybierz nową grupę dla usuniętych zawodników</h3>
+        <p class="text-danger">Zmiany nie zostaną zapisane, dopóki nie przypiszesz nowej grupy każdemu zawodnikowi z listy poniżej.</p>
+
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Zawodnik</th>
+                    <th>Nowa grupa treningowa</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (int i = 0; i < Model.ReassignedAthletes.Count; i++)
+                {
+                    <tr>
+                        <td>
+                            @Model.ReassignedAthletes[i].FullName
+                            <input type="hidden" asp-for="@Model.ReassignedAthletes[i].AthleteID" />
+                            <input type="hidden" asp-for="@Model.ReassignedAthletes[i].FullName" />
+                        </td>
+                        <td>
+                            <select asp-for="@Model.ReassignedAthletes[i].NewTrainingGroupID" asp-items="@Model.AvailableGroups" class="form-control">
+                                <option value="0">-- Wybierz grupę --</option>
+                            </select>
+                            <span asp-validation-for="@Model.ReassignedAthletes[i].NewTrainingGroupID" class="text-danger"></span>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+
+    <div class="form-group mt-4">
+        <button type="submit" class="btn btn-primary">Zatwierdź zmiany</button>
+        <a asp-action="Details" asp-route-id="@Model.OriginalGroupID" class="btn btn-secondary">Anuluj</a>
+    </div>
+</form>
