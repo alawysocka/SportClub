@@ -1,54 +1,63 @@
 ﻿@model SportClub.Models.Fee
 
 @{
-    ViewData["Title"] = "Edit";
+    ViewData["Title"] = "Edycja składki";
 }
 
-<h1>Edit</h1>
+<h1>Edycja składki</h1>
 
-<h4>Fee</h4>
-<hr />
+<h4>Zawodnik: @Model.Athlete.FullName</h4>
+<h5>Miesiąc: @Model.Month.ToString("MMMM yyyy")</h5>
+<br />
+
 <div class="row">
     <div class="col-md-4">
         <form asp-action="Edit">
             <div asp-validation-summary="ModelOnly" class="text-danger"></div>
             <input type="hidden" asp-for="ID" />
-            <div class="form-group">
-                <label asp-for="Month" class="control-label"></label>
-                <input asp-for="Month" class="form-control" />
-                <span asp-validation-for="Month" class="text-danger"></span>
-            </div>
-            <div class="form-group form-check">
+            <input type="hidden" asp-for="Month" />
+            <input type="hidden" asp-for="AthleteID" />
+
+            <div class="form-group form-check mb-3">
                 <label class="form-check-label">
                     <input class="form-check-input" asp-for="Status" /> @Html.DisplayNameFor(model => model.Status)
                 </label>
             </div>
-            <div class="form-group">
+            <div class="form-group mb-3">
                 <label asp-for="DateOfPayment" class="control-label"></label>
-                <input asp-for="DateOfPayment" class="form-control" />
+                <input asp-for="DateOfPayment" class="form-control" type="date" />
                 <span asp-validation-for="DateOfPayment" class="text-danger"></span>
             </div>
-            <div class="form-group">
+            <div class="form-group mb-3">
                 <label asp-for="Amount" class="control-label"></label>
-                <input asp-for="Amount" class="form-control" />
+                <input asp-for="Amount" class="form-control" asp-format="{0:F0}" />
                 <span asp-validation-for="Amount" class="text-danger"></span>
             </div>
             <div class="form-group">
-                <label asp-for="AthleteID" class="control-label"></label>
-                <select asp-for="AthleteID" class="form-control" asp-items="ViewBag.AthleteID"></select>
-                <span asp-validation-for="AthleteID" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <input type="submit" value="Save" class="btn btn-primary" />
+                <input type="submit" value="Zapisz" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Powrót do listy</a>
             </div>
         </form>
     </div>
 </div>
 
-<div>
-    <a asp-action="Index">Back to List</a>
-</div>
-
 @section Scripts {
-    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const statusCheckbox = document.getElementById('Status');
+            const dateOfPaymentInput = document.getElementById('DateOfPayment');
+
+            statusCheckbox.addEventListener('change', function () {
+                if (this.checked && !dateOfPaymentInput.value) {
+                    const today = new Date().toISOString().split('T')[0];
+                    dateOfPaymentInput.value = today;
+                } else if (!this.checked) {
+                    dateOfPaymentInput.value = '';
+                }
+            });
+        });
+    </script>
 }
