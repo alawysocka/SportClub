@@ -1,19 +1,42 @@
 ﻿@model IEnumerable<SportClub.Models.Fee>
 
 @{
-    ViewData["Title"] = "Index";
+    ViewData["Title"] = "Składki członkowskie";
 }
 
-<h1>Index</h1>
+<h1>Składki członkowskie</h1>
 
 <p>
-    <a asp-action="Create">Create New</a>
+    <a asp-action="Create">Dodaj wpis o składce</a>
 </p>
+
+<form asp-action="Index" method="get">
+    <div class="form-actions no-color">
+        <p>
+            Filtruj po miesiącu:
+            <input type="text" name="monthFilter" value="@ViewData["CurrentMonthFilter"]" placeholder="RRRR-MM" />
+
+            @* NOWE POLE FILTROWANIA *@
+            Wyszukaj po nazwisku:
+            <input type="text" name="searchString" value="@ViewData["CurrentNameFilter"]" />
+
+            <input type="submit" value="Filtruj" class="btn btn-default" /> |
+            <a asp-action="Index">Wyczyść filtry</a>
+        </p>
+    </div>
+</form>
+
 <table class="table">
     <thead>
         <tr>
             <th>
-                @Html.DisplayNameFor(model => model.Month)
+                @* Zaktualizowany link sortowania *@
+                <a asp-action="Index"
+                   asp-route-sortOrder="@ViewData["MonthSortParam"]"
+                   asp-route-monthFilter="@ViewData["CurrentMonthFilter"]"
+                   asp-route-searchString="@ViewData["CurrentNameFilter"]">
+                    @Html.DisplayNameFor(model => model.Month)
+                </a>
             </th>
             <th>
                 @Html.DisplayNameFor(model => model.Status)
@@ -25,35 +48,42 @@
                 @Html.DisplayNameFor(model => model.Amount)
             </th>
             <th>
-                @Html.DisplayNameFor(model => model.Athlete)
+                @* Zaktualizowany link sortowania *@
+                <a asp-action="Index"
+                   asp-route-sortOrder="@ViewData["NameSortParam"]"
+                   asp-route-monthFilter="@ViewData["CurrentMonthFilter"]"
+                   asp-route-searchString="@ViewData["CurrentNameFilter"]">
+                    @Html.DisplayNameFor(model => model.Athlete)
+                </a>
             </th>
             <th></th>
         </tr>
     </thead>
     <tbody>
-@foreach (var item in Model) {
-        <tr>
-            <td>
-                @Html.DisplayFor(modelItem => item.Month)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Status)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.DateOfPayment)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Amount)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Athlete.Email)
-            </td>
-            <td>
-                <a asp-action="Edit" asp-route-id="@item.ID">Edit</a> |
-                <a asp-action="Details" asp-route-id="@item.ID">Details</a> |
-                <a asp-action="Delete" asp-route-id="@item.ID">Delete</a>
-            </td>
-        </tr>
-}
+        @* Reszta tabeli pozostaje bez zmian *@
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(modelItem => item.Month)</td>
+                <td>
+                    @if (item.Status)
+                    {
+                        <span class="badge bg-success">Opłacona</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-danger">Nieopłacona</span>
+                    }
+                </td>
+                <td>@Html.DisplayFor(modelItem => item.DateOfPayment)</td>
+                <td>@Html.DisplayFor(modelItem => item.Amount)</td>
+                <td>@Html.DisplayFor(modelItem => item.Athlete.FullName)</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.ID">Edytuj</a> |
+                    <a asp-action="Details" asp-route-id="@item.ID">Szczegóły</a> |
+                    <a asp-action="Delete" asp-route-id="@item.ID">Usuń</a>
+                </td>
+            </tr>
+        }
     </tbody>
 </table>
