@@ -25,6 +25,19 @@
     </div>
 </form>
 
+@if (!String.IsNullOrEmpty((string)ViewData["CurrentMonthFilter"]) && !Model.Any())
+{
+    <div class="alert alert-info mt-3">
+        Wygląda na to, że składki dla wybranego miesiąca nie zostały jeszcze wygenerowane.
+
+        <form asp-action="GenerateFees" method="post" class="d-inline">
+            @Html.AntiForgeryToken()
+            <input type="hidden" name="monthToGenerate" value="@ViewData["CurrentMonthFilter"]" />
+            <button type="submit" class="btn btn-success">Wygeneruj składki na ten miesiąc</button>
+        </form>
+    </div>
+}
+
 <table class="table">
     <thead>
         <tr>
