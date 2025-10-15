@@ -48,6 +48,11 @@
                 <span asp-validation-for="Gender" class="text-danger"></span>
             </div>
             <div class="form-group">
+                <label asp-for="FeeAmount" class="control-label"></label>
+                <input asp-for="FeeAmount" class="form-control" />
+                <span asp-validation-for="FeeAmount" class="text-danger"></span>
+            </div>
+            <div class="form-group">
                 <label asp-for="TrainingGroupID" class="control-label"></label>
                 <select asp-for="TrainingGroupID" class="form-control" asp-items="@(ViewBag.TrainingGroupID as SelectList)">
                     <option value="">-- Wybierz grupę treningową --</option>

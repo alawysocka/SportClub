@@ -199,5 +199,53 @@ namespace SportClub.Controllers
         {
             return _context.Fees.Any(e => e.ID == id);
         }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> GenerateFees(string monthToGenerate)
+        {
+            if (!DateTime.TryParse(monthToGenerate, out var month))
+            {
+                return RedirectToAction(nameof(Index));
+            }
+
+            var firstDayOfMonth = new DateTime(month.Year, month.Month, 1);
+
+            // 1. Pobierz tylko tych zawodników, którzy mają przypisaną kwotę składki (nie są zwolnieni)
+            var athletesToCharge = await _context.Athletes
+                .Where(a => a.FeeAmount.HasValue && a.FeeAmount > 0)
+                .ToListAsync();
+
+            // 2. Sprawdź, którzy z nich już mają składkę w tym miesiącu
+            var athleteIdsWithFee = await _context.Fees
+                .Where(f => f.Month == firstDayOfMonth)
+                .Select(f => f.AthleteID)
+                .ToListAsync(); // <-- Najpierw asynchronicznie pobierz listę ID
+
+            // A następnie synchronicznie stwórz z niej HashSet
+            var athletesWithFee = athleteIdsWithFee.ToHashSet();
+
+            foreach (var athlete in athletesToCharge)
+            {
+                // Generuj tylko jeśli zawodnik nie ma jeszcze składki i ma przypisaną kwotę
+                if (!athletesWithFee.Contains(athlete.ID))
+                {
+                    var newFee = new Fee
+                    {
+                        AthleteID = athlete.ID,
+                        Month = firstDayOfMonth,
+                        Status = false, // Zawsze "nieopłacona" na starcie
+                        Amount = athlete.FeeAmount.Value, // 3. Użyj indywidualnej kwoty składki zawodnika
+                        DateOfPayment = null
+                    };
+                    _context.Fees.Add(newFee);
+                }
+            }
+
+            await _context.SaveChangesAsync();
+
+            return RedirectToAction("Index", new { monthFilter = month.ToString("yyyy-MM") });
+        }
+
     }
 }

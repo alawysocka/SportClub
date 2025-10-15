@@ -108,7 +108,7 @@ namespace SportClub.Controllers
         // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Create([Bind("FirstName,LastName,DateOfBirth,LicenseNumber,Email,Gender,TrainingGroupID")] Athlete athlete)
+        public async Task<IActionResult> Create([Bind("FirstName,LastName,DateOfBirth,LicenseNumber,Email,Gender,FeeAmount,TrainingGroupID")] Athlete athlete)
         {
 
             Console.WriteLine("CREATE POST METHOD CALLED");
@@ -193,6 +193,7 @@ namespace SportClub.Controllers
                 a => a.LicenseNumber,
                 a => a.Email,
                 a => a.Gender,
+                a => a.FeeAmount,
                 a => a.TrainingGroupID))
             {
                 try

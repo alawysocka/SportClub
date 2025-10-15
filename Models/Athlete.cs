@@ -2,6 +2,7 @@
 using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 namespace SportClub.Models
 {
     public class Athlete
@@ -11,13 +12,13 @@ namespace SportClub.Models
         [Display(Name = "Imię")]
         [Required]
         [StringLength(50, MinimumLength = 2)]
-        [RegularExpression(@"^[A-Z]+[a-zA-Z]*$")] //First letter in upper case and the rest alphabetical
+        [RegularExpression(@"^[A-ZĄĆĘŁŃÓŚŹŻ][a-zA-Ząćęłńóśźż\s-]*$", ErrorMessage = "Imię musi zaczynać się wielką literą i może zawierać tylko litery, spacje i myślniki.")]
         public string FirstName { get; set; }
 
         [Display(Name = "Nazwisko")]
         [Required]
         [StringLength(50, MinimumLength = 2)]
-        [RegularExpression(@"^[A-Z]+[a-zA-Z]*$")]
+        [RegularExpression(@"^[A-ZĄĆĘŁŃÓŚŹŻ][a-zA-Ząćęłńóśźż\s-]*$", ErrorMessage = "Imię musi zaczynać się wielką literą i może zawierać tylko litery, spacje i myślniki.")]
         public string LastName { get; set; }
 
         [Display(Name = "Data urodzenia")]
@@ -36,6 +37,11 @@ namespace SportClub.Models
         [Display(Name = "Płeć")]
         [Required]
         public string Gender { get; set; }
+
+        [Display(Name = "Kwota składki")]
+        [Column(TypeName = "decimal(18, 2)")] 
+        [DisplayFormat(DataFormatString = "{0:C0}", ApplyFormatInEditMode = true)]
+        public decimal? FeeAmount { get; set; } 
 
         [Display(Name = "Grupa treningowa")]
         [Required(ErrorMessage = "Wybierz grupę treningową.")]

@@ -35,6 +35,12 @@
             @Html.DisplayFor(model => model.Gender)
         </dd>
         <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.FeeAmount)
+        </dt>
+        <dd class="col-sm-10">
+            @((Model.FeeAmount ?? 0).ToString("C"))
+        </dd>
+        <dt class="col-sm-2">
             Grupa trenignowa
         </dt>
         <dd class="col-sm-10">
