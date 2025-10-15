@@ -20,22 +20,18 @@ namespace SportClub.Controllers
         }
 
         // GET: Fees
-        // Zaktualizuj sygnaturę i ciało metody Index
         public async Task<IActionResult> Index(string sortOrder, string monthFilter, string searchString)
         {
-            // Przechowujemy aktualne parametry
+
             ViewData["CurrentSort"] = sortOrder;
             ViewData["MonthSortParam"] = String.IsNullOrEmpty(sortOrder) ? "month_desc" : "";
             ViewData["NameSortParam"] = sortOrder == "name" ? "name_desc" : "name";
-
-            // Zapisujemy oba filtry
             ViewData["CurrentMonthFilter"] = monthFilter;
             ViewData["CurrentNameFilter"] = searchString;
 
             var fees = from f in _context.Fees.Include(f => f.Athlete)
                        select f;
 
-            // 1. Filtrowanie po miesiącu (bez zmian)
             if (!String.IsNullOrEmpty(monthFilter))
             {
                 if (DateTime.TryParse(monthFilter, out var selectedMonth))
@@ -44,14 +40,12 @@ namespace SportClub.Controllers
                 }
             }
 
-            // 2. NOWOŚĆ: Filtrowanie po imieniu lub nazwisku zawodnika
             if (!String.IsNullOrEmpty(searchString))
             {
                 fees = fees.Where(f => f.Athlete.LastName.Contains(searchString)
                                    || f.Athlete.FirstName.Contains(searchString));
             }
 
-            // 3. Sortowanie (bez zmian)
             switch (sortOrder)
             {
                 case "month_desc":

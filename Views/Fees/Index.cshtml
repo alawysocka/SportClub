@@ -16,7 +16,6 @@
             Filtruj po miesiącu:
             <input type="text" name="monthFilter" value="@ViewData["CurrentMonthFilter"]" placeholder="RRRR-MM" />
 
-            @* NOWE POLE FILTROWANIA *@
             Wyszukaj po nazwisku:
             <input type="text" name="searchString" value="@ViewData["CurrentNameFilter"]" />
 
@@ -30,7 +29,6 @@
     <thead>
         <tr>
             <th>
-                @* Zaktualizowany link sortowania *@
                 <a asp-action="Index"
                    asp-route-sortOrder="@ViewData["MonthSortParam"]"
                    asp-route-monthFilter="@ViewData["CurrentMonthFilter"]"
@@ -48,7 +46,6 @@
                 @Html.DisplayNameFor(model => model.Amount)
             </th>
             <th>
-                @* Zaktualizowany link sortowania *@
                 <a asp-action="Index"
                    asp-route-sortOrder="@ViewData["NameSortParam"]"
                    asp-route-monthFilter="@ViewData["CurrentMonthFilter"]"
@@ -60,7 +57,6 @@
         </tr>
     </thead>
     <tbody>
-        @* Reszta tabeli pozostaje bez zmian *@
         @foreach (var item in Model)
         {
             <tr>
