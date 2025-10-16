@@ -31,7 +31,25 @@ namespace SportClub.Controllers
         {
             if (ModelState.IsValid)
             {
-                User user = new Models.Identity.User
+                // Sprawdzamy czy profil trenera o tym e-mailu istnieje w bazie danych.
+                var coach = await _context.Coaches.FirstOrDefaultAsync(c => c.Email == registermodel.Email);
+
+                // Jeśli profil trenera nie istnieje, zablokuj rejestrację.
+                if (coach == null)
+                {
+                    ModelState.AddModelError(string.Empty, "Rejestracja nie jest możliwa. Profil trenera o podanym adresie e-mail nie istnieje w systemie. Skontaktuj się z koordynatorem.");
+                    return View(registermodel); // Wróć do widoku z błędem
+                }
+
+                // Jeśli profil istnieje, ale jest już połączony z innym kontem użytkownika, zablokuj.
+                if (!string.IsNullOrEmpty(coach.UserId))
+                {
+                    ModelState.AddModelError(string.Empty, "Ten profil trenera jest już powiązany z istniejącym kontem użytkownika.");
+                    return View(registermodel);
+                }
+
+                // Jeśli profil trenera istnieje, kontynuuj tworzenie konta użytkownika.
+                User user = new User
                 {
                     UserName = registermodel.Email,
                     Email = registermodel.Email
@@ -39,20 +57,14 @@ namespace SportClub.Controllers
 
                 IdentityResult result = await _userManager.CreateAsync(user, registermodel.Password);
 
-
-
                 if (result.Succeeded)
                 {
                     await _userManager.AddToRoleAsync(user, "Coach");
 
-                    // Przypisanie użytkownika do istniejącego trenera
-                    var coach = await _context.Coaches.FirstOrDefaultAsync(c => c.Email == registermodel.Email);
-                    if (coach != null)
-                    {
-                        coach.UserId = user.Id;
-                        _context.Coaches.Update(coach);
-                        await _context.SaveChangesAsync();
-                    }
+                    // Łączymy nowo utworzone konto z profilem trenera.
+                    coach.UserId = user.Id;
+                    _context.Update(coach);
+                    await _context.SaveChangesAsync();
 
                     await _signInManager.SignInAsync(user, isPersistent: false);
                     return RedirectToAction("Index", "Home");
@@ -64,7 +76,7 @@ namespace SportClub.Controllers
                 }
             }
 
-            return View(); 
+            return View(registermodel);
         }
 
 

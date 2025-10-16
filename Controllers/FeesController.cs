@@ -25,16 +25,10 @@ namespace SportClub.Controllers
             ViewData["MonthSortParam"] = String.IsNullOrEmpty(sortOrder) ? "month_desc" : "";
             ViewData["NameSortParam"] = sortOrder == "name" ? "name_desc" : "name";
 
-            // ================== POCZĄTEK KLUCZOWEJ ZMIANY ==================
-
-            // Jeśli filtr miesiąca nie został podany (np. przy pierwszym wejściu na stronę),
-            // ustaw go domyślnie na bieżący miesiąc.
             if (String.IsNullOrEmpty(monthFilter))
             {
                 monthFilter = DateTime.Now.ToString("yyyy-MM");
             }
-
-            // =================== KONIEC KLUCZOWEJ ZMIANY ===================
 
             ViewData["CurrentMonthFilter"] = monthFilter;
             ViewData["CurrentNameFilter"] = searchString;
@@ -42,7 +36,6 @@ namespace SportClub.Controllers
             var fees = from f in _context.Fees.Include(f => f.Athlete)
                        select f;
 
-            // Filtrowanie po miesiącu (teraz zawsze będzie miało wartość)
             if (!String.IsNullOrEmpty(monthFilter))
             {
                 if (DateTime.TryParse(monthFilter, out var selectedMonth))
@@ -51,7 +44,7 @@ namespace SportClub.Controllers
                 }
             }
 
-            // Reszta metody pozostaje bez zmian
+
             if (!String.IsNullOrEmpty(searchString))
             {
                 fees = fees.Where(f => f.Athlete.LastName.Contains(searchString)
