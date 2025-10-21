@@ -1,0 +1,49 @@
+﻿@model SportClub.Models.ViewModels.PracticeAttendanceViewModel
+
+@{
+    ViewData["Title"] = "Lista obecności";
+}
+
+<h1>Lista obecności</h1>
+<h3>@Model.PracticeTitle</h3>
+<p>Data: @Model.PracticeDate.ToString("dd-MM-yyyy")</p>
+<hr />
+
+<form asp-action="EditAttendance" method="post">
+
+    @* Ukryte pole, aby formularz wiedział, który trening zapisuje *@
+    <input type="hidden" asp-for="PracticeID" />
+
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Zawodnik</th>
+                <th class="text-center">Obecny</th>
+            </tr>
+        </thead>
+        <tbody>
+            @* Używamy pętli FOR, aby model binder poprawnie złożył listę z powrotem *@
+            @for (int i = 0; i < Model.Attendees.Count; i++)
+            {
+                <tr>
+                    <td>
+                        @* Ukryte pola do bindowania *@
+                        <input type="hidden" asp-for="Attendees[i].PresenceID" />
+                        <input type="hidden" asp-for="Attendees[i].AthleteID" />
+                        <input type="hidden" asp-for="Attendees[i].AthleteFullName" />
+
+                        @Model.Attendees[i].AthleteFullName
+                    </td>
+                    <td class="text-center">
+                        <input class="form-check-input" type="checkbox" asp-for="Attendees[i].IsPresent" />
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <div class="form-group mt-3">
+        <button type="submit" class="btn btn-primary">Zapisz obecność</button>
+        <a asp-action="Index" class="btn btn-secondary">Anuluj</a>
+    </div>
+</form>

@@ -24,6 +24,10 @@
     <button type="submit" class="btn btn-primary">Zaloguj się</button>
 </form>
 
+<div class="mt-3">
+    <p>Nie masz konta? <a asp-action="Register">Zarejestruj się</a></p>
+</div>
+
 @section Scripts {
     @{
         await Html.RenderPartialAsync("_ValidationScriptsPartial");

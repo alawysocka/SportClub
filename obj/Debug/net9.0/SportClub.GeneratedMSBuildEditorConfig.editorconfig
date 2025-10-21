@@ -132,28 +132,12 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJhY3RpY2VzXEVkaXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
+[C:/Users/alawy/Documents/Inzynierka/SportClub/SportClub/Views/Practices/EditAttendance.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJhY3RpY2VzXEVkaXRBdHRlbmRhbmNlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/alawy/Documents/Inzynierka/SportClub/SportClub/Views/Practices/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJhY3RpY2VzXEluZGV4LmNzaHRtbA==
-build_metadata.AdditionalFiles.CssScope = 
-
-[C:/Users/alawy/Documents/Inzynierka/SportClub/SportClub/Views/Presences/Create.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlc2VuY2VzXENyZWF0ZS5jc2h0bWw=
-build_metadata.AdditionalFiles.CssScope = 
-
-[C:/Users/alawy/Documents/Inzynierka/SportClub/SportClub/Views/Presences/Delete.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlc2VuY2VzXERlbGV0ZS5jc2h0bWw=
-build_metadata.AdditionalFiles.CssScope = 
-
-[C:/Users/alawy/Documents/Inzynierka/SportClub/SportClub/Views/Presences/Details.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlc2VuY2VzXERldGFpbHMuY3NodG1s
-build_metadata.AdditionalFiles.CssScope = 
-
-[C:/Users/alawy/Documents/Inzynierka/SportClub/SportClub/Views/Presences/Edit.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlc2VuY2VzXEVkaXQuY3NodG1s
-build_metadata.AdditionalFiles.CssScope = 
-
-[C:/Users/alawy/Documents/Inzynierka/SportClub/SportClub/Views/Presences/Index.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlc2VuY2VzXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/alawy/Documents/Inzynierka/SportClub/SportClub/Views/Shared/Error.cshtml]

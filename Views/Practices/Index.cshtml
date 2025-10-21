@@ -1,15 +1,16 @@
 ﻿@model IEnumerable<SportClub.Models.Practice>
 
 @{
-    ViewData["Title"] = "Index";
+    ViewData["Title"] = "Moje Treningi";
 }
 
-<h1>Index</h1>
+<h1>Moje Treningi</h1>
 
 <p>
-    <a asp-action="Create">Create New</a>
+    <a asp-action="Create" class="btn btn-primary">Dodaj nowy trening</a>
 </p>
-<table class="table">
+
+<table class="table table-hover">
     <thead>
         <tr>
             <th>
@@ -18,30 +19,25 @@
             <th>
                 @Html.DisplayNameFor(model => model.PracticeDate)
             </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Coach)
-            </th>
             <th></th>
         </tr>
     </thead>
     <tbody>
-@foreach (var item in Model) {
-        <tr>
-            <td>
-                @Html.DisplayFor(modelItem => item.Title)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.PracticeDate)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Coach.Email)
-            </td>
-            <td>
-                <a asp-action="Edit" asp-route-id="@item.ID">Edit</a> |
-                <a asp-action="Details" asp-route-id="@item.ID">Details</a> |
-                <a asp-action="Delete" asp-route-id="@item.ID">Delete</a>
-            </td>
-        </tr>
-}
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Title)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.PracticeDate)
+                </td>
+                <td>
+                    @* ZAMIENIAMY TRZY LINKI NA DWA *@
+                    <a asp-action="Edit" asp-route-id="@item.ID" class="btn btn-primary btn-sm">Edytuj / Obecność</a> |
+                    <a asp-action="Delete" asp-route-id="@item.ID" class="btn btn-danger btn-sm">Usuń</a>
+                </td>
+            </tr>
+        }
     </tbody>
 </table>

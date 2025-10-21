@@ -1,44 +1,68 @@
-﻿@model SportClub.Models.Practice
+﻿@model SportClub.Models.ViewModels.PracticeEditViewModel
 
 @{
-    ViewData["Title"] = "Edit";
+    ViewData["Title"] = "Edytuj Trening i Obecność";
 }
 
-<h1>Edit</h1>
+<h1>Edytuj Trening</h1>
 
-<h4>Practice</h4>
-<hr />
-<div class="row">
-    <div class="col-md-4">
-        <form asp-action="Edit">
-            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
-            <input type="hidden" asp-for="ID" />
-            <div class="form-group">
+<form asp-action="Edit" method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <input type="hidden" asp-for="PracticeID" />
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="form-group mb-3">
                 <label asp-for="Title" class="control-label"></label>
                 <input asp-for="Title" class="form-control" />
                 <span asp-validation-for="Title" class="text-danger"></span>
             </div>
-            <div class="form-group">
+        </div>
+        <div class="col-md-6">
+            <div class="form-group mb-3">
                 <label asp-for="PracticeDate" class="control-label"></label>
-                <input asp-for="PracticeDate" class="form-control" />
+                <input asp-for="PracticeDate" class="form-control" type="date" />
                 <span asp-validation-for="PracticeDate" class="text-danger"></span>
             </div>
-            <div class="form-group">
-                <label asp-for="CoachID" class="control-label"></label>
-                <select asp-for="CoachID" class="form-control" asp-items="ViewBag.CoachID"></select>
-                <span asp-validation-for="CoachID" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <input type="submit" value="Save" class="btn btn-primary" />
-            </div>
-        </form>
+        </div>
     </div>
-</div>
 
-<div>
-    <a asp-action="Index">Back to List</a>
-</div>
+    <hr />
+    <h3>Lista obecności</h3>
+
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Zawodnik</th>
+                <th class="text-center">Obecny</th>
+            </tr>
+        </thead>
+        <tbody>
+            @for (int i = 0; i < Model.Attendees.Count; i++)
+            {
+                <tr>
+                    <td>
+                        <input type="hidden" asp-for="Attendees[i].PresenceID" />
+                        <input type="hidden" asp-for="Attendees[i].AthleteID" />
+                        <input type="hidden" asp-for="Attendees[i].AthleteFullName" />
+                        @Model.Attendees[i].AthleteFullName
+                    </td>
+                    <td class="text-center">
+                        <input class="form-check-input" type="checkbox" asp-for="Attendees[i].IsPresent" />
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <div class="form-group mt-3">
+        <button type="submit" class="btn btn-primary">Zapisz zmiany</button>
+        <a asp-action="Index" class="btn btn-secondary">Anuluj</a>
+    </div>
+</form>
 
 @section Scripts {
-    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
 }

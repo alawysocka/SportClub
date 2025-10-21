@@ -12,14 +12,14 @@ namespace SportClub.Models
 
         [Display(Name = "Data treningu")]
         [DataType(DataType.Date)]
-        [DisplayFormat(DataFormatString = "{0:dd-MM-yyyy}", ApplyFormatInEditMode = true)]
+        [DisplayFormat(DataFormatString = "{0:dd-MM-yyyy}")]
         public DateTime PracticeDate { get; set; } = DateTime.Now;
 
         [Display(Name = "Trener")]
         public int CoachID { get; set; }
 
 
-        public Coach Coach { get; set; }
-        public ICollection<Presence> Presences { get; set; }
+        public Coach? Coach { get; set; }
+        public ICollection<Presence>? Presences { get; set; }
     }
 }

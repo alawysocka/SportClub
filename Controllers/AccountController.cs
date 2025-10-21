@@ -112,6 +112,14 @@ namespace SportClub.Controllers
             return View();
         }
 
+        [HttpPost]
+        public async Task<IActionResult> Logout()
+        {
+            await _signInManager.SignOutAsync();
+            return RedirectToAction("Index", "Home");
+        }
+
+
         [Authorize(Roles = "Coach")]
         public string CheckLoginCoach()
         {
