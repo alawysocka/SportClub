@@ -43,8 +43,8 @@ namespace SportClub.Controllers
             return coach?.ID;
         }
 
-        // GET: Practice
-        public async Task<IActionResult> Index()
+        // GET: Practices
+        public async Task<IActionResult> Index(string titleFilter, string dateFilter)
         {
             var coachId = await GetCurrentCoachIdAsync();
             if (coachId == null)
@@ -52,13 +52,38 @@ namespace SportClub.Controllers
                 return Unauthorized("Nie można zidentyfikować profilu trenera.");
             }
 
-            // Pobieramy treningi, ale filtrujemy je po ID zalogowanego trenera
-            var practices = await _context.Practices
-                .Where(p => p.CoachID == coachId.Value)
-                .OrderByDescending(p => p.PracticeDate) // Najnowsze na górze
-                .ToListAsync();
+            // Przechowujemy filtry w ViewData, aby formularz je "pamiętał"
+            ViewData["CurrentTitleFilter"] = titleFilter;
+            ViewData["CurrentDateFilter"] = dateFilter;
 
-            return View(practices);
+            // Zaczynamy od IQueryable
+            var practices = from p in _context.Practices
+                            select p;
+
+            // 1. ZAWSZE filtrujemy po zalogowanym trenerze
+            practices = practices.Where(p => p.CoachID == coachId.Value);
+
+            // 2. Filtrujemy po tytule (jeśli podano)
+            if (!String.IsNullOrEmpty(titleFilter))
+            {
+                practices = practices.Where(p => p.Title.Contains(titleFilter));
+            }
+
+            // 3. Filtrujemy po miesiącu (jeśli podano i jest poprawny)
+            // DateTime.TryParse poprawnie zinterpretuje format "yyyy-MM" (np. "2025-10")
+            if (DateTime.TryParse(dateFilter, out var selectedMonth))
+            {
+                // Porównujemy tylko rok i miesiąc
+                practices = practices.Where(p => p.PracticeDate.Year == selectedMonth.Year &&
+                                                 p.PracticeDate.Month == selectedMonth.Month);
+            }
+
+            // Sortujemy (najnowsze na górze) i wykonujemy zapytanie
+            var model = await practices.OrderByDescending(p => p.PracticeDate)
+                                     .AsNoTracking()
+                                     .ToListAsync();
+
+            return View(model);
         }
 
         // GET: Practice/Create
@@ -129,7 +154,7 @@ namespace SportClub.Controllers
             var coachId = await GetCurrentCoachIdAsync();
             if (coachId == null) return Unauthorized();
 
-            // Pobieramy trening, jego obecności ORAZ dane zawodników
+            // 1. Pobieramy trening, jego obecności i zapisanych zawodników
             var practice = await _context.Practices
                 .Include(p => p.Presences)
                     .ThenInclude(pr => pr.Athlete)
@@ -141,23 +166,65 @@ namespace SportClub.Controllers
                 return NotFound("Nie znaleziono treningu lub nie masz do niego uprawnień.");
             }
 
-            // Mapujemy dane z bazy na nasz nowy ViewModel
+            // 2. Tworzymy listę zawodników JUŻ zapisanych na trening (Attendees)
+            var attendeesList = practice.Presences.Select(p => new AthletePresenceViewModel
+            {
+                PresenceID = p.ID,
+                AthleteID = p.AthleteID,
+                AthleteFullName = p.Athlete.FullName,
+                IsPresent = p.Present
+            }).OrderBy(a => a.AthleteFullName).ToList();
+
+            // 3. Pobieramy ID wszystkich zawodników, którzy już są na liście, aby ich odfiltrować
+            var attendeeIds = attendeesList.Select(a => a.AthleteID).ToHashSet();
+
+            // 4. Pobieramy WSZYSTKIE grupy treningowe (nawet trenera) wraz z ich zawodnikami
+            var allGroups = await _context.TrainingGroups
+                .Include(g => g.Athletes)
+                .OrderBy(g => g.Name)
+                .ToListAsync();
+
+            // 5. Budujemy listę "Dostępnych Grup" (AvailableGroups)
+            var availableGroupsList = new List<AddableGroupViewModel>();
+            foreach (var group in allGroups)
+            {
+                var groupToAdd = new AddableGroupViewModel
+                {
+                    GroupID = group.ID,
+                    GroupName = group.Name,
+                    // Do listy dodajemy tylko tych zawodników, których NIE MA jeszcze na liście obecności
+                    AthletesInGroup = group.Athletes
+                        .Where(a => !attendeeIds.Contains(a.ID))
+                        .Select(a => new AddableAthleteViewModel
+                        {
+                            AthleteID = a.ID,
+                            FullName = a.FullName,
+                            AddToPractice = false // Domyślnie nikt nie jest zaznaczony
+                        })
+                        .OrderBy(a => a.FullName)
+                        .ToList()
+                };
+
+                // Dodajemy grupę do listy tylko wtedy, gdy są w niej jacyś zawodnicy do dodania
+                if (groupToAdd.AthletesInGroup.Any())
+                {
+                    availableGroupsList.Add(groupToAdd);
+                }
+            }
+
+            // 6. Składamy finalny ViewModel
             var viewModel = new PracticeEditViewModel
             {
                 PracticeID = practice.ID,
                 Title = practice.Title,
                 PracticeDate = practice.PracticeDate,
-                Attendees = practice.Presences.Select(p => new AthletePresenceViewModel
-                {
-                    PresenceID = p.ID,
-                    AthleteID = p.AthleteID,
-                    AthleteFullName = p.Athlete.FullName,
-                    IsPresent = p.Present
-                }).OrderBy(a => a.AthleteFullName).ToList() // Sortujemy alfabetycznie
+                Attendees = attendeesList,
+                AvailableGroups = availableGroupsList
             };
 
             return View(viewModel);
         }
+
 
         // POST: Practices/Edit/5
         [HttpPost]
@@ -173,7 +240,7 @@ namespace SportClub.Controllers
             {
                 try
                 {
-                    // 1. Aktualizujemy dane samego treningu (Tytuł i Datę)
+                    // === CZĘŚĆ 1: Aktualizacja danych treningu (Tytuł i Data) ===
                     var practiceToUpdate = await _context.Practices
                         .FirstOrDefaultAsync(p => p.ID == model.PracticeID && p.CoachID == coachId.Value);
 
@@ -182,23 +249,53 @@ namespace SportClub.Controllers
                     practiceToUpdate.Title = model.Title;
                     practiceToUpdate.PracticeDate = model.PracticeDate;
 
-                    // 2. Aktualizujemy listę obecności (logika z EditAttendance)
-                    var presenceIds = model.Attendees.Select(a => a.PresenceID).ToList();
-                    var presencesToUpdate = await _context.Presences
-                        .Where(p => presenceIds.Contains(p.ID))
-                        .ToListAsync();
-
-                    var presencesDict = presencesToUpdate.ToDictionary(p => p.ID);
-
-                    foreach (var attendee in model.Attendees)
+                    // === CZĘŚĆ 2: Aktualizacja istniejącej listy obecności ===
+                    if (model.Attendees != null)
                     {
-                        if (presencesDict.TryGetValue(attendee.PresenceID, out var dbPresence))
+                        var presenceIds = model.Attendees.Select(a => a.PresenceID).ToList();
+                        var presencesToUpdate = await _context.Presences
+                            .Where(p => presenceIds.Contains(p.ID))
+                            .ToListAsync();
+                        var presencesDict = presencesToUpdate.ToDictionary(p => p.ID);
+
+                        foreach (var attendee in model.Attendees)
                         {
-                            dbPresence.Present = attendee.IsPresent;
+                            if (presencesDict.TryGetValue(attendee.PresenceID, out var dbPresence))
+                            {
+                                dbPresence.Present = attendee.IsPresent;
+                            }
                         }
                     }
 
-                    // 3. Zapisujemy obie zmiany (treningu i obecności) na raz
+                    // === CZĘŚĆ 3: Dodanie NOWYCH zawodników do listy obecności ===
+                    if (model.AvailableGroups != null)
+                    {
+                        foreach (var group in model.AvailableGroups)
+                        {
+                            foreach (var athleteToAdd in group.AthletesInGroup)
+                            {
+                                if (athleteToAdd.AddToPractice)
+                                {
+                                    // Sprawdzamy na wszelki wypadek, czy już nie istnieje
+                                    bool alreadyExists = await _context.Presences
+                                        .AnyAsync(p => p.PracticeID == model.PracticeID && p.AthleteID == athleteToAdd.AthleteID);
+
+                                    if (!alreadyExists)
+                                    {
+                                        var newPresence = new Presence
+                                        {
+                                            PracticeID = model.PracticeID,
+                                            AthleteID = athleteToAdd.AthleteID,
+                                            Present = true 
+                                        };
+                                        _context.Presences.Add(newPresence);
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    // 4. Zapisujemy WSZYSTKIE zmiany (aktualizacje i nowe rekordy)
                     await _context.SaveChangesAsync();
                 }
                 catch (DbUpdateConcurrencyException)
@@ -212,10 +309,13 @@ namespace SportClub.Controllers
                         throw;
                     }
                 }
+
+                // WAŻNE: Przekierowujemy z powrotem do tej samej strony Edit
+                // Dzięki temu trener od razu zobaczy nowo dodanych zawodników na głównej liście obecności.
                 return RedirectToAction(nameof(Index));
             }
 
-            // Jeśli model nie jest poprawny, wracamy do widoku
+            // Jeśli model jest nieprawidłowy, wracamy do widoku
             return View(model);
         }
 

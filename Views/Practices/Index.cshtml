@@ -5,9 +5,23 @@
 }
 
 <h1>Moje Treningi</h1>
+<form asp-action="Index" method="get">
+    <div class="form-actions no-color mb-3">
+        <p>
+            Filtruj po nazwie:
+            <input type="text" name="titleFilter" value="@ViewData["CurrentTitleFilter"]" />
 
+            Filtruj po dacie:
+            @* Używamy type="date" dla łatwego wyboru daty *@
+            <input type="month" name="dateFilter" value="@ViewData["CurrentDateFilter"]" />
+
+            <input type="submit" value="Filtruj" /> |
+            <a asp-action="Index">Wyczyść filtry</a>
+        </p>
+    </div>
+</form>
 <p>
-    <a asp-action="Create" class="btn btn-primary">Dodaj nowy trening</a>
+    <a asp-action="Create">Dodaj nowy trening</a>
 </p>
 
 <table class="table table-hover">
@@ -33,9 +47,8 @@
                     @Html.DisplayFor(modelItem => item.PracticeDate)
                 </td>
                 <td>
-                    @* ZAMIENIAMY TRZY LINKI NA DWA *@
-                    <a asp-action="Edit" asp-route-id="@item.ID" class="btn btn-primary btn-sm">Edytuj / Obecność</a> |
-                    <a asp-action="Delete" asp-route-id="@item.ID" class="btn btn-danger btn-sm">Usuń</a>
+                    <a asp-action="Edit" asp-route-id="@item.ID"> Edytuj</a> |
+                    <a asp-action="Delete" asp-route-id="@item.ID">Usuń</a>
                 </td>
             </tr>
         }

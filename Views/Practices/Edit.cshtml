@@ -29,6 +29,7 @@
 
     <hr />
     <h3>Lista obecności</h3>
+    <p>Zawodnicy aktualnie zapisani na ten trening.</p>
 
     <table class="table table-striped">
         <thead>
@@ -55,6 +56,38 @@
         </tbody>
     </table>
 
+    <hr />
+    <h3 class="mt-4">Dodaj zawodników do listy</h3>
+    <p>Wybierz zawodników lub całe grupy, aby dodać ich do powyższej listy obecności.</p>
+
+    @* NOWA SEKCJA - LISTA GRUP DO DODANIA *@
+    @for (int i = 0; i < Model.AvailableGroups.Count; i++)
+    {
+        <div class="card mb-3">
+            <div class="card-header bg-light">
+                <input type="checkbox" class="form-check-input me-2" id="group_@i" onclick="toggleGroupCheckboxes(this, 'group_@(i)_athletes')" />
+                <label for="group_@i" class="fw-bold">@Model.AvailableGroups[i].GroupName</label>
+                <input type="hidden" asp-for="AvailableGroups[i].GroupID" />
+                <input type="hidden" asp-for="AvailableGroups[i].GroupName" />
+            </div>
+            <div class="card-body group_@(i)_athletes" style="max-height: 200px; overflow-y: auto;">
+                <ul class="list-unstyled mb-0">
+                    @for (int j = 0; j < Model.AvailableGroups[i].AthletesInGroup.Count; j++)
+                    {
+                        <li>
+                            <input type="hidden" asp-for="AvailableGroups[i].AthletesInGroup[j].AthleteID" />
+                            <input type="hidden" asp-for="AvailableGroups[i].AthletesInGroup[j].FullName" />
+                            <input type="checkbox" asp-for="AvailableGroups[i].AthletesInGroup[j].AddToPractice" class="form-check-input" />
+                            <label asp-for="AvailableGroups[i].AthletesInGroup[j].AddToPractice">
+                                @Model.AvailableGroups[i].AthletesInGroup[j].FullName
+                            </label>
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    }
+
     <div class="form-group mt-3">
         <button type="submit" class="btn btn-primary">Zapisz zmiany</button>
         <a asp-action="Index" class="btn btn-secondary">Anuluj</a>
@@ -65,4 +98,14 @@
     @{
         await Html.RenderPartialAsync("_ValidationScriptsPartial");
     }
+
+    @* NOWY SKRYPT - DO ZAZNACZANIA CAŁYCH GRUP *@
+    <script>
+        function toggleGroupCheckboxes(source, groupClassName) {
+            var checkboxes = document.querySelectorAll('.' + groupClassName + ' input[type=checkbox]');
+            for (var i = 0; i < checkboxes.length; i++) {
+                checkboxes[i].checked = source.checked;
+            }
+        }
+    </script>
 }
