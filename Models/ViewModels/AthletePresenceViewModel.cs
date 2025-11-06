@@ -4,7 +4,6 @@ using System.ComponentModel.DataAnnotations;
 
 namespace SportClub.Models.ViewModels
 {
-    // Ten model reprezentuje pojedynczy wiersz na GŁÓWNEJ liście obecności
     public class AthletePresenceViewModel
     {
         public int PresenceID { get; set; }
@@ -13,15 +12,13 @@ namespace SportClub.Models.ViewModels
         public bool IsPresent { get; set; }
     }
 
-    // NOWA KLASA: Reprezentuje zawodnika na liście do dodania
     public class AddableAthleteViewModel
     {
         public int AthleteID { get; set; }
         public string FullName { get; set; }
-        public bool AddToPractice { get; set; } // Checkbox do dodania
+        public bool AddToPractice { get; set; } 
     }
 
-    // NOWA KLASA: Reprezentuje grupę zawodników do dodania
     public class AddableGroupViewModel
     {
         public int GroupID { get; set; }
@@ -29,7 +26,6 @@ namespace SportClub.Models.ViewModels
         public List<AddableAthleteViewModel> AthletesInGroup { get; set; } = new List<AddableAthleteViewModel>();
     }
 
-    // ZAKTUALIZOWANY GŁÓWNY MODEL: Teraz przechowuje dwie listy
     public class PracticeEditViewModel
     {
         public int PracticeID { get; set; }

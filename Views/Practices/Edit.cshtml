@@ -60,7 +60,6 @@
     <h3 class="mt-4">Dodaj zawodników do listy</h3>
     <p>Wybierz zawodników lub całe grupy, aby dodać ich do powyższej listy obecności.</p>
 
-    @* NOWA SEKCJA - LISTA GRUP DO DODANIA *@
     @for (int i = 0; i < Model.AvailableGroups.Count; i++)
     {
         <div class="card mb-3">
@@ -99,7 +98,6 @@
         await Html.RenderPartialAsync("_ValidationScriptsPartial");
     }
 
-    @* NOWY SKRYPT - DO ZAZNACZANIA CAŁYCH GRUP *@
     <script>
         function toggleGroupCheckboxes(source, groupClassName) {
             var checkboxes = document.querySelectorAll('.' + groupClassName + ' input[type=checkbox]');
