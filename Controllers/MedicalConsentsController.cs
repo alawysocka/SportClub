@@ -26,10 +26,26 @@ namespace SportClub.Controllers
         }
 
         // GET: MedicalConsents
-        public async Task<IActionResult> Index()
+        public async Task<IActionResult> Index(string searchString)
         {
-            var sportClubContext = _context.MedicalConsents.Include(m => m.Athlete);
-            return View(await sportClubContext.ToListAsync());
+            ViewData["CurrentFilter"] = searchString;
+
+            var medicalConsents = _context.MedicalConsents
+                .Include(m => m.Athlete)
+                .AsQueryable(); 
+
+            if (!String.IsNullOrEmpty(searchString))
+            {
+                medicalConsents = medicalConsents.Where(m => m.Athlete.LastName.Contains(searchString)
+                                                          || m.Athlete.FirstName.Contains(searchString));
+            }
+
+            var model = await medicalConsents
+                .OrderBy(m => m.Athlete.LastName)
+                .ThenBy(m => m.Athlete.FirstName)
+                .ToListAsync();
+
+            return View(model);
         }
 
 

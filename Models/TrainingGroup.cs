@@ -14,7 +14,7 @@ namespace SportClub.Models
         [Display(Name = "Trener")]
         public int CoachID { get; set; }
 
-
+        [Display(Name = "Trener")]
         public Coach? Coach { get; set; }
         public ICollection<Athlete>? Athletes { get; set; }
     }

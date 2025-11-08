@@ -306,7 +306,7 @@ namespace SportClub.Controllers
             return View(practice);
         }
 
-        // POST: Practice/Delete/5
+        // POST: Practices/Delete/5
         [HttpPost, ActionName("Delete")]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> DeleteConfirmed(int id)
@@ -320,11 +320,23 @@ namespace SportClub.Controllers
             var practice = await _context.Practices
                 .FirstOrDefaultAsync(p => p.ID == id && p.CoachID == coachId.Value);
 
-            if (practice != null)
+            if (practice == null)
             {
-                _context.Practices.Remove(practice);
-                await _context.SaveChangesAsync();
+                return NotFound();
             }
+
+            var presencesToDelete = await _context.Presences
+                .Where(p => p.PracticeID == id)
+                .ToListAsync();
+
+            if (presencesToDelete.Any())
+            {
+                _context.Presences.RemoveRange(presencesToDelete);
+            }
+
+            _context.Practices.Remove(practice);
+
+            await _context.SaveChangesAsync();
 
             return RedirectToAction(nameof(Index));
         }

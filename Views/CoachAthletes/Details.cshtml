@@ -77,8 +77,8 @@
                             <td>
                                 @if (!string.IsNullOrEmpty(item.ScanFilePath))
                                 {
-                                    <a href="@item.ScanFilePath" target="_blank" class="btn btn-info btn-sm">
-                                        Otwórz PDF
+                                    <a href="@item.ScanFilePath" target="_blank">
+                                        Zobacz skan PDF
                                     </a>
                                 }
                                 else
@@ -138,5 +138,5 @@
     </dl>
 </div>
 <div>
-    <a asp-action="Index" class="btn btn-secondary btn-sm">Powrót</a>
+    <a asp-action="Index" >Powrót</a>
 </div>
