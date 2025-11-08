@@ -1,17 +1,20 @@
 ﻿@model IEnumerable<SportClub.Models.MedicalConsent>
 
 @{
-    ViewData["Title"] = "Index";
+    ViewData["Title"] = "Badania Lekarskie";
 }
 
-<h1>Index</h1>
+<h1>Badania Lekarskie</h1>
 
 <p>
-    <a asp-action="Create">Create New</a>
+    <a asp-action="Create" class="btn btn-primary">Dodaj nowe badanie</a>
 </p>
 <table class="table">
     <thead>
         <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Athlete)
+            </th>
             <th>
                 @Html.DisplayNameFor(model => model.ValidityDate)
             </th>
@@ -19,35 +22,41 @@
                 @Html.DisplayNameFor(model => model.EntryDate)
             </th>
             <th>
-                @Html.DisplayNameFor(model => model.Scan)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Athlete)
+                @Html.DisplayNameFor(model => model.ScanFilePath)
             </th>
             <th></th>
         </tr>
     </thead>
     <tbody>
-@foreach (var item in Model) {
-        <tr>
-            <td>
-                @Html.DisplayFor(modelItem => item.ValidityDate)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.EntryDate)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Scan)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Athlete.Email)
-            </td>
-            <td>
-                <a asp-action="Edit" asp-route-id="@item.ID">Edit</a> |
-                <a asp-action="Details" asp-route-id="@item.ID">Details</a> |
-                <a asp-action="Delete" asp-route-id="@item.ID">Delete</a>
-            </td>
-        </tr>
-}
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Athlete.FullName)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.ValidityDate)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.EntryDate)
+                </td>
+                <td>
+                    @if (!string.IsNullOrEmpty(item.ScanFilePath))
+                    {
+                        <a href="@item.ScanFilePath" target="_blank" class="btn btn-info btn-sm">
+                            Otwórz PDF
+                        </a>
+                    }
+                    else
+                    {
+                        <span class="text-muted">Brak skanu</span>
+                    }
+                </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.ID">Edytuj</a> |
+                    <a asp-action="Delete" asp-route-id="@item.ID">Usuń</a>
+                </td>
+            </tr>
+        }
     </tbody>
 </table>

@@ -27388,6 +27388,908 @@
           "Value": "lib/jquery/dist/jquery.slim.min.js.gz"
         }
       ]
+    },
+    {
+      "Route": "uploads/3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf",
+      "AssetFile": "uploads/3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:11:45 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.yf3pe8h7zp.pdf",
+      "AssetFile": "uploads/3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:11:45 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yf3pe8h7zp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/55c6fbbe-6090-4e20-9fc8-0bc0cb38db52_Badanie Mariusz Dobry.pdf",
+      "AssetFile": "uploads/55c6fbbe-6090-4e20-9fc8-0bc0cb38db52_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:03:45 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/55c6fbbe-6090-4e20-9fc8-0bc0cb38db52_Badanie Mariusz Dobry.yf3pe8h7zp.pdf",
+      "AssetFile": "uploads/55c6fbbe-6090-4e20-9fc8-0bc0cb38db52_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:03:45 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yf3pe8h7zp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/55c6fbbe-6090-4e20-9fc8-0bc0cb38db52_Badanie Mariusz Dobry.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/64d2a666-da47-4d0c-bf48-b41f0dc4fe40_Badanie Lekarskie Koszyński.4mgpqbloef.pdf",
+      "AssetFile": "uploads/64d2a666-da47-4d0c-bf48-b41f0dc4fe40_Badanie Lekarskie Koszyński.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19659"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XNYdf74MyBNR3yKG42Nf1o6L1MpiuS371ywfAbUK2+0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:15:47 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4mgpqbloef"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XNYdf74MyBNR3yKG42Nf1o6L1MpiuS371ywfAbUK2+0="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/64d2a666-da47-4d0c-bf48-b41f0dc4fe40_Badanie Lekarskie Koszyński.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/64d2a666-da47-4d0c-bf48-b41f0dc4fe40_Badanie Lekarskie Koszyński.pdf",
+      "AssetFile": "uploads/64d2a666-da47-4d0c-bf48-b41f0dc4fe40_Badanie Lekarskie Koszyński.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19659"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XNYdf74MyBNR3yKG42Nf1o6L1MpiuS371ywfAbUK2+0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:15:47 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XNYdf74MyBNR3yKG42Nf1o6L1MpiuS371ywfAbUK2+0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/67097210-6e66-4652-8c85-7bbd52fdf0d6_Badanie Mariusz Dobry.pdf",
+      "AssetFile": "uploads/67097210-6e66-4652-8c85-7bbd52fdf0d6_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:03:52 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/67097210-6e66-4652-8c85-7bbd52fdf0d6_Badanie Mariusz Dobry.yf3pe8h7zp.pdf",
+      "AssetFile": "uploads/67097210-6e66-4652-8c85-7bbd52fdf0d6_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:03:52 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yf3pe8h7zp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/67097210-6e66-4652-8c85-7bbd52fdf0d6_Badanie Mariusz Dobry.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/68446fab-45c9-415e-8e9f-68156198cf2f_Badanie Mariusz Dobry.pdf",
+      "AssetFile": "uploads/68446fab-45c9-415e-8e9f-68156198cf2f_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:05:50 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/68446fab-45c9-415e-8e9f-68156198cf2f_Badanie Mariusz Dobry.yf3pe8h7zp.pdf",
+      "AssetFile": "uploads/68446fab-45c9-415e-8e9f-68156198cf2f_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:05:50 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yf3pe8h7zp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/68446fab-45c9-415e-8e9f-68156198cf2f_Badanie Mariusz Dobry.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/7361832e-cae4-4371-b5c1-1c934df2e179_Badanie Lekarskie Koszyński 2.mvz98nl91x.pdf",
+      "AssetFile": "uploads/7361832e-cae4-4371-b5c1-1c934df2e179_Badanie Lekarskie Koszyński 2.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19956"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ho7VnFdHYCaRyUblz1et96RkC/SMfTWcSeY3i7qrpq0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:16:07 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "mvz98nl91x"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ho7VnFdHYCaRyUblz1et96RkC/SMfTWcSeY3i7qrpq0="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/7361832e-cae4-4371-b5c1-1c934df2e179_Badanie Lekarskie Koszyński 2.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/7361832e-cae4-4371-b5c1-1c934df2e179_Badanie Lekarskie Koszyński 2.pdf",
+      "AssetFile": "uploads/7361832e-cae4-4371-b5c1-1c934df2e179_Badanie Lekarskie Koszyński 2.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19956"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ho7VnFdHYCaRyUblz1et96RkC/SMfTWcSeY3i7qrpq0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:16:07 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ho7VnFdHYCaRyUblz1et96RkC/SMfTWcSeY3i7qrpq0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf",
+      "AssetFile": "uploads/77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:05:22 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.yf3pe8h7zp.pdf",
+      "AssetFile": "uploads/77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:05:22 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yf3pe8h7zp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/b5d8b77d-ccff-4e92-8d5d-a793875cdf26_Badanie Lekarskie Anna Koczewska.3z75z0ipu3.pdf",
+      "AssetFile": "uploads/b5d8b77d-ccff-4e92-8d5d-a793875cdf26_Badanie Lekarskie Anna Koczewska.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18593"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nxri2BBLl3UEMyZ3EK2zRFoGOMJ+V95RWx0Mq25fgSc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:15:14 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3z75z0ipu3"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nxri2BBLl3UEMyZ3EK2zRFoGOMJ+V95RWx0Mq25fgSc="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/b5d8b77d-ccff-4e92-8d5d-a793875cdf26_Badanie Lekarskie Anna Koczewska.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/b5d8b77d-ccff-4e92-8d5d-a793875cdf26_Badanie Lekarskie Anna Koczewska.pdf",
+      "AssetFile": "uploads/b5d8b77d-ccff-4e92-8d5d-a793875cdf26_Badanie Lekarskie Anna Koczewska.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18593"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nxri2BBLl3UEMyZ3EK2zRFoGOMJ+V95RWx0Mq25fgSc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:15:14 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nxri2BBLl3UEMyZ3EK2zRFoGOMJ+V95RWx0Mq25fgSc="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cf42450d-02d7-4786-86bc-30f484c9bac4_Badanie Mariusz Dobry.pdf",
+      "AssetFile": "uploads/cf42450d-02d7-4786-86bc-30f484c9bac4_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:05:18 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cf42450d-02d7-4786-86bc-30f484c9bac4_Badanie Mariusz Dobry.yf3pe8h7zp.pdf",
+      "AssetFile": "uploads/cf42450d-02d7-4786-86bc-30f484c9bac4_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:05:18 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yf3pe8h7zp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cf42450d-02d7-4786-86bc-30f484c9bac4_Badanie Mariusz Dobry.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/d63044aa-b626-4666-a0cf-aa47fd1007b9_Badanie Mariusz Dobry.pdf",
+      "AssetFile": "uploads/d63044aa-b626-4666-a0cf-aa47fd1007b9_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:10:03 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/d63044aa-b626-4666-a0cf-aa47fd1007b9_Badanie Mariusz Dobry.yf3pe8h7zp.pdf",
+      "AssetFile": "uploads/d63044aa-b626-4666-a0cf-aa47fd1007b9_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:10:03 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yf3pe8h7zp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/d63044aa-b626-4666-a0cf-aa47fd1007b9_Badanie Mariusz Dobry.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/d7e7fca5-3d7f-4bd6-8b40-b6f97339052d_Badanie Mariusz Dobry.pdf",
+      "AssetFile": "uploads/d7e7fca5-3d7f-4bd6-8b40-b6f97339052d_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:09:58 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/d7e7fca5-3d7f-4bd6-8b40-b6f97339052d_Badanie Mariusz Dobry.yf3pe8h7zp.pdf",
+      "AssetFile": "uploads/d7e7fca5-3d7f-4bd6-8b40-b6f97339052d_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Nov 2025 15:09:58 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yf3pe8h7zp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/d7e7fca5-3d7f-4bd6-8b40-b6f97339052d_Badanie Mariusz Dobry.pdf"
+        }
+      ]
     }
   ]
 }

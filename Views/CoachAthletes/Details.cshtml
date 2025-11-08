@@ -75,14 +75,15 @@
                             </td>
 
                             <td>
-
-                                @if (item.Scan != null && item.Scan.Length > 0)
+                                @if (!string.IsNullOrEmpty(item.ScanFilePath))
                                 {
-
+                                    <a href="@item.ScanFilePath" target="_blank" class="btn btn-info btn-sm">
+                                        Otwórz PDF
+                                    </a>
                                 }
                                 else
                                 {
-                                    <span>Brak skanu</span>
+                                    <span class="text-muted">Brak skanu</span>
                                 }
                             </td>
 
@@ -137,5 +138,5 @@
     </dl>
 </div>
 <div>
-    <a asp-action="Index class="btn btn-secondary btn-sm">Powrót</a>
+    <a asp-action="Index" class="btn btn-secondary btn-sm">Powrót</a>
 </div>

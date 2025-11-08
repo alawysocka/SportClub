@@ -346,9 +346,9 @@ namespace SportClub.Migrations
                     b.Property<DateTime>("EntryDate")
                         .HasColumnType("datetime2");
 
-                    b.Property<byte[]>("Scan")
+                    b.Property<string>("ScanFilePath")
                         .IsRequired()
-                        .HasColumnType("varbinary(max)");
+                        .HasColumnType("nvarchar(max)");
 
                     b.Property<DateTime>("ValidityDate")
                         .HasColumnType("datetime2");

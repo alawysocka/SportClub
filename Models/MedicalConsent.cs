@@ -1,4 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using Microsoft.AspNetCore.Http;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace SportClub.Models
 {
@@ -8,21 +10,20 @@ namespace SportClub.Models
 
         [Display(Name = "Data ważności")]
         [DataType(DataType.Date)]
-        [DisplayFormat(DataFormatString = "{0:dd-MM-yyyy}", ApplyFormatInEditMode = true)]
-        public DateTime ValidityDate { get; set; }
+        [Required(ErrorMessage = "Proszę podać datę ważności.")]
+        public DateTime? ValidityDate { get; set; }
 
         [Display(Name = "Data wpisu")]
         [DataType(DataType.Date)]
-        [DisplayFormat(DataFormatString = "{0:dd-MM-yyyy}", ApplyFormatInEditMode = true)]
         public DateTime EntryDate { get; set; } = DateTime.Now;
 
-        [Display(Name = "Skan")]
-        public byte[] Scan { get; set; }
-
         [Display(Name = "Zawodnik")]
+        [Required(ErrorMessage = "Proszę wybrać zawodnika.")]
         public int AthleteID { get; set; }
+        [Display(Name = "Zawodnik")]
+        public Athlete? Athlete { get; set; }
 
-
-        public Athlete Athlete { get; set; }
+        [Display(Name = "Skan")]
+        public string? ScanFilePath { get; set; } 
     }
 }

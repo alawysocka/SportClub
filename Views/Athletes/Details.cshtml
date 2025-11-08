@@ -55,7 +55,7 @@
         <dt class="col-sm-2">
             Badania lekarskie
         </dt>
-        
+
         <dd class="col-sm-10">
             @if (Model.MedicalConsents != null && Model.MedicalConsents.Any())
             {
@@ -74,19 +74,22 @@
                             <td>
                                 @Html.DisplayFor(modelItem => item.EntryDate)
                             </td>
-                            
-                            <td>
 
-                                @if (item.Scan != null && item.Scan.Length > 0)
+                            <td>
+                                @* POPRAWIONA SEKCJA *@
+                                @if (!string.IsNullOrEmpty(item.ScanFilePath))
                                 {
-                                   
+                                    <a href="@item.ScanFilePath" target="_blank" class="btn btn-info btn-sm">
+                                        t                                     Otwórz PDF
+                                    </a>
+
                                 }
                                 else
                                 {
-                                    <span>Brak skanu</span>
+                                    <span class="text-muted">Brak skanu</span>
                                 }
                             </td>
-                            
+
                         </tr>
                     }
                 </table>
@@ -138,6 +141,6 @@
     </dl>
 </div>
 <div>
-    <a asp-action="Edit" asp-route-id="@Model?.ID">Edit</a> |
-    <a asp-action="Index">Back to List</a>
+    <a asp-action="Edit" asp-route-id="@Model?.ID">Edytuj dane zawodnika</a> |
+    <a asp-action="Index">Powrót</a>
 </div>
