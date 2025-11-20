@@ -180,7 +180,7 @@ namespace SportClub.Controllers
             bool hasActiveGroups = await _context.TrainingGroups.AnyAsync(g => g.CoachID == id && g.IsActive);
             if (hasActiveGroups)
             {
-                ModelState.AddModelError(string.Empty, "Nie można usunąć trenera, który wciąż jest przypisany do aktywnych grup treningowych.");
+                ModelState.AddModelError(string.Empty, "Nie można zarchiwizować trenera, który wciąż jest przypisany do aktywnych grup treningowych.");
                 return View(coach); 
             }
 

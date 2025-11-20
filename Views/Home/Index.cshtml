@@ -1,9 +1,90 @@
-﻿ @{
-    ViewData["Title"] = "Home Page";
+﻿@* Wymagany using do sprawdzenia ról, chociaż User jest dostępny globalnie *@
+@using Microsoft.AspNetCore.Identity
+@using System.Security.Claims
+
+@{
+    ViewData["Title"] = "Pulpit Główny";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="text-center mb-5">
+    <h1 class="display-4">Witaj w systemie SportClub!</h1>
 </div>
 
+@if (User.Identity.IsAuthenticated)
+{
+    <div class="row justify-content-center">
+
+        @* ======================================= *@
+        @* PANEL KOORDYNATORA (Rola: Manager) *@
+        @* ======================================= *@
+        @if (User.IsInRole("Manager"))
+        {
+            <div class="col-lg-8 col-md-10">
+                <div class="card shadow-sm border-primary">
+                    <div class="card-header bg-primary text-white">
+                        <h2 class="h4 mb-0">Pulpit Koordynatora</h2>
+                    </div>
+                    <div class="card-body">
+                        <p class="lead">Masz pełny dostęp do zarządzania bazą danych klubu. Sprawdź najważniejsze zadania:</p>
+
+                        <div class="list-group">
+                            <a asp-controller="Fees" asp-action="Index" class="list-group-item list-group-item-action">
+                                💰 Zarządzanie Składkami <small class="text-muted ms-3">Sprawdź statusy płatności.</small>
+                            </a>
+                            <a asp-controller="MedicalConsents" asp-action="Index" class="list-group-item list-group-item-action">
+                                🩺 Badania Lekarskie <small class="text-danger ms-3">Wymagane natychmiastowej weryfikacji.</small>
+                            </a>
+                            <a asp-controller="TrainingGroups" asp-action="Index" class="list-group-item list-group-item-action">
+                                👨‍🏫 Grupy i Trenerzy <small class="text-muted ms-3">Zarządzaj składami grup i przypisaniami trenerów.</small>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+
+        @* ======================================= *@
+        @* PANEL TRENERA (Rola: Coach) *@
+        @* ======================================= *@
+        @if (User.IsInRole("Coach"))
+        {
+            <div class="col-lg-8 col-md-10">
+                <div class="card shadow-sm border-success">
+                    <div class="card-header bg-success text-white">
+                        <h2 class="h4 mb-0">Pulpit Trenera</h2>
+                    </div>
+                    <div class="card-body">
+                        <p class="lead">Witaj! Poniżej znajdziesz szybkie linki do Twoich najważniejszych zadań i grup:</p>
+
+                        <div class="list-group">
+                            <a asp-controller="Practices" asp-action="Index" class="list-group-item list-group-item-action">
+                                📅 Moje Treningi <small class="text-muted ms-3">Przeglądaj i dodawaj nowe jednostki treningowe.</small>
+                            </a>
+                            <a asp-controller="Practices" asp-action="Create" class="list-group-item list-group-item-action">
+                                ✍️ Utwórz Nowy Trening <small class="text-muted ms-3">Rozpocznij nowy trening i sprawdź obecność.</small>
+                            </a>
+                            <a asp-controller="CoachAthletes" asp-action="Index" class="list-group-item list-group-item-action">
+                                🏃 Moi Zawodnicy <small class="text-muted ms-3">Wyświetl listę zawodników ze swojej grupy.</small>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}
+else
+{
+    @* ======================================= *@
+    @* PANEL DLA GOŚCI *@
+    @* ======================================= *@
+    <div class="text-center pt-4">
+        <h2 class="h5 text-muted">Zacznij zarządzać klubem już dziś.</h2>
+        <p class="lead">System SportClub służy do efektywnego zarządzania danymi zawodników, ich obecnościami, składkami członkowskimi i badaniami lekarskimi.</p>
+
+        <div class="mt-4">
+            <a asp-controller="Account" asp-action="Login" class="btn btn-primary btn-lg me-3">Zaloguj się</a>
+            <a asp-controller="Account" asp-action="Register" class="btn btn-outline-secondary btn-lg">Zarejestruj się</a>
+        </div>
+    </div>
+}

@@ -4,8 +4,8 @@
     ViewData["Title"] = "Delete";
 }
 
-<h1>Usuń trenera</h1>
-
+<h1>Archiwizuj trenera</h1>
+<div asp-validation-summary="All" class="text-danger"></div>
 <div>
     <hr />
     <dl class="row">
@@ -37,7 +37,7 @@
     
     <form asp-action="Delete">
         <input type="hidden" asp-for="ID" />
-        <input type="submit" value="Usuń" class="btn btn-danger" /> |
+        <input type="submit" value="Archiwizuj" class="btn btn-danger" /> |
         <a asp-action="Index">Powrót do listy</a>
     </form>
 </div>
