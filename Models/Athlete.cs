@@ -55,6 +55,9 @@ namespace SportClub.Models
             }
         }
 
+        [Display(Name = "Aktywny")]
+        public bool IsActive { get; set; } = true;
+
 
 
         public TrainingGroup? TrainingGroup { get; set; }

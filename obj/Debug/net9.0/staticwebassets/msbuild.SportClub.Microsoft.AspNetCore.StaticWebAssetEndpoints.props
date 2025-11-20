@@ -840,6 +840,18 @@
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Ho7VnFdHYCaRyUblz1et96RkC/SMfTWcSeY3i7qrpq0="}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"19956"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022Ho7VnFdHYCaRyUblz1et96RkC/SMfTWcSeY3i7qrpq0=\u0022"},{"Name":"Last-Modified","Value":"Sat, 08 Nov 2025 15:16:07 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/SportClub/uploads/75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.4mgpqbloef.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"4mgpqbloef"},{"Name":"integrity","Value":"sha256-XNYdf74MyBNR3yKG42Nf1o6L1MpiuS371ywfAbUK2\u002B0="},{"Name":"label","Value":"_content/SportClub/uploads/75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszy\u0144ski.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"19659"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022XNYdf74MyBNR3yKG42Nf1o6L1MpiuS371ywfAbUK2\u002B0=\u0022"},{"Name":"Last-Modified","Value":"Sat, 15 Nov 2025 14:18:18 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/SportClub/uploads/75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-XNYdf74MyBNR3yKG42Nf1o6L1MpiuS371ywfAbUK2\u002B0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"19659"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022XNYdf74MyBNR3yKG42Nf1o6L1MpiuS371ywfAbUK2\u002B0=\u0022"},{"Name":"Last-Modified","Value":"Sat, 15 Nov 2025 14:18:18 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/SportClub/uploads/77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
@@ -851,6 +863,18 @@
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"yf3pe8h7zp"},{"Name":"integrity","Value":"sha256-UmSH2zilNIvM0UqO3U\u002BslEgIC2jD4xhYOFtiNISRyro="},{"Name":"label","Value":"_content/SportClub/uploads/77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf"}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"17285"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022UmSH2zilNIvM0UqO3U\u002BslEgIC2jD4xhYOFtiNISRyro=\u0022"},{"Name":"Last-Modified","Value":"Sat, 08 Nov 2025 15:05:22 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/SportClub/uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-UmSH2zilNIvM0UqO3U\u002BslEgIC2jD4xhYOFtiNISRyro="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"17285"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022UmSH2zilNIvM0UqO3U\u002BslEgIC2jD4xhYOFtiNISRyro=\u0022"},{"Name":"Last-Modified","Value":"Sat, 15 Nov 2025 14:17:09 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/SportClub/uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.yf3pe8h7zp.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"yf3pe8h7zp"},{"Name":"integrity","Value":"sha256-UmSH2zilNIvM0UqO3U\u002BslEgIC2jD4xhYOFtiNISRyro="},{"Name":"label","Value":"_content/SportClub/uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"17285"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022UmSH2zilNIvM0UqO3U\u002BslEgIC2jD4xhYOFtiNISRyro=\u0022"},{"Name":"Last-Modified","Value":"Sat, 15 Nov 2025 14:17:09 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/SportClub/uploads/b5d8b77d-ccff-4e92-8d5d-a793875cdf26_Badanie Lekarskie Anna Koczewska.3z75z0ipu3.pdf">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\b5d8b77d-ccff-4e92-8d5d-a793875cdf26_Badanie Lekarskie Anna Koczewska.pdf'))</AssetFile>
@@ -876,6 +900,18 @@
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"yf3pe8h7zp"},{"Name":"integrity","Value":"sha256-UmSH2zilNIvM0UqO3U\u002BslEgIC2jD4xhYOFtiNISRyro="},{"Name":"label","Value":"_content/SportClub/uploads/cf42450d-02d7-4786-86bc-30f484c9bac4_Badanie Mariusz Dobry.pdf"}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"17285"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022UmSH2zilNIvM0UqO3U\u002BslEgIC2jD4xhYOFtiNISRyro=\u0022"},{"Name":"Last-Modified","Value":"Sat, 08 Nov 2025 15:05:18 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/SportClub/uploads/d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.3z75z0ipu3.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"3z75z0ipu3"},{"Name":"integrity","Value":"sha256-nxri2BBLl3UEMyZ3EK2zRFoGOMJ\u002BV95RWx0Mq25fgSc="},{"Name":"label","Value":"_content/SportClub/uploads/d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"18593"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022nxri2BBLl3UEMyZ3EK2zRFoGOMJ\u002BV95RWx0Mq25fgSc=\u0022"},{"Name":"Last-Modified","Value":"Sat, 15 Nov 2025 14:18:45 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/SportClub/uploads/d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-nxri2BBLl3UEMyZ3EK2zRFoGOMJ\u002BV95RWx0Mq25fgSc="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"18593"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022nxri2BBLl3UEMyZ3EK2zRFoGOMJ\u002BV95RWx0Mq25fgSc=\u0022"},{"Name":"Last-Modified","Value":"Sat, 15 Nov 2025 14:18:45 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/SportClub/uploads/d63044aa-b626-4666-a0cf-aa47fd1007b9_Badanie Mariusz Dobry.pdf">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\d63044aa-b626-4666-a0cf-aa47fd1007b9_Badanie Mariusz Dobry.pdf'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
@@ -899,6 +935,18 @@
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"yf3pe8h7zp"},{"Name":"integrity","Value":"sha256-UmSH2zilNIvM0UqO3U\u002BslEgIC2jD4xhYOFtiNISRyro="},{"Name":"label","Value":"_content/SportClub/uploads/d7e7fca5-3d7f-4bd6-8b40-b6f97339052d_Badanie Mariusz Dobry.pdf"}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"17285"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022UmSH2zilNIvM0UqO3U\u002BslEgIC2jD4xhYOFtiNISRyro=\u0022"},{"Name":"Last-Modified","Value":"Sat, 08 Nov 2025 15:09:58 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/SportClub/uploads/e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2.mvz98nl91x.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"mvz98nl91x"},{"Name":"integrity","Value":"sha256-Ho7VnFdHYCaRyUblz1et96RkC/SMfTWcSeY3i7qrpq0="},{"Name":"label","Value":"_content/SportClub/uploads/e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszy\u0144ski 2.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"19956"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022Ho7VnFdHYCaRyUblz1et96RkC/SMfTWcSeY3i7qrpq0=\u0022"},{"Name":"Last-Modified","Value":"Sat, 15 Nov 2025 14:17:52 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/SportClub/uploads/e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Ho7VnFdHYCaRyUblz1et96RkC/SMfTWcSeY3i7qrpq0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"19956"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022Ho7VnFdHYCaRyUblz1et96RkC/SMfTWcSeY3i7qrpq0=\u0022"},{"Name":"Last-Modified","Value":"Sat, 15 Nov 2025 14:17:52 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
   </ItemGroup>
 </Project>

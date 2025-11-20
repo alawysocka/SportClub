@@ -248,10 +248,11 @@ namespace SportClub.Controllers
             var athlete = await _context.Athletes.FindAsync(id);
             if (athlete != null)
             {
-                _context.Athletes.Remove(athlete);
+                // LOGIKA SOFT DELETE: Zamiast usuwać, ustawiamy jako nieaktywny
+                athlete.IsActive = false;
+                _context.Update(athlete);
+                await _context.SaveChangesAsync();
             }
-
-            await _context.SaveChangesAsync();
             return RedirectToAction(nameof(Index));
         }
 

@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "2clCdwhrxeTvojH9XARZKGC+0Og/lSbCnQLyl+XRpGI=",
+  "Hash": "1i/DUNRwoKYyGmpCl82pyTBXIo23PibJIBAJQcRPYNc=",
   "Source": "SportClub",
   "BasePath": "_content/SportClub",
   "Mode": "Default",
@@ -5477,6 +5477,27 @@
       "OriginalItemSpec": "wwwroot\\uploads\\7361832e-cae4-4371-b5c1-1c934df2e179_Badanie Lekarskie Koszyński 2.pdf"
     },
     {
+      "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.pdf",
+      "SourceId": "SportClub",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\",
+      "BasePath": "_content/SportClub",
+      "RelativePath": "uploads/75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4mgpqbloef",
+      "Integrity": "XNYdf74MyBNR3yKG42Nf1o6L1MpiuS371ywfAbUK2+0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.pdf"
+    },
+    {
       "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf",
       "SourceId": "SportClub",
       "SourceType": "Discovered",
@@ -5496,6 +5517,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\uploads\\77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf",
+      "SourceId": "SportClub",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\",
+      "BasePath": "_content/SportClub",
+      "RelativePath": "uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yf3pe8h7zp",
+      "Integrity": "UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf"
     },
     {
       "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\b5d8b77d-ccff-4e92-8d5d-a793875cdf26_Badanie Lekarskie Anna Koczewska.pdf",
@@ -5540,6 +5582,27 @@
       "OriginalItemSpec": "wwwroot\\uploads\\cf42450d-02d7-4786-86bc-30f484c9bac4_Badanie Mariusz Dobry.pdf"
     },
     {
+      "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.pdf",
+      "SourceId": "SportClub",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\",
+      "BasePath": "_content/SportClub",
+      "RelativePath": "uploads/d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3z75z0ipu3",
+      "Integrity": "nxri2BBLl3UEMyZ3EK2zRFoGOMJ+V95RWx0Mq25fgSc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.pdf"
+    },
+    {
       "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\d63044aa-b626-4666-a0cf-aa47fd1007b9_Badanie Mariusz Dobry.pdf",
       "SourceId": "SportClub",
       "SourceType": "Discovered",
@@ -5580,6 +5643,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\uploads\\d7e7fca5-3d7f-4bd6-8b40-b6f97339052d_Badanie Mariusz Dobry.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2.pdf",
+      "SourceId": "SportClub",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\",
+      "BasePath": "_content/SportClub",
+      "RelativePath": "uploads/e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "mvz98nl91x",
+      "Integrity": "Ho7VnFdHYCaRyUblz1et96RkC/SMfTWcSeY3i7qrpq0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2.pdf"
     }
   ],
   "Endpoints": [
@@ -33761,6 +33845,88 @@
       ]
     },
     {
+      "Route": "uploads/75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.4mgpqbloef.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19659"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XNYdf74MyBNR3yKG42Nf1o6L1MpiuS371ywfAbUK2+0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 15 Nov 2025 14:18:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4mgpqbloef"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XNYdf74MyBNR3yKG42Nf1o6L1MpiuS371ywfAbUK2+0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19659"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XNYdf74MyBNR3yKG42Nf1o6L1MpiuS371ywfAbUK2+0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 15 Nov 2025 14:18:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XNYdf74MyBNR3yKG42Nf1o6L1MpiuS371ywfAbUK2+0="
+        }
+      ]
+    },
+    {
       "Route": "uploads/77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf",
       "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf",
       "Selectors": [],
@@ -33835,6 +34001,88 @@
         {
           "Name": "label",
           "Value": "uploads/77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 15 Nov 2025 14:17:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.yf3pe8h7zp.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17285"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 15 Nov 2025 14:17:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yf3pe8h7zp"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf"
         },
         {
           "Name": "integrity",
@@ -34007,6 +34255,88 @@
       ]
     },
     {
+      "Route": "uploads/d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.3z75z0ipu3.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18593"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nxri2BBLl3UEMyZ3EK2zRFoGOMJ+V95RWx0Mq25fgSc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 15 Nov 2025 14:18:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3z75z0ipu3"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nxri2BBLl3UEMyZ3EK2zRFoGOMJ+V95RWx0Mq25fgSc="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18593"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nxri2BBLl3UEMyZ3EK2zRFoGOMJ+V95RWx0Mq25fgSc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 15 Nov 2025 14:18:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nxri2BBLl3UEMyZ3EK2zRFoGOMJ+V95RWx0Mq25fgSc="
+        }
+      ]
+    },
+    {
       "Route": "uploads/d63044aa-b626-4666-a0cf-aa47fd1007b9_Badanie Mariusz Dobry.pdf",
       "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\d63044aa-b626-4666-a0cf-aa47fd1007b9_Badanie Mariusz Dobry.pdf",
       "Selectors": [],
@@ -34167,6 +34497,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2.mvz98nl91x.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19956"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ho7VnFdHYCaRyUblz1et96RkC/SMfTWcSeY3i7qrpq0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 15 Nov 2025 14:17:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "mvz98nl91x"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ho7VnFdHYCaRyUblz1et96RkC/SMfTWcSeY3i7qrpq0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19956"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ho7VnFdHYCaRyUblz1et96RkC/SMfTWcSeY3i7qrpq0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 15 Nov 2025 14:17:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ho7VnFdHYCaRyUblz1et96RkC/SMfTWcSeY3i7qrpq0="
         }
       ]
     }

@@ -49,7 +49,7 @@
             </div>
             <div class="form-group">
                 <label asp-for="FeeAmount" class="control-label"></label>
-                <input asp-for="FeeAmount" class="form-control" />
+                <input asp-for="FeeAmount" class="form-control" a asp-format="{0:F0}" />
                 <span asp-validation-for="FeeAmount" class="text-danger"></span>
             </div>
             <div class="form-group">

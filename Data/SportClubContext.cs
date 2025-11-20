@@ -35,19 +35,35 @@ namespace SportClub.Data
             modelBuilder.Entity<Presence>().ToTable("Presence");
             modelBuilder.Entity<TrainingGroup>().ToTable("TrainingGroup");
 
-            // Relacja Presence → Athlete (wiele Presence do jednego Athlete)
-            modelBuilder.Entity<Presence>()
-                .HasOne(p => p.Athlete)
-                .WithMany(a => a.Presences)
-                .HasForeignKey(p => p.AthleteID)
+            //  FILTRY GLOBALNE (SOFT DELETE)
+            // Automatycznie filtrujemy wszystkie zapytania, aby pokazywały tylko aktywne rekordy.
+            modelBuilder.Entity<Athlete>().HasQueryFilter(a => a.IsActive);
+            modelBuilder.Entity<Coach>().HasQueryFilter(c => c.IsActive);
+            modelBuilder.Entity<TrainingGroup>().HasQueryFilter(g => g.IsActive);
+
+
+            //  KONFIGURACJA REGUŁ USUWANIA 
+
+            // Practice -> Presence (Usuń obecności razem z treningiem)
+            modelBuilder.Entity<Practice>()
+                .HasMany(p => p.Presences)
+                .WithOne(pr => pr.Practice)
                 .OnDelete(DeleteBehavior.Cascade); 
 
-            // Relacja Presence → Practice (wiele Presence do jednego Practice)
-            modelBuilder.Entity<Presence>()
-                .HasOne(p => p.Practice)
-                .WithMany(pr => pr.Presences)
-                .HasForeignKey(p => p.PracticeID)
-                .OnDelete(DeleteBehavior.Restrict);
+            // Athlete -> Powiązane dane (ZABROŃ usuwania)
+            // Zabezpieczenie przed twardym usunięciem. Nie można usunąć zawodnika, jeśli ma powiązane składki, badania lub obecności.
+            modelBuilder.Entity<Athlete>().HasMany(a => a.Fees).WithOne(f => f.Athlete).OnDelete(DeleteBehavior.Restrict);
+            modelBuilder.Entity<Athlete>().HasMany(a => a.MedicalConsents).WithOne(m => m.Athlete).OnDelete(DeleteBehavior.Restrict);
+            modelBuilder.Entity<Athlete>().HasMany(a => a.Presences).WithOne(p => p.Athlete).OnDelete(DeleteBehavior.Restrict);
+
+            // Coach -> Powiązane dane (ZABROŃ usuwania)
+            // Nie można usunąć trenera, jeśli prowadzi grupy lub treningi.
+            modelBuilder.Entity<Coach>().HasMany(c => c.TrainingGroups).WithOne(g => g.Coach).OnDelete(DeleteBehavior.Restrict);
+            modelBuilder.Entity<Coach>().HasMany(c => c.Practices).WithOne(p => p.Coach).OnDelete(DeleteBehavior.Restrict);
+
+            // TrainingGroup -> Zawodnicy (ZABROŃ usuwania)
+            // Nie można usunąć grupy, jeśli są w niej zawodnicy 
+            modelBuilder.Entity<TrainingGroup>().HasMany(g => g.Athletes).WithOne(a => a.TrainingGroup).OnDelete(DeleteBehavior.Restrict);
         }
 
 

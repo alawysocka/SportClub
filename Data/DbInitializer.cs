@@ -46,17 +46,17 @@ namespace SportClub.Data
                 DbContextOptions<SportClubContext>>()))
             {
 
-                if (context.Athletes.Any())
+                if (await context.Athletes.IgnoreQueryFilters().AnyAsync())
                 {
-                    return;
+                    return; 
                 }
-                
+
 
                 var coaches = new Coach[]
-                {
-                new Coach{FirstName = "Michał", LastName = "Nowak", PhoneNumber = "+48 375 268 157", Email = "michal.nowak@sportclub.com"},
-                new Coach{FirstName = "Dominik", LastName = "Mazur", PhoneNumber = "+48 735 123 275", Email = "dominik.mazur@sportclub.com" },
-                new Coach{FirstName = "Renata", LastName = "Kuchczyńska", PhoneNumber = "+48 234 643 452", Email = "renata.kuchczynska@sportclub.com" }
+                                {
+                    new Coach{FirstName = "Michał", LastName = "Nowak", PhoneNumber = "+48 375 268 157", Email = "michal.nowak@sportclub.com", IsActive = true},
+                    new Coach{FirstName = "Dominik", LastName = "Mazur", PhoneNumber = "+48 735 123 275", Email = "dominik.mazur@sportclub.com", IsActive = true},
+                    new Coach{FirstName = "Renata", LastName = "Kuchczyńska", PhoneNumber = "+48 234 643 452", Email = "renata.kuchczynska@sportclub.com", IsActive = true}
                 };
 
                 foreach (Coach c in coaches)
@@ -69,12 +69,11 @@ namespace SportClub.Data
                 }
                 context.SaveChanges();
 
-
                 var trainingGroups = new TrainingGroup[]
-                {
-                new TrainingGroup{Name = "Sprinty", CoachID = coaches.Single(c => c.LastName == "Mazur").ID},
-                new TrainingGroup{Name = "Skoki", CoachID = coaches.Single(c => c.LastName == "Nowak").ID},
-                new TrainingGroup{Name = "Biegi długie", CoachID = coaches.Single(c => c.LastName == "Kuchczyńska").ID},
+                                {
+                    new TrainingGroup{Name = "Sprinty", CoachID = coaches[1].ID, IsActive = true}, 
+                    new TrainingGroup{Name = "Skoki", CoachID = coaches[0].ID, IsActive = true}, 
+                    new TrainingGroup{Name = "Biegi długie", CoachID = coaches[2].ID, IsActive = true} 
                 };
                 foreach (TrainingGroup t in trainingGroups)
                 {
@@ -86,32 +85,32 @@ namespace SportClub.Data
 
 
                 var athletes = new Athlete[]
-                {
-                 new Athlete{FirstName = "Anna", LastName = "Kowalska", DateOfBirth = new DateTime(2005, 3, 15), LicenseNumber = "Z/3508/17",
-                     Email = "anna.kowalska@example.com", Gender = "Kobieta", TrainingGroupID = trainingGroups.Single(t => t.Name == "Sprinty").ID},
-                 new Athlete{FirstName = "Zuzanna", LastName = "Nowakowska", DateOfBirth = new DateTime(2003, 5, 11), LicenseNumber = "Z/3092/15",
-                     Email = "zuzanna.nowakowska@example.com", Gender = "Kobieta", TrainingGroupID = trainingGroups.Single(t => t.Name == "Sprinty").ID},
-                 new Athlete{FirstName = "Karol", LastName = "Niski", DateOfBirth = new DateTime(2002, 12, 4), LicenseNumber = "Z/7463/17",
-                     Email = "karol.niski@example.com", Gender = "Mężczyzna", TrainingGroupID = trainingGroups.Single(t => t.Name == "Sprinty").ID},
-                 new Athlete{FirstName = "Piotr", LastName = "Piotrowski", DateOfBirth = new DateTime(2007, 11, 23), LicenseNumber = "Z/3685/12",
-                     Email = "piotr.piotrowski@example.com", Gender = "Mężczyzna", TrainingGroupID = trainingGroups.Single(t => t.Name == "Skoki").ID},
-                 new Athlete{FirstName = "Zofia", LastName = "Olszewska", DateOfBirth = new DateTime(2006, 10, 17), LicenseNumber = "Z/1479/20",
-                     Email = "zofia.olszewska@example.com", Gender = "Kobieta", TrainingGroupID = trainingGroups.Single(t => t.Name == "Skoki").ID},
-                 new Athlete{FirstName = "Tomasz", LastName = "Koszyński", DateOfBirth = new DateTime(2005, 6, 24), LicenseNumber = "Z/1367/21",
-                     Email = "tomasz.koszyński@example.com", Gender = "Mężczyzna", TrainingGroupID = trainingGroups.Single(t => t.Name == "Skoki").ID},
-                 new Athlete{FirstName = "Anna", LastName = "Koczewska", DateOfBirth = new DateTime(2006, 1, 11), LicenseNumber = "Z/3578/18",
-                     Email = "anna.koczewska@example.com", Gender = "Kobieta", TrainingGroupID = trainingGroups.Single(t => t.Name == "Skoki").ID},
-                 new Athlete{FirstName = "Mateusz", LastName = "Potop", DateOfBirth = new DateTime(2005, 9, 18), LicenseNumber = "Z/2547/19",
-                     Email = "mateusz.potop@example.com", Gender = "Mężczyzna", TrainingGroupID = trainingGroups.Single(t => t.Name == "Skoki").ID},
-                 new Athlete{FirstName = "Katarzyna", LastName = "Stokowska", DateOfBirth = new DateTime(2007, 7, 15), LicenseNumber = "Z/3685/16",
-                     Email = "katarzyna.stokowska@example.com", Gender = "Kobieta", TrainingGroupID = trainingGroups.Single(t => t.Name == "Biegi długie").ID},
-                 new Athlete{FirstName = "Mariusz", LastName = "Dobry", DateOfBirth = new DateTime(2005, 3, 4), LicenseNumber = "Z/1478/19",
-                     Email = "mariusz.dobry@example.com", Gender = "Mężczyzna", TrainingGroupID = trainingGroups.Single(t => t.Name == "Biegi długie").ID},
-                 new Athlete{FirstName = "Adrianna", LastName = "Zapała", DateOfBirth = new DateTime(2003, 9, 22), LicenseNumber = "Z/2646/17",
-                     Email = "adrianna.zapała@example.com", Gender = "Kobieta", TrainingGroupID = trainingGroups.Single(t => t.Name == "Biegi długie").ID},
-                 new Athlete{FirstName = "Aleksandra", LastName = "Kowal", DateOfBirth = new DateTime(2005, 7, 8), LicenseNumber = "Z/9658/20",
-                     Email = "aleksandra.kowal@example.com", Gender = "Kobieta", TrainingGroupID = trainingGroups.Single(t => t.Name == "Biegi długie").ID},
-                };
+                 {
+                    new Athlete{FirstName = "Anna", LastName = "Kowalska", DateOfBirth = new DateTime(2005, 3, 15), LicenseNumber = "Z/3508/17",
+                        Email = "anna.kowalska@example.com", Gender = "Kobieta", TrainingGroupID = trainingGroups[0].ID, IsActive = true, FeeAmount = 50.00m},
+                    new Athlete{FirstName = "Zuzanna", LastName = "Nowakowska", DateOfBirth = new DateTime(2003, 5, 11), LicenseNumber = "Z/3092/15",
+                        Email = "zuzanna.nowakowska@example.com", Gender = "Kobieta", TrainingGroupID = trainingGroups[0].ID, IsActive = true, FeeAmount = 50.00m},
+                    new Athlete{FirstName = "Karol", LastName = "Niski", DateOfBirth = new DateTime(2002, 12, 4), LicenseNumber = "Z/7463/17",
+                        Email = "karol.niski@example.com", Gender = "Mężczyzna", TrainingGroupID = trainingGroups[0].ID, IsActive = true}, 
+                    new Athlete{FirstName = "Piotr", LastName = "Piotrowski", DateOfBirth = new DateTime(2007, 11, 23), LicenseNumber = "Z/3685/12",
+                        Email = "piotr.piotrowski@example.com", Gender = "Mężczyzna", TrainingGroupID = trainingGroups[1].ID, IsActive = true},
+                    new Athlete{FirstName = "Zofia", LastName = "Olszewska", DateOfBirth = new DateTime(2006, 10, 17), LicenseNumber = "Z/1479/20",
+                        Email = "zofia.olszewska@example.com", Gender = "Kobieta", TrainingGroupID = trainingGroups[1].ID, IsActive = true, FeeAmount = 50.00m},
+                    new Athlete{FirstName = "Tomasz", LastName = "Koszyński", DateOfBirth = new DateTime(2005, 6, 24), LicenseNumber = "Z/1367/21",
+                        Email = "tomasz.koszyński@example.com", Gender = "Mężczyzna", TrainingGroupID = trainingGroups[1].ID, IsActive = true},
+                    new Athlete{FirstName = "Anna", LastName = "Koczewska", DateOfBirth = new DateTime(2006, 1, 11), LicenseNumber = "Z/3578/18",
+                        Email = "anna.koczewska@example.com", Gender = "Kobieta", TrainingGroupID = trainingGroups[1].ID, IsActive = true, FeeAmount = 50.00m},
+                    new Athlete{FirstName = "Mateusz", LastName = "Potop", DateOfBirth = new DateTime(2005, 9, 18), LicenseNumber = "Z/2547/19",
+                        Email = "mateusz.potop@example.com", Gender = "Mężczyzna", TrainingGroupID = trainingGroups[1].ID, IsActive = true, FeeAmount = 50.00m},
+                    new Athlete{FirstName = "Katarzyna", LastName = "Stokowska", DateOfBirth = new DateTime(2007, 7, 15), LicenseNumber = "Z/3685/16",
+                        Email = "katarzyna.stokowska@example.com", Gender = "Kobieta", TrainingGroupID = trainingGroups[2].ID, IsActive = true, FeeAmount = 50.00m},
+                    new Athlete{FirstName = "Mariusz", LastName = "Dobry", DateOfBirth = new DateTime(2005, 3, 4), LicenseNumber = "Z/1478/19",
+                        Email = "mariusz.dobry@example.com", Gender = "Mężczyzna", TrainingGroupID = trainingGroups[2].ID, IsActive = true},
+                    new Athlete{FirstName = "Adrianna", LastName = "Zapała", DateOfBirth = new DateTime(2003, 9, 22), LicenseNumber = "Z/2646/17",
+                        Email = "adrianna.zapała@example.com", Gender = "Kobieta", TrainingGroupID = trainingGroups[2].ID, IsActive = true, FeeAmount = 40.00m},
+                    new Athlete{FirstName = "Aleksandra", LastName = "Kowal", DateOfBirth = new DateTime(2005, 7, 8), LicenseNumber = "Z/9658/20",
+                        Email = "aleksandra.kowal@example.com", Gender = "Kobieta", TrainingGroupID = trainingGroups[2].ID, IsActive = true, FeeAmount = 50.00m},
+                 };
 
                 foreach (Athlete a in athletes)
                 {

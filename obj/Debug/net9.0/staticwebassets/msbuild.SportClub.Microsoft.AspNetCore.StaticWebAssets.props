@@ -1260,6 +1260,24 @@
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\7361832e-cae4-4371-b5c1-1c934df2e179_Badanie Lekarskie Koszyński 2.pdf'))</OriginalItemSpec>
     </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.pdf'))">
+      <SourceType>Package</SourceType>
+      <SourceId>SportClub</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/SportClub</BasePath>
+      <RelativePath>uploads/75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>4mgpqbloef</Fingerprint>
+      <Integrity>XNYdf74MyBNR3yKG42Nf1o6L1MpiuS371ywfAbUK2+0=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.pdf'))</OriginalItemSpec>
+    </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf'))">
       <SourceType>Package</SourceType>
       <SourceId>SportClub</SourceId>
@@ -1277,6 +1295,24 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf'))">
+      <SourceType>Package</SourceType>
+      <SourceId>SportClub</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/SportClub</BasePath>
+      <RelativePath>uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>yf3pe8h7zp</Fingerprint>
+      <Integrity>UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf'))</OriginalItemSpec>
     </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\b5d8b77d-ccff-4e92-8d5d-a793875cdf26_Badanie Lekarskie Anna Koczewska.pdf'))">
       <SourceType>Package</SourceType>
@@ -1314,6 +1350,24 @@
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cf42450d-02d7-4786-86bc-30f484c9bac4_Badanie Mariusz Dobry.pdf'))</OriginalItemSpec>
     </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.pdf'))">
+      <SourceType>Package</SourceType>
+      <SourceId>SportClub</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/SportClub</BasePath>
+      <RelativePath>uploads/d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>3z75z0ipu3</Fingerprint>
+      <Integrity>nxri2BBLl3UEMyZ3EK2zRFoGOMJ+V95RWx0Mq25fgSc=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.pdf'))</OriginalItemSpec>
+    </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\d63044aa-b626-4666-a0cf-aa47fd1007b9_Badanie Mariusz Dobry.pdf'))">
       <SourceType>Package</SourceType>
       <SourceId>SportClub</SourceId>
@@ -1349,6 +1403,24 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\d7e7fca5-3d7f-4bd6-8b40-b6f97339052d_Badanie Mariusz Dobry.pdf'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2.pdf'))">
+      <SourceType>Package</SourceType>
+      <SourceId>SportClub</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/SportClub</BasePath>
+      <RelativePath>uploads/e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>mvz98nl91x</Fingerprint>
+      <Integrity>Ho7VnFdHYCaRyUblz1et96RkC/SMfTWcSeY3i7qrpq0=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2.pdf'))</OriginalItemSpec>
     </StaticWebAsset>
   </ItemGroup>
 </Project>

@@ -16,6 +16,10 @@ namespace SportClub.Models
 
         [Display(Name = "Trener")]
         public Coach? Coach { get; set; }
+
+        [Display(Name = "Aktywny")]
+        public bool IsActive { get; set; } = true;
+
         public ICollection<Athlete>? Athletes { get; set; }
     }
 }

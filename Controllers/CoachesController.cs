@@ -175,12 +175,21 @@ namespace SportClub.Controllers
         public async Task<IActionResult> DeleteConfirmed(int id)
         {
             var coach = await _context.Coaches.FindAsync(id);
-            if (coach != null)
+
+            // Dodatkowe zabezpieczenie: nie pozwól na usunięcie trenera, jeśli ma aktywne grupy
+            bool hasActiveGroups = await _context.TrainingGroups.AnyAsync(g => g.CoachID == id && g.IsActive);
+            if (hasActiveGroups)
             {
-                _context.Coaches.Remove(coach);
+                ModelState.AddModelError(string.Empty, "Nie można usunąć trenera, który wciąż jest przypisany do aktywnych grup treningowych.");
+                return View(coach); 
             }
 
-            await _context.SaveChangesAsync();
+            if (coach != null)
+            {
+                coach.IsActive = false;
+                _context.Update(coach);
+                await _context.SaveChangesAsync();
+            }
             return RedirectToAction(nameof(Index));
         }
 

@@ -20,12 +20,12 @@ namespace SportClub.Models
         public DateTime? DateOfPayment { get; set; }
 
         [Display(Name = "Kwota")]
-        [DisplayFormat(DataFormatString = "{0:C0}", ApplyFormatInEditMode = false)]
+        [DisplayFormat(DataFormatString = "{0:C0}")]
         public decimal? Amount { get; set; }
 
         [Display(Name = "Zawodnik")]
         public int AthleteID { get; set; }
-
+        [Display(Name = "Zawodnik")]
         public Athlete? Athlete { get; set; }
 
     }

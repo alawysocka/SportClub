@@ -182,6 +182,9 @@ namespace SportClub.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<bool>("IsActive")
+                        .HasColumnType("bit");
+
                     b.Property<string>("LastName")
                         .IsRequired()
                         .HasMaxLength(50)
@@ -217,6 +220,9 @@ namespace SportClub.Migrations
                         .IsRequired()
                         .HasMaxLength(50)
                         .HasColumnType("nvarchar(50)");
+
+                    b.Property<bool>("IsActive")
+                        .HasColumnType("bit");
 
                     b.Property<string>("LastName")
                         .IsRequired()
@@ -347,7 +353,6 @@ namespace SportClub.Migrations
                         .HasColumnType("datetime2");
 
                     b.Property<string>("ScanFilePath")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<DateTime>("ValidityDate")
@@ -423,6 +428,9 @@ namespace SportClub.Migrations
                     b.Property<int>("CoachID")
                         .HasColumnType("int");
 
+                    b.Property<bool>("IsActive")
+                        .HasColumnType("bit");
+
                     b.Property<string>("Name")
                         .IsRequired()
                         .HasMaxLength(50)
@@ -491,7 +499,7 @@ namespace SportClub.Migrations
                     b.HasOne("SportClub.Models.TrainingGroup", "TrainingGroup")
                         .WithMany("Athletes")
                         .HasForeignKey("TrainingGroupID")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.Navigation("TrainingGroup");
@@ -511,7 +519,7 @@ namespace SportClub.Migrations
                     b.HasOne("SportClub.Models.Athlete", "Athlete")
                         .WithMany("Fees")
                         .HasForeignKey("AthleteID")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.Navigation("Athlete");
@@ -522,7 +530,7 @@ namespace SportClub.Migrations
                     b.HasOne("SportClub.Models.Athlete", "Athlete")
                         .WithMany("MedicalConsents")
                         .HasForeignKey("AthleteID")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.Navigation("Athlete");
@@ -533,7 +541,7 @@ namespace SportClub.Migrations
                     b.HasOne("SportClub.Models.Coach", "Coach")
                         .WithMany("Practices")
                         .HasForeignKey("CoachID")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.Navigation("Coach");
@@ -544,13 +552,13 @@ namespace SportClub.Migrations
                     b.HasOne("SportClub.Models.Athlete", "Athlete")
                         .WithMany("Presences")
                         .HasForeignKey("AthleteID")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.HasOne("SportClub.Models.Practice", "Practice")
                         .WithMany("Presences")
                         .HasForeignKey("PracticeID")
-                        .OnDelete(DeleteBehavior.Restrict)
+                        .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
                     b.Navigation("Athlete");
@@ -563,7 +571,7 @@ namespace SportClub.Migrations
                     b.HasOne("SportClub.Models.Coach", "Coach")
                         .WithMany("TrainingGroups")
                         .HasForeignKey("CoachID")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.Navigation("Coach");

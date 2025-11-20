@@ -40,7 +40,8 @@ namespace SportClub.Models
             }
         }
 
-
+        [Display(Name = "Aktywny")]
+        public bool IsActive { get; set; } = true;
 
         public ICollection<TrainingGroup>? TrainingGroups { get; set; }
         public ICollection<Practice>? Practices { get; set; }

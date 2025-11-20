@@ -281,8 +281,16 @@
       "PackagePath": "staticwebassets\\uploads\\7361832e-cae4-4371-b5c1-1c934df2e179_Badanie Lekarskie Koszyński 2.pdf"
     },
     {
+      "Id": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.pdf",
+      "PackagePath": "staticwebassets\\uploads\\75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.pdf"
+    },
+    {
       "Id": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf",
       "PackagePath": "staticwebassets\\uploads\\77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf"
+    },
+    {
+      "Id": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf",
+      "PackagePath": "staticwebassets\\uploads\\896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf"
     },
     {
       "Id": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\b5d8b77d-ccff-4e92-8d5d-a793875cdf26_Badanie Lekarskie Anna Koczewska.pdf",
@@ -293,12 +301,20 @@
       "PackagePath": "staticwebassets\\uploads\\cf42450d-02d7-4786-86bc-30f484c9bac4_Badanie Mariusz Dobry.pdf"
     },
     {
+      "Id": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.pdf",
+      "PackagePath": "staticwebassets\\uploads\\d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.pdf"
+    },
+    {
       "Id": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\d63044aa-b626-4666-a0cf-aa47fd1007b9_Badanie Mariusz Dobry.pdf",
       "PackagePath": "staticwebassets\\uploads\\d63044aa-b626-4666-a0cf-aa47fd1007b9_Badanie Mariusz Dobry.pdf"
     },
     {
       "Id": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\d7e7fca5-3d7f-4bd6-8b40-b6f97339052d_Badanie Mariusz Dobry.pdf",
       "PackagePath": "staticwebassets\\uploads\\d7e7fca5-3d7f-4bd6-8b40-b6f97339052d_Badanie Mariusz Dobry.pdf"
+    },
+    {
+      "Id": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2.pdf",
+      "PackagePath": "staticwebassets\\uploads\\e584cb65-701e-47f6-ab21-de56413e454b_Badanie Lekarskie Koszyński 2.pdf"
     },
     {
       "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.SportClub.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
