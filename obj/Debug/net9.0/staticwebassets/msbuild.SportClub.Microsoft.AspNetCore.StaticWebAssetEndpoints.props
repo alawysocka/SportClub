@@ -768,6 +768,18 @@
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"iexe9drvsc"},{"Name":"integrity","Value":"sha256-ZvLnu\u002BcYMN/zl0Zf27jdHjIKMu8QPEd0/VAMNEja4rA="},{"Name":"label","Value":"_content/SportClub/SportClub.bundle.scp.css"}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1127"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022ZvLnu\u002BcYMN/zl0Zf27jdHjIKMu8QPEd0/VAMNEja4rA=\u0022"},{"Name":"Last-Modified","Value":"Wed, 11 Jun 2025 13:32:16 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/SportClub/uploads/16b0a336-6f4d-4751-a39e-68de44d3afde_Badanie Lekarskie Anna Koczewska.3z75z0ipu3.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\16b0a336-6f4d-4751-a39e-68de44d3afde_Badanie Lekarskie Anna Koczewska.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"3z75z0ipu3"},{"Name":"integrity","Value":"sha256-nxri2BBLl3UEMyZ3EK2zRFoGOMJ\u002BV95RWx0Mq25fgSc="},{"Name":"label","Value":"_content/SportClub/uploads/16b0a336-6f4d-4751-a39e-68de44d3afde_Badanie Lekarskie Anna Koczewska.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"18593"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022nxri2BBLl3UEMyZ3EK2zRFoGOMJ\u002BV95RWx0Mq25fgSc=\u0022"},{"Name":"Last-Modified","Value":"Thu, 20 Nov 2025 12:50:54 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/SportClub/uploads/16b0a336-6f4d-4751-a39e-68de44d3afde_Badanie Lekarskie Anna Koczewska.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\16b0a336-6f4d-4751-a39e-68de44d3afde_Badanie Lekarskie Anna Koczewska.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-nxri2BBLl3UEMyZ3EK2zRFoGOMJ\u002BV95RWx0Mq25fgSc="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"18593"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022nxri2BBLl3UEMyZ3EK2zRFoGOMJ\u002BV95RWx0Mq25fgSc=\u0022"},{"Name":"Last-Modified","Value":"Thu, 20 Nov 2025 12:50:54 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/SportClub/uploads/3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>

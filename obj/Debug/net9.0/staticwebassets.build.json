@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "1i/DUNRwoKYyGmpCl82pyTBXIo23PibJIBAJQcRPYNc=",
+  "Hash": "ovd+ZPFYJjb/ikVJLWhD7pjUn7lqRU6tjFcoZdEPyoE=",
   "Source": "SportClub",
   "BasePath": "_content/SportClub",
   "Mode": "Default",
@@ -5349,6 +5349,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\16b0a336-6f4d-4751-a39e-68de44d3afde_Badanie Lekarskie Anna Koczewska.pdf",
+      "SourceId": "SportClub",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\",
+      "BasePath": "_content/SportClub",
+      "RelativePath": "uploads/16b0a336-6f4d-4751-a39e-68de44d3afde_Badanie Lekarskie Anna Koczewska#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3z75z0ipu3",
+      "Integrity": "nxri2BBLl3UEMyZ3EK2zRFoGOMJ+V95RWx0Mq25fgSc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\16b0a336-6f4d-4751-a39e-68de44d3afde_Badanie Lekarskie Anna Koczewska.pdf"
     },
     {
       "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf",
@@ -33349,6 +33370,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-JKQHb946aMnlLCNS6NweQqCfgDdW2iDxqUtV6ofx8fQ="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/16b0a336-6f4d-4751-a39e-68de44d3afde_Badanie Lekarskie Anna Koczewska.3z75z0ipu3.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\16b0a336-6f4d-4751-a39e-68de44d3afde_Badanie Lekarskie Anna Koczewska.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18593"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nxri2BBLl3UEMyZ3EK2zRFoGOMJ+V95RWx0Mq25fgSc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 20 Nov 2025 12:50:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3z75z0ipu3"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/16b0a336-6f4d-4751-a39e-68de44d3afde_Badanie Lekarskie Anna Koczewska.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nxri2BBLl3UEMyZ3EK2zRFoGOMJ+V95RWx0Mq25fgSc="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/16b0a336-6f4d-4751-a39e-68de44d3afde_Badanie Lekarskie Anna Koczewska.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\16b0a336-6f4d-4751-a39e-68de44d3afde_Badanie Lekarskie Anna Koczewska.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18593"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nxri2BBLl3UEMyZ3EK2zRFoGOMJ+V95RWx0Mq25fgSc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 20 Nov 2025 12:50:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nxri2BBLl3UEMyZ3EK2zRFoGOMJ+V95RWx0Mq25fgSc="
         }
       ]
     },

@@ -1,5 +1,4 @@
-﻿@* Wymagany using do sprawdzenia ról, chociaż User jest dostępny globalnie *@
-@using Microsoft.AspNetCore.Identity
+﻿@using Microsoft.AspNetCore.Identity
 @using System.Security.Claims
 
 @{
@@ -13,78 +12,105 @@
 @if (User.Identity.IsAuthenticated)
 {
     <div class="row justify-content-center">
+        <div class="col-lg-10">
 
-        @* ======================================= *@
-        @* PANEL KOORDYNATORA (Rola: Manager) *@
-        @* ======================================= *@
-        @if (User.IsInRole("Manager"))
-        {
-            <div class="col-lg-8 col-md-10">
-                <div class="card shadow-sm border-primary">
-                    <div class="card-header bg-primary text-white">
-                        <h2 class="h4 mb-0">Pulpit Koordynatora</h2>
+            @if (User.IsInRole("Manager"))
+            {
+                <h2 class="text-center mb-4">Pulpit Koordynatora</h2>
+                <div class="row">
+
+                    @*Zgodność Finansowa *@
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow">
+                            <div class="card-body">
+                                <h5 class="card-title">Zaległe Składki</h5>
+                                <p class="card-text h1 text-info">@ViewBag.OwedAthletes / @ViewBag.TotalAthletes</p>
+                                <p class="card-text">Zawodników z zaległościami w bieżącym miesiącu.</p>
+                                <a asp-controller="Fees" asp-action="Index" class="text-info small">Przejdź do Składek &rarr;</a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="card-body">
-                        <p class="lead">Masz pełny dostęp do zarządzania bazą danych klubu. Sprawdź najważniejsze zadania:</p>
 
-                        <div class="list-group">
-                            <a asp-controller="Fees" asp-action="Index" class="list-group-item list-group-item-action">
-                                💰 Zarządzanie Składkami <small class="text-muted ms-3">Sprawdź statusy płatności.</small>
-                            </a>
-                            <a asp-controller="MedicalConsents" asp-action="Index" class="list-group-item list-group-item-action">
-                                🩺 Badania Lekarskie <small class="text-danger ms-3">Wymagane natychmiastowej weryfikacji.</small>
-                            </a>
-                            <a asp-controller="TrainingGroups" asp-action="Index" class="list-group-item list-group-item-action">
-                                👨‍🏫 Grupy i Trenerzy <small class="text-muted ms-3">Zarządzaj składami grup i przypisaniami trenerów.</small>
-                            </a>
+                    @*Zgodność Medyczna *@
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow">
+                            <div class="card-body">
+                                <h5 class="card-title">Badania Wygasające</h5>
+                                <p class="card-text h1 text-success">@ViewBag.ExpiringConsents</p>
+                                <p class="card-text">Wpisów badań z terminem ważności w ciągu 30 dni.</p>
+                                <a asp-controller="MedicalConsents" asp-action="Index" class="text-success small">Przejdź do Badań &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    @*Aktywność Treningowa *@
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow">
+                            <div class="card-body">
+                                <h5 class="card-title">Łączna Liczba Treningów</h5>
+                                <p class="card-text h1 text-primary">@ViewBag.TotalPractices</p>
+                                <p class="card-text">Przeprowadzono treningów w ostatnich 90 dniach.</p>
+                                <a asp-controller="TrainingGroups" asp-action="Index" class="text-primary small">Zarządzaj Grupami &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            }
+
+            @if (User.IsInRole("Coach"))
+            {
+                <h2 class="text-center mb-4">Pulpit Trenera</h2>
+                <div class="row">
+
+                    @*Liczba Zawodników *@
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow">
+                            <div class="card-body">
+                                <h5 class="card-title">Zawodnicy w Grupie</h5>
+                                <p class="card-text h1 text-primary">@ViewBag.GroupSize</p>
+                                <p class="card-text">Liczba zawodników w Twojej grupie treningowej.</p>
+                                <a asp-controller="CoachAthletes" asp-action="Index" class="text-primary small">Moi Zawodnicy &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    @*Aktywność Treningowa *@
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow">
+                            <div class="card-body">
+                                <h5 class="card-title">Przeprowadzone Treningi</h5>
+                                <p class="card-text h1 text-success">@ViewBag.CoachPracticesLastMonth</p>
+                                <p class="card-text">Treningów przeprowadzonych przez Ciebie w ostatnim miesiącu.</p>
+                                <a asp-controller="Practices" asp-action="Index" class="text-success small">Moje Treningi &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    @*Niezapłacone Składki *@
+                    <div class="col-md-4 mb-4">
+                        <div class="card shadow">
+                            <div class="card-body">
+                                <h5 class="card-title">Niezapłacone Składki</h5>
+                                <p class="card-text h1 text-info">@ViewBag.UnpaidFeesCount</p>
+                                <p class="card-text">Zaległości w opłatach w bieżącym miesiącu w Twojej grupie treningowej.</p>
+                                <a asp-controller="CoachFees" asp-action="FeesOverview" class="text-info small">Status Składek &rarr;</a>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
-        }
-
-        @* ======================================= *@
-        @* PANEL TRENERA (Rola: Coach) *@
-        @* ======================================= *@
-        @if (User.IsInRole("Coach"))
-        {
-            <div class="col-lg-8 col-md-10">
-                <div class="card shadow-sm border-success">
-                    <div class="card-header bg-success text-white">
-                        <h2 class="h4 mb-0">Pulpit Trenera</h2>
-                    </div>
-                    <div class="card-body">
-                        <p class="lead">Witaj! Poniżej znajdziesz szybkie linki do Twoich najważniejszych zadań i grup:</p>
-
-                        <div class="list-group">
-                            <a asp-controller="Practices" asp-action="Index" class="list-group-item list-group-item-action">
-                                📅 Moje Treningi <small class="text-muted ms-3">Przeglądaj i dodawaj nowe jednostki treningowe.</small>
-                            </a>
-                            <a asp-controller="Practices" asp-action="Create" class="list-group-item list-group-item-action">
-                                ✍️ Utwórz Nowy Trening <small class="text-muted ms-3">Rozpocznij nowy trening i sprawdź obecność.</small>
-                            </a>
-                            <a asp-controller="CoachAthletes" asp-action="Index" class="list-group-item list-group-item-action">
-                                🏃 Moi Zawodnicy <small class="text-muted ms-3">Wyświetl listę zawodników ze swojej grupy.</small>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        }
+            }
+        </div>
     </div>
 }
 else
 {
-    @* ======================================= *@
-    @* PANEL DLA GOŚCI *@
-    @* ======================================= *@
     <div class="text-center pt-4">
-        <h2 class="h5 text-muted">Zacznij zarządzać klubem już dziś.</h2>
-        <p class="lead">System SportClub służy do efektywnego zarządzania danymi zawodników, ich obecnościami, składkami członkowskimi i badaniami lekarskimi.</p>
+        <p class="h5 text-muted">Zaloguj się, aby uzyskać dostęp do panelu zarządzania.</p>
 
         <div class="mt-4">
             <a asp-controller="Account" asp-action="Login" class="btn btn-primary btn-lg me-3">Zaloguj się</a>
-            <a asp-controller="Account" asp-action="Register" class="btn btn-outline-secondary btn-lg">Zarejestruj się</a>
+            <a asp-controller="Account" asp-action="Register" class="btn btn-secondary btn-lg">Zarejestruj się</a>
         </div>
     </div>
 }

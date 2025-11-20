@@ -123,6 +123,7 @@ wwwroot\lib\jquery-validation\LICENSE.md
 wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
 wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
 wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\uploads\16b0a336-6f4d-4751-a39e-68de44d3afde_Badanie Lekarskie Anna Koczewska.pdf
 wwwroot\uploads\3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf
 wwwroot\uploads\55c6fbbe-6090-4e20-9fc8-0bc0cb38db52_Badanie Mariusz Dobry.pdf
 wwwroot\uploads\64d2a666-da47-4d0c-bf48-b41f0dc4fe40_Badanie Lekarskie Koszyński.pdf

@@ -1,0 +1,75 @@
+﻿@model SportClub.Models.ViewModels.CoachFeesViewModel
+
+@{
+    ViewData["Title"] = "Składki";
+}
+
+<h1> Składki</h1>
+<hr />
+
+@* Formularz Filtrowania Zakresu Dat *@
+<form asp-action="FeesOverview" method="get" class="mb-4">
+    <div class="row align-items-end">
+        <div class="col-md-3 mb-2">
+            <label for="startDate">Od miesiąca:</label>
+            @* Używamy type="month" dla łatwej obsługi zakresu *@
+            <input type="month" name="startDate" class="form-control"
+                   value="@Model.StartDate.ToString("yyyy-MM")" />
+        </div>
+        <div class="col-md-3 mb-2">
+            <label for="endDate">Do miesiąca:</label>
+            <input type="month" name="endDate" class="form-control"
+                   value="@Model.EndDate.ToString("yyyy-MM")" />
+        </div>
+        <div class="col-md-3 mb-2">
+            <button type="submit" class="btn btn-primary">Filtruj</button>
+        </div>
+    </div>
+</form>
+
+@* Główna Tabela Pivotująca *@
+<div class="table-responsive">
+    <table class="table table-bordered table-sm table-striped">
+        <thead>
+            <tr>
+                <th style="min-width: 200px;">Zawodnik</th>
+                @* NAGŁÓWKI MIESIĘCY *@
+                @foreach (var month in Model.DateRange)
+                {
+                    <th class="text-center">@month.ToString("MMM yyyy")</th>
+                }
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var row in Model.AthleteData)
+            {
+                <tr>
+                    <td>@row.AthleteFullName</td>
+                    @* STATUSY PŁATNOŚCI *@
+                    @foreach (var month in Model.DateRange)
+                    {
+                        @* Pobieramy status dla danego miesiąca z Dictionary *@
+                        @if (row.FeeStatuses.TryGetValue(month, out bool isPaid))
+                        {
+                            <td class="text-center">
+                                @if (isPaid)
+                                {
+                                    <span class="text-success" title="Opłacona">✅</span>
+                                }
+                                else
+                                {
+                                    <span class="text-danger" title="Nieopłacona">❌</span>
+                                }
+                            </td>
+                        }
+                        else
+                        {
+                            @* Występuje tylko jeśli jest błąd logiczny, ale dla bezpieczeństwa *@
+                            <td class="text-center text-muted">—</td>
+                        }
+                    }
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
