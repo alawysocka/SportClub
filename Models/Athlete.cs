@@ -18,7 +18,7 @@ namespace SportClub.Models
         [Display(Name = "Nazwisko")]
         [Required]
         [StringLength(50, MinimumLength = 2)]
-        [RegularExpression(@"^[A-ZĄĆĘŁŃÓŚŹŻ][a-zA-Ząćęłńóśźż\s-]*$", ErrorMessage = "Imię musi zaczynać się wielką literą i może zawierać tylko litery, spacje i myślniki.")]
+        [RegularExpression(@"^[A-ZĄĆĘŁŃÓŚŹŻ][a-zA-Ząćęłńóśźż\s-]*$", ErrorMessage = "Nazwisko musi zaczynać się wielką literą i może zawierać tylko litery, spacje i myślniki.")]
         public string LastName { get; set; }
 
         [Display(Name = "Data urodzenia")]

@@ -130,21 +130,12 @@ namespace SportClub.Controllers
             catch (DbUpdateException /* ex */)
             {
                 Console.WriteLine("ModelState exeption");
-                //Log the error (uncomment ex variable name and write a log.
                 ModelState.AddModelError("", "Unable to save changes. " +
                     "Try again, and if the problem persists " +
                     "see your system administrator.");
 
             }
 
-            // to bylo do debugowania
-            foreach (var modelState in ModelState)
-            {
-                foreach (var error in modelState.Value.Errors)
-                {
-                    Console.WriteLine($"ModelState error in field '{modelState.Key}': {error.ErrorMessage}");
-                }
-            }
             ViewData["TrainingGroupID"] = new SelectList(_context.TrainingGroups, "ID", "Name", athlete.TrainingGroupID);
             return View(athlete);
         }

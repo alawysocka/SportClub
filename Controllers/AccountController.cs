@@ -38,7 +38,7 @@ namespace SportClub.Controllers
                 if (coach == null)
                 {
                     ModelState.AddModelError(string.Empty, "Rejestracja nie jest możliwa. Profil trenera o podanym adresie e-mail nie istnieje w systemie. Skontaktuj się z koordynatorem.");
-                    return View(registermodel); // Wróć do widoku z błędem
+                    return View(registermodel); 
                 }
 
                 // Jeśli profil istnieje, ale jest już połączony z innym kontem użytkownika, zablokuj.
@@ -93,12 +93,11 @@ namespace SportClub.Controllers
         {
             if (ModelState.IsValid)
             {
-                // Próba zalogowania użytkownika
                 var result = await _signInManager.PasswordSignInAsync(
                     loginmodel.Email,
                     loginmodel.Password,
-                    isPersistent: false, // false = nie zapamiętuj na dłużej
-                    lockoutOnFailure: false // false = nie blokuj po błędnych próbach
+                    isPersistent: false, 
+                    lockoutOnFailure: false 
                 );
 
                 if (result.Succeeded)
@@ -117,19 +116,6 @@ namespace SportClub.Controllers
         {
             await _signInManager.SignOutAsync();
             return RedirectToAction("Index", "Home");
-        }
-
-
-        [Authorize(Roles = "Coach")]
-        public string CheckLoginCoach()
-        {
-            return "Zostałeś zalogowany jako trener.";
-        }
-
-        [Authorize(Roles = "Manager")]
-        public string CheckLoginManager()
-        {
-            return "Zostałeś zalogowany jako koordynator.";
         }
 
     }

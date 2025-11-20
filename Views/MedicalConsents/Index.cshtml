@@ -5,19 +5,20 @@
 }
 
 <h1>Badania Lekarskie</h1>
+<p>
+    <a asp-action="Create">Dodaj nowe badanie</a>
+</p>
 
 <form asp-action="Index" method="get" class="mb-3">
     <div class="form-actions no-color">
         Wyszukaj po imieniu lub nazwisku zawodnika:
         <input type="text" name="searchString" value="@ViewData["CurrentFilter"]" />
-        <input type="submit" value="Wyszukaj" class="btn btn-secondary btn-sm" /> |
+        <input type="submit" value="Wyszukaj"/> |
         <a asp-action="Index">Wyczyść</a>
     </div>
 </form>
 
-<p>
-    <a asp-action="Create" class="btn btn-primary">Dodaj nowe badanie</a>
-</p>
+
 <table class="table">
     <thead>
         <tr>
@@ -52,7 +53,7 @@
                 <td>
                     @if (!string.IsNullOrEmpty(item.ScanFilePath))
                     {
-                        <a href="@item.ScanFilePath" target="_blank" class="btn btn-info btn-sm">
+                        <a href="@item.ScanFilePath" target="_blank">
                             Otwórz PDF
                         </a>
                     }
