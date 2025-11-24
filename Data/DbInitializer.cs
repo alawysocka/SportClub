@@ -25,21 +25,6 @@ namespace SportClub.Data
                 }
             }
 
-            // dodanie domyślnego managera
-            var userManager = serviceProvider.GetRequiredService<UserManager<User>>();
-            string managerEmail = "admin@sportclub.com";
-            string managerPassword = "Test123!";
-
-            var existingUser = await userManager.FindByEmailAsync(managerEmail);
-            if (existingUser == null)
-            {
-                var newUser = new User { UserName = managerEmail, Email = managerEmail, EmailConfirmed = true };
-                var result = await userManager.CreateAsync(newUser, managerPassword);
-                if (result.Succeeded)
-                {
-                    await userManager.AddToRoleAsync(newUser, "Manager");
-                }
-            }
 
             using (var context = new SportClubContext(
             serviceProvider.GetRequiredService<

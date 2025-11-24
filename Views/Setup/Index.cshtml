@@ -1,0 +1,49 @@
+﻿@model SportClub.Models.ViewModels.SetupViewModel
+
+@{
+    ViewData["Title"] = "Inicjalizacja Systemu";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header bg-primary text-white">
+                <h1 class="h4 mb-0">Pierwsze Uruchomienie: Utwórz Konto Koordynatora</h1>
+            </div>
+            <div class="card-body">
+                <p class="card-text text-danger">UWAGA: Jest to jednorazowy proces. Utworzone konto będzie miało pełne uprawnienia administratora i koordynatora.</p>
+                <hr />
+
+                <form asp-action="Index" method="post">
+                    <div asp-validation-summary="All" class="text-danger"></div>
+
+                    <div class="form-group mb-3">
+                        <label asp-for="Email"></label>
+                        <input asp-for="Email" class="form-control" />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label asp-for="Password"></label>
+                        <input asp-for="Password" class="form-control" />
+                        <span asp-validation-for="Password" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-group mb-4">
+                        <label asp-for="ConfirmPassword"></label>
+                        <input asp-for="ConfirmPassword" class="form-control" />
+                        <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-success btn-lg w-100">Zainicjalizuj System</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
