@@ -58,12 +58,14 @@
             <td>
                 @Html.DisplayFor(modelItem => item.Email)
             </td>
-            <td>
-                @foreach (var group in item.TrainingGroups)
-                {
-                   @group.Name
-                }
-            </td>
+                <td>
+                    @foreach (var group in item.TrainingGroups)
+                    {
+                        <span>@group.Name</span>
+
+                        @(group != item.TrainingGroups.Last() ? ", " : "")
+                    }
+                </td>
             <td>
                 <a asp-action="Edit" asp-route-id="@item.ID">Edytuj</a> |
                 <a asp-action="Details" asp-route-id="@item.ID">Szczegóły</a> |

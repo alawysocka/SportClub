@@ -150,23 +150,23 @@ namespace SportClub.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> DeleteConfirmed(int id)
         {
-            // Sprawdzamy, czy w tej grupie wciąż są jacyś AKTYWNI zawodnicy
+            
             bool hasActiveAthletes = await _context.Athletes.AnyAsync(a => a.TrainingGroupID == id);
 
             if (hasActiveAthletes)
             {
-                // 2. Jeśli tak - blokujemy operację i pokazujemy błąd
+                
                 ModelState.AddModelError(string.Empty, "Nie można zarchiwizować grupy, która wciąż ma przypisanych aktywnych zawodników. Przenieś zawodników do innych grup przed próbą usunięcia.");
 
-                // Musimy ponownie załadować dane dla widoku
+                
                 var groupForErrorView = await _context.TrainingGroups.Include(t => t.Coach).FirstOrDefaultAsync(m => m.ID == id);
 
-                // Zmień tekst przycisku "Delete", aby pasował do logiki archiwizacji
+                
                 ViewData["ActionName"] = "Archiwizuj";
-                return View(groupForErrorView); // Wróć do strony potwierdzenia z błędem
+                return View(groupForErrorView); 
             }
 
-            // Jeśli nie ma aktywnych zawodników - kontynuuj z "miękkim usunięciem"
+            
             var trainingGroup = await _context.TrainingGroups.FindAsync(id);
             if (trainingGroup != null)
             { 

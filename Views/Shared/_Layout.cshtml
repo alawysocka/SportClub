@@ -24,16 +24,16 @@
                 </button>
                 <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
 
-                    @* GŁÓWNE MENU NAWIGACYJNE ZALEŻNE OD ROLI *@
+                    
                     <ul class="navbar-nav flex-grow-1">
                         <li class="nav-item">
                             <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Strona główna</a>
                         </li>
 
-                        @* Sprawdzamy, czy użytkownik jest zalogowany *@
+                        
                         @if (SignInManager.IsSignedIn(User))
                         {
-                            @* Jeśli tak, sprawdzamy czy ma rolę "Manager" (Koordynator) *@
+                            
                             @if (User.IsInRole("Manager"))
                             {
                                 <li class="nav-item">
@@ -53,7 +53,7 @@
                                 </li>
                             }
 
-                            @* Jeśli ma rolę "Coach" (Trener) *@
+                            
                             @if (User.IsInRole("Coach"))
                             {
                                 <li class="nav-item">
@@ -69,7 +69,7 @@
                         }
                     </ul>
 
-                    @* MENU LOGOWANIA  *@
+                    
                     <ul class="navbar-nav">
                         @if (SignInManager.IsSignedIn(User))
                         {

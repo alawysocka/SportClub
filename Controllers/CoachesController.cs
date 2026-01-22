@@ -175,8 +175,6 @@ namespace SportClub.Controllers
         public async Task<IActionResult> DeleteConfirmed(int id)
         {
             var coach = await _context.Coaches.FindAsync(id);
-
-            // Dodatkowe zabezpieczenie: nie pozwól na usunięcie trenera, jeśli ma aktywne grupy
             bool hasActiveGroups = await _context.TrainingGroups.AnyAsync(g => g.CoachID == id && g.IsActive);
             if (hasActiveGroups)
             {

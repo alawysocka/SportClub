@@ -16,17 +16,17 @@
 
             @if (User.IsInRole("Manager"))
             {
-                <h2 class="text-center mb-4">Pulpit Koordynatora</h2>
+                <h2 class="text-center mb-4">Pulpit koordynatora</h2>
                 <div class="row">
 
                     @*Zgodność Finansowa *@
                     <div class="col-md-4 mb-4">
                         <div class="card shadow">
                             <div class="card-body">
-                                <h5 class="card-title">Zaległe Składki</h5>
+                                <h5 class="card-title">Zaległe składki</h5>
                                 <p class="card-text h1 text-info">@ViewBag.OwedAthletes / @ViewBag.TotalAthletes</p>
                                 <p class="card-text">Zawodników z zaległościami w bieżącym miesiącu.</p>
-                                <a asp-controller="Fees" asp-action="Index" class="text-info small">Przejdź do Składek &rarr;</a>
+                                <a asp-controller="Fees" asp-action="Index" class="text-info small">Przejdź do składek &rarr;</a>
                             </div>
                         </div>
                     </div>
@@ -35,10 +35,10 @@
                     <div class="col-md-4 mb-4">
                         <div class="card shadow">
                             <div class="card-body">
-                                <h5 class="card-title">Badania Wygasające</h5>
+                                <h5 class="card-title">Badania wygasające</h5>
                                 <p class="card-text h1 text-success">@ViewBag.ExpiringConsents</p>
                                 <p class="card-text">Wpisów badań z terminem ważności w ciągu 30 dni.</p>
-                                <a asp-controller="MedicalConsents" asp-action="Index" class="text-success small">Przejdź do Badań &rarr;</a>
+                                <a asp-controller="MedicalConsents" asp-action="Index" class="text-success small">Przejdź do badań &rarr;</a>
                             </div>
                         </div>
                     </div>
@@ -47,10 +47,10 @@
                     <div class="col-md-4 mb-4">
                         <div class="card shadow">
                             <div class="card-body">
-                                <h5 class="card-title">Łączna Liczba Treningów</h5>
+                                <h5 class="card-title">Łączna liczba treningów</h5>
                                 <p class="card-text h1 text-primary">@ViewBag.TotalPractices</p>
                                 <p class="card-text">Przeprowadzono treningów w ostatnich 90 dniach.</p>
-                                <a asp-controller="TrainingGroups" asp-action="Index" class="text-primary small">Zarządzaj Grupami &rarr;</a>
+                                <a asp-controller="TrainingGroups" asp-action="Index" class="text-primary small">Zarządzaj grupami &rarr;</a>
                             </div>
                         </div>
                     </div>
@@ -60,17 +60,17 @@
 
             @if (User.IsInRole("Coach"))
             {
-                <h2 class="text-center mb-4">Pulpit Trenera</h2>
+                <h2 class="text-center mb-4">Pulpit trenera</h2>
                 <div class="row">
 
                     @*Liczba Zawodników *@
                     <div class="col-md-4 mb-4">
                         <div class="card shadow">
                             <div class="card-body">
-                                <h5 class="card-title">Zawodnicy w Grupie</h5>
+                                <h5 class="card-title">Zawodnicy w grupie</h5>
                                 <p class="card-text h1 text-primary">@ViewBag.GroupSize</p>
                                 <p class="card-text">Liczba zawodników w Twojej grupie treningowej.</p>
-                                <a asp-controller="CoachAthletes" asp-action="Index" class="text-primary small">Moi Zawodnicy &rarr;</a>
+                                <a asp-controller="CoachAthletes" asp-action="Index" class="text-primary small">Moi zawodnicy &rarr;</a>
                             </div>
                         </div>
                     </div>
@@ -79,10 +79,10 @@
                     <div class="col-md-4 mb-4">
                         <div class="card shadow">
                             <div class="card-body">
-                                <h5 class="card-title">Przeprowadzone Treningi</h5>
+                                <h5 class="card-title">Przeprowadzone treningi</h5>
                                 <p class="card-text h1 text-success">@ViewBag.CoachPracticesLastMonth</p>
                                 <p class="card-text">Treningów przeprowadzonych przez Ciebie w ostatnim miesiącu.</p>
-                                <a asp-controller="Practices" asp-action="Index" class="text-success small">Moje Treningi &rarr;</a>
+                                <a asp-controller="Practices" asp-action="Index" class="text-success small">Moje treningi &rarr;</a>
                             </div>
                         </div>
                     </div>
@@ -91,10 +91,10 @@
                     <div class="col-md-4 mb-4">
                         <div class="card shadow">
                             <div class="card-body">
-                                <h5 class="card-title">Niezapłacone Składki</h5>
+                                <h5 class="card-title">Niezapłacone składki</h5>
                                 <p class="card-text h1 text-info">@ViewBag.UnpaidFeesCount</p>
                                 <p class="card-text">Zaległości w opłatach w bieżącym miesiącu w Twojej grupie treningowej.</p>
-                                <a asp-controller="CoachFees" asp-action="FeesOverview" class="text-info small">Status Składek &rarr;</a>
+                                <a asp-controller="CoachFees" asp-action="FeesOverview" class="text-info small">Status składek &rarr;</a>
                             </div>
                         </div>
                     </div>

@@ -27472,6 +27472,88 @@
       ]
     },
     {
+      "Route": "uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.mrt5q7zmze.pdf",
+      "AssetFile": "uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14182"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Dec 2025 22:52:52 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "mrt5q7zmze"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf",
+      "AssetFile": "uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14182"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Dec 2025 22:52:52 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w="
+        }
+      ]
+    },
+    {
       "Route": "uploads/3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf",
       "AssetFile": "uploads/3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf",
       "Selectors": [],
@@ -27632,6 +27714,88 @@
         {
           "Name": "label",
           "Value": "uploads/55c6fbbe-6090-4e20-9fc8-0bc0cb38db52_Badanie Mariusz Dobry.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/59183486-9db6-4feb-868d-299018bc345d_rekomendacje.1s1hr7wjsy.pdf",
+      "AssetFile": "uploads/59183486-9db6-4feb-868d-299018bc345d_rekomendacje.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "102597"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"v6WgADymkOGYqTCb9+Quk3pKQ0KU5UBKs+SYDP48HnA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Dec 2025 22:54:49 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1s1hr7wjsy"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-v6WgADymkOGYqTCb9+Quk3pKQ0KU5UBKs+SYDP48HnA="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/59183486-9db6-4feb-868d-299018bc345d_rekomendacje.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/59183486-9db6-4feb-868d-299018bc345d_rekomendacje.pdf",
+      "AssetFile": "uploads/59183486-9db6-4feb-868d-299018bc345d_rekomendacje.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "102597"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"v6WgADymkOGYqTCb9+Quk3pKQ0KU5UBKs+SYDP48HnA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Dec 2025 22:54:49 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-v6WgADymkOGYqTCb9+Quk3pKQ0KU5UBKs+SYDP48HnA="
         }
       ]
     },
@@ -28128,45 +28292,8 @@
       ]
     },
     {
-      "Route": "uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf",
-      "AssetFile": "uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "17285"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/pdf"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Sat, 15 Nov 2025 14:17:09 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
-        }
-      ]
-    },
-    {
-      "Route": "uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.yf3pe8h7zp.pdf",
-      "AssetFile": "uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf",
+      "Route": "uploads/97b7c49d-983f-4019-ad01-fe09084bc8ab_trener_useCase.lglrguw0po.pdf",
+      "AssetFile": "uploads/97b7c49d-983f-4019-ad01-fe09084bc8ab_trener_useCase.pdf",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -28179,7 +28306,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "17285"
+          "Value": "11180"
         },
         {
           "Name": "Content-Type",
@@ -28187,25 +28314,144 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+          "Value": "\"mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Sat, 15 Nov 2025 14:17:09 GMT"
+          "Value": "Mon, 22 Dec 2025 22:52:26 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "yf3pe8h7zp"
+          "Value": "lglrguw0po"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+          "Value": "sha256-mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro="
         },
         {
           "Name": "label",
-          "Value": "uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf"
+          "Value": "uploads/97b7c49d-983f-4019-ad01-fe09084bc8ab_trener_useCase.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/97b7c49d-983f-4019-ad01-fe09084bc8ab_trener_useCase.pdf",
+      "AssetFile": "uploads/97b7c49d-983f-4019-ad01-fe09084bc8ab_trener_useCase.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11180"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Dec 2025 22:52:26 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/b27af751-f668-4a40-aef5-e9a46977eedd_trener_useCase.lglrguw0po.pdf",
+      "AssetFile": "uploads/b27af751-f668-4a40-aef5-e9a46977eedd_trener_useCase.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11180"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Dec 2025 22:53:25 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lglrguw0po"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/b27af751-f668-4a40-aef5-e9a46977eedd_trener_useCase.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/b27af751-f668-4a40-aef5-e9a46977eedd_trener_useCase.pdf",
+      "AssetFile": "uploads/b27af751-f668-4a40-aef5-e9a46977eedd_trener_useCase.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11180"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Dec 2025 22:53:25 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro="
         }
       ]
     },

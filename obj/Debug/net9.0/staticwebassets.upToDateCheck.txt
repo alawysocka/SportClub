@@ -124,15 +124,18 @@ wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
 wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
 wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
 wwwroot\uploads\16b0a336-6f4d-4751-a39e-68de44d3afde_Badanie Lekarskie Anna Koczewska.pdf
+wwwroot\uploads\2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf
 wwwroot\uploads\3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf
 wwwroot\uploads\55c6fbbe-6090-4e20-9fc8-0bc0cb38db52_Badanie Mariusz Dobry.pdf
+wwwroot\uploads\59183486-9db6-4feb-868d-299018bc345d_rekomendacje.pdf
 wwwroot\uploads\64d2a666-da47-4d0c-bf48-b41f0dc4fe40_Badanie Lekarskie Koszyński.pdf
 wwwroot\uploads\67097210-6e66-4652-8c85-7bbd52fdf0d6_Badanie Mariusz Dobry.pdf
 wwwroot\uploads\68446fab-45c9-415e-8e9f-68156198cf2f_Badanie Mariusz Dobry.pdf
 wwwroot\uploads\7361832e-cae4-4371-b5c1-1c934df2e179_Badanie Lekarskie Koszyński 2.pdf
 wwwroot\uploads\75770219-90bb-4721-8583-ca03aa4c4719_Badanie Lekarskie Koszyński.pdf
 wwwroot\uploads\77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf
-wwwroot\uploads\896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf
+wwwroot\uploads\97b7c49d-983f-4019-ad01-fe09084bc8ab_trener_useCase.pdf
+wwwroot\uploads\b27af751-f668-4a40-aef5-e9a46977eedd_trener_useCase.pdf
 wwwroot\uploads\b5d8b77d-ccff-4e92-8d5d-a793875cdf26_Badanie Lekarskie Anna Koczewska.pdf
 wwwroot\uploads\cf42450d-02d7-4786-86bc-30f484c9bac4_Badanie Mariusz Dobry.pdf
 wwwroot\uploads\d5f1c662-c3bf-4f32-ade0-c1e023efd86e_Badanie Lekarskie Anna Koczewska.pdf

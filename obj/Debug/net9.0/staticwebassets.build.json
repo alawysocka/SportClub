@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "ovd+ZPFYJjb/ikVJLWhD7pjUn7lqRU6tjFcoZdEPyoE=",
+  "Hash": "keh2elK+0yPE936ZTKe3I+UcpxZzy1fDUPcAvLe7Lqk=",
   "Source": "SportClub",
   "BasePath": "_content/SportClub",
   "Mode": "Default",
@@ -5372,6 +5372,27 @@
       "OriginalItemSpec": "wwwroot\\uploads\\16b0a336-6f4d-4751-a39e-68de44d3afde_Badanie Lekarskie Anna Koczewska.pdf"
     },
     {
+      "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf",
+      "SourceId": "SportClub",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\",
+      "BasePath": "_content/SportClub",
+      "RelativePath": "uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "mrt5q7zmze",
+      "Integrity": "DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf"
+    },
+    {
       "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf",
       "SourceId": "SportClub",
       "SourceType": "Discovered",
@@ -5412,6 +5433,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\uploads\\55c6fbbe-6090-4e20-9fc8-0bc0cb38db52_Badanie Mariusz Dobry.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\59183486-9db6-4feb-868d-299018bc345d_rekomendacje.pdf",
+      "SourceId": "SportClub",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\",
+      "BasePath": "_content/SportClub",
+      "RelativePath": "uploads/59183486-9db6-4feb-868d-299018bc345d_rekomendacje#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "1s1hr7wjsy",
+      "Integrity": "v6WgADymkOGYqTCb9+Quk3pKQ0KU5UBKs+SYDP48HnA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\59183486-9db6-4feb-868d-299018bc345d_rekomendacje.pdf"
     },
     {
       "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\64d2a666-da47-4d0c-bf48-b41f0dc4fe40_Badanie Lekarskie Koszyński.pdf",
@@ -5540,12 +5582,12 @@
       "OriginalItemSpec": "wwwroot\\uploads\\77fdbb79-666b-413c-bad9-3f3fddf1870f_Badanie Mariusz Dobry.pdf"
     },
     {
-      "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf",
+      "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\97b7c49d-983f-4019-ad01-fe09084bc8ab_trener_useCase.pdf",
       "SourceId": "SportClub",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\",
       "BasePath": "_content/SportClub",
-      "RelativePath": "uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry#[.{fingerprint}]?.pdf",
+      "RelativePath": "uploads/97b7c49d-983f-4019-ad01-fe09084bc8ab_trener_useCase#[.{fingerprint}]?.pdf",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -5554,11 +5596,32 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "yf3pe8h7zp",
-      "Integrity": "UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=",
+      "Fingerprint": "lglrguw0po",
+      "Integrity": "mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf"
+      "OriginalItemSpec": "wwwroot\\uploads\\97b7c49d-983f-4019-ad01-fe09084bc8ab_trener_useCase.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\b27af751-f668-4a40-aef5-e9a46977eedd_trener_useCase.pdf",
+      "SourceId": "SportClub",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\",
+      "BasePath": "_content/SportClub",
+      "RelativePath": "uploads/b27af751-f668-4a40-aef5-e9a46977eedd_trener_useCase#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "lglrguw0po",
+      "Integrity": "mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\b27af751-f668-4a40-aef5-e9a46977eedd_trener_useCase.pdf"
     },
     {
       "Identity": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\b5d8b77d-ccff-4e92-8d5d-a793875cdf26_Badanie Lekarskie Anna Koczewska.pdf",
@@ -33456,6 +33519,88 @@
       ]
     },
     {
+      "Route": "uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.mrt5q7zmze.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14182"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Dec 2025 22:52:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "mrt5q7zmze"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14182"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Dec 2025 22:52:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w="
+        }
+      ]
+    },
+    {
       "Route": "uploads/3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf",
       "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf",
       "Selectors": [],
@@ -33616,6 +33761,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/59183486-9db6-4feb-868d-299018bc345d_rekomendacje.1s1hr7wjsy.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\59183486-9db6-4feb-868d-299018bc345d_rekomendacje.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "102597"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"v6WgADymkOGYqTCb9+Quk3pKQ0KU5UBKs+SYDP48HnA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Dec 2025 22:54:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1s1hr7wjsy"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/59183486-9db6-4feb-868d-299018bc345d_rekomendacje.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-v6WgADymkOGYqTCb9+Quk3pKQ0KU5UBKs+SYDP48HnA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/59183486-9db6-4feb-868d-299018bc345d_rekomendacje.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\59183486-9db6-4feb-868d-299018bc345d_rekomendacje.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "102597"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"v6WgADymkOGYqTCb9+Quk3pKQ0KU5UBKs+SYDP48HnA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Dec 2025 22:54:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-v6WgADymkOGYqTCb9+Quk3pKQ0KU5UBKs+SYDP48HnA="
         }
       ]
     },
@@ -34112,8 +34339,8 @@
       ]
     },
     {
-      "Route": "uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf",
-      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf",
+      "Route": "uploads/97b7c49d-983f-4019-ad01-fe09084bc8ab_trener_useCase.lglrguw0po.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\97b7c49d-983f-4019-ad01-fe09084bc8ab_trener_useCase.pdf",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -34122,7 +34349,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "17285"
+          "Value": "11180"
         },
         {
           "Name": "Content-Type",
@@ -34130,48 +34357,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
+          "Value": "\"mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Sat, 15 Nov 2025 14:17:09 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
-        }
-      ]
-    },
-    {
-      "Route": "uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.yf3pe8h7zp.pdf",
-      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "17285"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/pdf"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Sat, 15 Nov 2025 14:17:09 GMT"
+          "Value": "Mon, 22 Dec 2025 22:52:26 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -34181,15 +34371,134 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "yf3pe8h7zp"
+          "Value": "lglrguw0po"
         },
         {
           "Name": "label",
-          "Value": "uploads/896f34df-0545-4b2c-9626-eb7b432b8453_Badanie Mariusz Dobry.pdf"
+          "Value": "uploads/97b7c49d-983f-4019-ad01-fe09084bc8ab_trener_useCase.pdf"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-UmSH2zilNIvM0UqO3U+slEgIC2jD4xhYOFtiNISRyro="
+          "Value": "sha256-mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/97b7c49d-983f-4019-ad01-fe09084bc8ab_trener_useCase.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\97b7c49d-983f-4019-ad01-fe09084bc8ab_trener_useCase.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11180"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Dec 2025 22:52:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/b27af751-f668-4a40-aef5-e9a46977eedd_trener_useCase.lglrguw0po.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\b27af751-f668-4a40-aef5-e9a46977eedd_trener_useCase.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11180"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Dec 2025 22:53:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lglrguw0po"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/b27af751-f668-4a40-aef5-e9a46977eedd_trener_useCase.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/b27af751-f668-4a40-aef5-e9a46977eedd_trener_useCase.pdf",
+      "AssetFile": "C:\\Users\\alawy\\Documents\\Inzynierka\\SportClub\\SportClub\\wwwroot\\uploads\\b27af751-f668-4a40-aef5-e9a46977eedd_trener_useCase.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11180"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 22 Dec 2025 22:53:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mxI4ddQ1Ow3y7vVVP+WqwhJ5SZzx4+TvTxSvcRFI8ro="
         }
       ]
     },

@@ -52,7 +52,7 @@ namespace SportClub.Controllers
             return (calculatedStart, calculatedEnd);
         }
 
-        // GET: CoachFees/FeesOverview (Przeniesiona akcja)
+        // GET: CoachFees/FeesOverview
         public async Task<IActionResult> FeesOverview(DateTime? startDate, DateTime? endDate)
         {
             var coachId = await GetCurrentCoachIdAsync();

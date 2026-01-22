@@ -46,8 +46,6 @@ namespace SportClub.Controllers
             return View();
         }
 
-        // PRYWATNE METODY OBLICZAJ¥CE STATYSTYKI TRENERA
-
         private async Task LoadCoachDashboardData()
         {
             var coachId = await GetCurrentCoachIdAsync();
@@ -81,8 +79,6 @@ namespace SportClub.Controllers
             ViewBag.UnpaidFeesCount = unpaidFeesCount; 
                                                        
         }
-
-        // PRYWATNE METODY OBLICZAJ¥CE STATYSTYKI KOORDYNATORA
 
         private async Task LoadManagerDashboardData()
         {

@@ -69,12 +69,10 @@ namespace SportClub.Controllers
             {
                 if (consentFile.ContentType != "application/pdf")
                 {
-                    // Jeśli zły format, od razu dodaj błąd i zablokuj zapis
                     ModelState.AddModelError("ScanFilePath", "Dozwolone są tylko pliki w formacie PDF.");
                 }
                 else
                 {
-                    // Plik jest OK, więc go zapiszmy i dodajmy ścieżkę do modelu
                     string uniqueFileName = Guid.NewGuid().ToString() + "_" + Path.GetFileName(consentFile.FileName);
                     string uploadsFolder = Path.Combine(_webHostEnvironment.WebRootPath, "uploads");
                     string filePath = Path.Combine(uploadsFolder, uniqueFileName);
@@ -87,8 +85,6 @@ namespace SportClub.Controllers
                 }
             }
 
-
-            // 2. Dopiero teraz sprawdzamy, czy cały model (w tym pola daty, ID ORAZ ewentualne błędy pliku) jest poprawny
             if (ModelState.IsValid)
             {
                 _context.Add(medicalConsent);
@@ -96,7 +92,6 @@ namespace SportClub.Controllers
                 return RedirectToAction(nameof(Index));
             }
 
-            // 3. Jeśli model jest niepoprawny (np. błąd PDF lub brak daty), wróć do formularza
             ViewData["AthleteID"] = new SelectList(_context.Athletes, "ID", "FullName", medicalConsent.AthleteID);
             return View(medicalConsent);
         }
@@ -130,7 +125,7 @@ namespace SportClub.Controllers
 
             if (ModelState.IsValid)
             {
-                // Sprawdzamy, czy użytkownik wgrał nowy plik
+               
                 if (consentFile != null && consentFile.Length > 0)
                 {
                     if (consentFile.ContentType != "application/pdf")
@@ -139,7 +134,7 @@ namespace SportClub.Controllers
                     }
                     else
                     {
-                        // 1. Usuń stary plik (jeśli istnieje)
+                        
                         if (!string.IsNullOrEmpty(medicalConsent.ScanFilePath))
                         {
                             string oldFilePath = Path.Combine(_webHostEnvironment.WebRootPath, medicalConsent.ScanFilePath.TrimStart('/'));
@@ -149,7 +144,6 @@ namespace SportClub.Controllers
                             }
                         }
 
-                        // 2. Zapisz nowy plik (ta sama logika co w Create)
                         string uniqueFileName = Guid.NewGuid().ToString() + "_" + Path.GetFileName(consentFile.FileName);
                         string uploadsFolder = Path.Combine(_webHostEnvironment.WebRootPath, "uploads");
                         string newFilePath = Path.Combine(uploadsFolder, uniqueFileName);
@@ -159,12 +153,10 @@ namespace SportClub.Controllers
                             await consentFile.CopyToAsync(fileStream);
                         }
 
-                        // 3. Zaktualizuj ścieżkę w modelu
                         medicalConsent.ScanFilePath = "/uploads/" + uniqueFileName;
                     }
                 }
 
-                // Jeśli plik jest OK (lub go nie zmieniono), a reszta modelu jest poprawna
                 if (ModelState.IsValid)
                 {
                     try
@@ -187,7 +179,7 @@ namespace SportClub.Controllers
                 }
             }
 
-            // Jeśli walidacja zawiodła
+
             ViewData["AthleteID"] = new SelectList(_context.Athletes, "ID", "FullName", medicalConsent.AthleteID);
             return View(medicalConsent);
         }
@@ -219,7 +211,7 @@ namespace SportClub.Controllers
             var medicalConsent = await _context.MedicalConsents.FindAsync(id);
             if (medicalConsent != null)
             {
-                // Jeśli istnieje wpis o ścieżce, usuń plik fizycznie z dysku
+                
                 if (!string.IsNullOrEmpty(medicalConsent.ScanFilePath))
                 {
                     string filePath = Path.Combine(_webHostEnvironment.WebRootPath, medicalConsent.ScanFilePath.TrimStart('/'));

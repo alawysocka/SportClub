@@ -39,10 +39,10 @@ namespace SportClub.Models.ViewModels
         [DataType(DataType.Date)]
         public DateTime PracticeDate { get; set; }
 
-        // Lista zawodników JUŻ zapisanych na ten trening
+        
         public List<AthletePresenceViewModel> Attendees { get; set; } = new List<AthletePresenceViewModel>();
 
-        // Lista wszystkich POZOSTAŁYCH zawodników, pogrupowanych
+        
         public List<AddableGroupViewModel> AvailableGroups { get; set; } = new List<AddableGroupViewModel>();
     }
 }
