@@ -27472,88 +27472,6 @@
       ]
     },
     {
-      "Route": "uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.mrt5q7zmze.pdf",
-      "AssetFile": "uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "14182"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/pdf"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Dec 2025 22:52:52 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "mrt5q7zmze"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w="
-        },
-        {
-          "Name": "label",
-          "Value": "uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf"
-        }
-      ]
-    },
-    {
-      "Route": "uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf",
-      "AssetFile": "uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "14182"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/pdf"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 22 Dec 2025 22:52:52 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w="
-        }
-      ]
-    },
-    {
       "Route": "uploads/3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf",
       "AssetFile": "uploads/3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf",
       "Selectors": [],
@@ -28042,6 +27960,88 @@
         {
           "Name": "label",
           "Value": "uploads/68446fab-45c9-415e-8e9f-68156198cf2f_Badanie Mariusz Dobry.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/7001ee50-33ff-4e64-8873-089d4133437f_Badanie Lekarskie Kowal.fl89j5mb9a.pdf",
+      "AssetFile": "uploads/7001ee50-33ff-4e64-8873-089d4133437f_Badanie Lekarskie Kowal.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19165"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PSXE8LMUzd6JuVIlqdyQuNv0Kr3IaUnVZJ+h44avCUQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 28 Jan 2026 20:57:19 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fl89j5mb9a"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PSXE8LMUzd6JuVIlqdyQuNv0Kr3IaUnVZJ+h44avCUQ="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/7001ee50-33ff-4e64-8873-089d4133437f_Badanie Lekarskie Kowal.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/7001ee50-33ff-4e64-8873-089d4133437f_Badanie Lekarskie Kowal.pdf",
+      "AssetFile": "uploads/7001ee50-33ff-4e64-8873-089d4133437f_Badanie Lekarskie Kowal.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19165"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PSXE8LMUzd6JuVIlqdyQuNv0Kr3IaUnVZJ+h44avCUQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 28 Jan 2026 20:57:19 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PSXE8LMUzd6JuVIlqdyQuNv0Kr3IaUnVZJ+h44avCUQ="
         }
       ]
     },

@@ -780,18 +780,6 @@
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-nxri2BBLl3UEMyZ3EK2zRFoGOMJ\u002BV95RWx0Mq25fgSc="}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"18593"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022nxri2BBLl3UEMyZ3EK2zRFoGOMJ\u002BV95RWx0Mq25fgSc=\u0022"},{"Name":"Last-Modified","Value":"Thu, 20 Nov 2025 12:50:54 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="_content/SportClub/uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.mrt5q7zmze.pdf">
-      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf'))</AssetFile>
-      <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"mrt5q7zmze"},{"Name":"integrity","Value":"sha256-DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w="},{"Name":"label","Value":"_content/SportClub/uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"14182"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 22:52:52 GMT"}]]]></ResponseHeaders>
-    </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="_content/SportClub/uploads/2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf">
-      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\2f177246-5192-4551-9a80-8838126645cd_koordynator_useCase.pdf'))</AssetFile>
-      <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"14182"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022DlSDVpm8e7qs6Cq/D2OlshSwvrCTNGuYcDFmujwKU7w=\u0022"},{"Name":"Last-Modified","Value":"Mon, 22 Dec 2025 22:52:52 GMT"}]]]></ResponseHeaders>
-    </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/SportClub/uploads/3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\3992424c-b506-48c0-81d0-8d3655fb3424_Badanie Mariusz Dobry.pdf'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
@@ -863,6 +851,18 @@
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"yf3pe8h7zp"},{"Name":"integrity","Value":"sha256-UmSH2zilNIvM0UqO3U\u002BslEgIC2jD4xhYOFtiNISRyro="},{"Name":"label","Value":"_content/SportClub/uploads/68446fab-45c9-415e-8e9f-68156198cf2f_Badanie Mariusz Dobry.pdf"}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"17285"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022UmSH2zilNIvM0UqO3U\u002BslEgIC2jD4xhYOFtiNISRyro=\u0022"},{"Name":"Last-Modified","Value":"Sat, 08 Nov 2025 15:05:50 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/SportClub/uploads/7001ee50-33ff-4e64-8873-089d4133437f_Badanie Lekarskie Kowal.fl89j5mb9a.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\7001ee50-33ff-4e64-8873-089d4133437f_Badanie Lekarskie Kowal.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"fl89j5mb9a"},{"Name":"integrity","Value":"sha256-PSXE8LMUzd6JuVIlqdyQuNv0Kr3IaUnVZJ\u002Bh44avCUQ="},{"Name":"label","Value":"_content/SportClub/uploads/7001ee50-33ff-4e64-8873-089d4133437f_Badanie Lekarskie Kowal.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"19165"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022PSXE8LMUzd6JuVIlqdyQuNv0Kr3IaUnVZJ\u002Bh44avCUQ=\u0022"},{"Name":"Last-Modified","Value":"Wed, 28 Jan 2026 20:57:19 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/SportClub/uploads/7001ee50-33ff-4e64-8873-089d4133437f_Badanie Lekarskie Kowal.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\7001ee50-33ff-4e64-8873-089d4133437f_Badanie Lekarskie Kowal.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-PSXE8LMUzd6JuVIlqdyQuNv0Kr3IaUnVZJ\u002Bh44avCUQ="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"19165"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022PSXE8LMUzd6JuVIlqdyQuNv0Kr3IaUnVZJ\u002Bh44avCUQ=\u0022"},{"Name":"Last-Modified","Value":"Wed, 28 Jan 2026 20:57:19 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/SportClub/uploads/7361832e-cae4-4371-b5c1-1c934df2e179_Badanie Lekarskie Koszyński 2.mvz98nl91x.pdf">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\7361832e-cae4-4371-b5c1-1c934df2e179_Badanie Lekarskie Koszyński 2.pdf'))</AssetFile>
